@@ -9,66 +9,8 @@ X-WR-CALNAME:WTW Newquay Movie Premieres
 X-WR-CALDESC:Upcoming movie premieres at WTW Cinemas Newquay
 X-WR-TIMEZONE:Europe/London
 BEGIN:VEVENT
-UID:5bfefb2977887c7a6c8f0c590693eed8ddfa49ca@wtw-cinemas
-DTSTAMP:20261203T120857Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:The Cat in the Hat @ WTW Newquay
-DESCRIPTION:The Cat in the Hat (1h 48min)\n★★★★☆\nAnimation\, Fantasy\, Adv
- enture\, Family\, Comedy\n\nAssigned his toughest mission yet\, the Cat mu
- st cheer up siblings Gabby and Sebastian as they adjust to life in a new t
- own. Known for pushing boundaries\, this agent of chaos must prove himself
-  or risk losing his magical hat forever.\n\nStarring: Bill Hader\, Xochitl
-  Gomez\, Tiago Martinez\, Matt Berry\, Quinta Brunson\, Bowen Yang\n\nFilm
-  release at WTW Cinemas Newquay\nBook tickets: https://wtwcinemas.co.uk/ne
- wquay/film/5584/the-cat-in-the-hat\n\nFilm details: https://evenwebb.githu
- b.io/wtw-cinemas/films/the-cat-in-the-hat.html
-LOCATION:WTW Cinemas Newquay
-URL:https://wtwcinemas.co.uk/newquay/film/5584/the-cat-in-the-hat
-SEQUENCE:0
-END:VEVENT
-BEGIN:VEVENT
-UID:0383c79e44910be58ad5c8a09d8d1e0ab167a110@wtw-cinemas
-DTSTAMP:20261203T120857Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Violent Night 2 @ WTW Newquay
-DESCRIPTION:Violent Night 2 (1h 50min)\nAction\, Comedy\n\nWhen Santa forge
- ts the true meaning of Christmas\, he finds himself in the heart of a live
- ly mall community in desperate need of his help. Sapped of his magic\, he’
- ll need another way to take on the goons threatening the mall\, and time i
- s running out. Santa has to rediscover his faith in goodness and call in s
- ome last-minute reinforcements from the one person no baddie wants to tang
- le with: Mrs. Claus.\n\nStarring: David Harbour\, Kristen Bell\, Daniela M
- elchior\, Jared Harris\, Joe Pantoliano\, Maxwell Jacob Friedman\n\nFilm r
- elease at WTW Cinemas Newquay\nBook tickets: https://wtwcinemas.co.uk/newq
- uay/film/5787/violent-night-2\n\nFilm details: https://evenwebb.github.io/
- wtw-cinemas/films/violent-night-2.html
-LOCATION:WTW Cinemas Newquay
-URL:https://wtwcinemas.co.uk/newquay/film/5787/violent-night-2
-SEQUENCE:0
-END:VEVENT
-BEGIN:VEVENT
-UID:3d2d6ce7fc6d986f920afe6f329854f8f9ecf667@wtw-cinemas
-DTSTAMP:20261203T120857Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Behemoth! @ WTW Newquay
-DESCRIPTION:Behemoth! (2h 7min)\nMusic\, Drama\n\nGifted cellist Alex Seria
- n returns home to Los Angeles after 20 years on the road. Music\, which ha
- s been the constant\, all-consuming river of his life\, begins to carry Al
- ex on an adventure that will change him forever.\n\nStarring: Pedro Pascal
- \, Olivia Wilde\, Eva Victor\, Will Arnett\, Hank Azaria\, Alexa Swinton\n
- \nFilm release at WTW Cinemas Newquay\nBook tickets: https://wtwcinemas.co
- .uk/newquay/film/5789/behemoth\n\nFilm details: https://evenwebb.github.io
- /wtw-cinemas/films/behemoth.html
-LOCATION:WTW Cinemas Newquay
-URL:https://wtwcinemas.co.uk/newquay/film/5789/behemoth
-SEQUENCE:0
-END:VEVENT
-BEGIN:VEVENT
 UID:c77fa32b09d34cc4a118bcdedc77403f564b40ec@wtw-cinemas
-DTSTAMP:20261203T120857Z
+DTSTAMP:20261204T183221Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Andre Rieu's 2026 Christmas Concert Let It Snow @ WTW Newquay
@@ -85,11 +27,11 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:e8918e859100d18ca23386c03900e0ee9b40785b@wtw-cinemas
-DTSTAMP:20261203T120857Z
+DTSTAMP:20261204T183221Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:THIS SYMPHONY MAY CONTAIN HOPE. @ WTW Newquay
-DESCRIPTION:THIS SYMPHONY MAY CONTAIN HOPE. (2h 15min)\nMusic\n\nRAYE bring
+DESCRIPTION:THIS SYMPHONY MAY CONTAIN HOPE. (2h 11min)\nMusic\n\nRAYE bring
  s her acclaimed album THIS MUSIC MAY CONTAIN HOPE. to the big screen in a 
  breathtaking orchestral experience filmed at London’s Royal Albert Hall. J
  oined by 117 musicians\, she reimagines the album in a powerful four-act j
@@ -107,7 +49,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:7edba74056498f6afb93a8b9beb82786d9f5ee70@wtw-cinemas
-DTSTAMP:20261203T120857Z
+DTSTAMP:20261204T183221Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:See It First - Dune: Part Three @ WTW Newquay
@@ -125,11 +67,11 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:744a6a063776624f07c93b55bffc8287e735befa@wtw-cinemas
-DTSTAMP:20261203T120857Z
+DTSTAMP:20261204T183221Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Avengers: Doomsday @ WTW Newquay
-DESCRIPTION:Avengers: Doomsday (2h 31min)\nScience Fiction\, Action\, Adven
+DESCRIPTION:Avengers: Doomsday (2h 32min)\nScience Fiction\, Action\, Adven
  ture\n\nBeloved heroes from three distinct universes are set on a deadly c
  ollision course and face an existential threat unlike anything they've eve
  r encountered.\n\nStarring: Robert Downey Jr.\, Chris Evans\, Chris Hemswo
@@ -143,11 +85,11 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:ef88d4ef1eafdf0c4b9446b04ff564acf536adb5@wtw-cinemas
-DTSTAMP:20261203T120857Z
+DTSTAMP:20261204T183221Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Dune: Part Three @ WTW Newquay
-DESCRIPTION:Dune: Part Three (2h 30min)\nScience Fiction\, Adventure\n\nNea
+DESCRIPTION:Dune: Part Three (2h 31min)\nScience Fiction\, Adventure\n\nNea
  rly two decades after he seized control of the Imperium\, Paul Atreides is
   now a ruthless Emperor\, and must face the consequences of his reign as o
  ld allies return\, terrifying new threats emerge\, and betrayal lurks in e
@@ -166,7 +108,7 @@ SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:e6e3d5616c086f2b5f283ddb78cea1b5908ccc04@wtw-cinemas
-DTSTAMP:20261203T120857Z
+DTSTAMP:20261204T183221Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:The Angry Birds Movie 3 @ WTW Newquay
@@ -183,11 +125,11 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:44e65ff4d37973e4a79973e99e18d1f78b0fd4ab@wtw-cinemas
-DTSTAMP:20261203T120857Z
+DTSTAMP:20261204T183221Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Jumanji: Open World @ WTW Newquay
-DESCRIPTION:Jumanji: Open World (2h 6min)\nAdventure\, Comedy\, Fantasy\n\n
+DESCRIPTION:Jumanji: Open World (2h 1min)\nAdventure\, Comedy\, Fantasy\n\n
  Our heroes have escaped the ever-changing jungles of Jumanji before\, but 
  this time\, the game comes home—as Jumanji breaks free of its console\, un
  leashing its chaos into our world.\n\nStarring: Dwayne Johnson\, Kevin Har
@@ -201,7 +143,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:9e41cb4cf497e5334ec0c0788e5b0874c89763be@wtw-cinemas
-DTSTAMP:20261203T120857Z
+DTSTAMP:20261204T183221Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Werwulf @ WTW Newquay
@@ -216,8 +158,26 @@ URL:https://wtwcinemas.co.uk/newquay/film/5792/werwulf
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
+UID:15aaeaad4c87c4dc235bfcd44ff0b28df6aaf15d@wtw-cinemas
+DTSTAMP:20261204T183221Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Paper Tiger @ WTW Newquay
+DESCRIPTION:Paper Tiger (1h 55min)\n★★★☆☆\nCrime\, Drama\, Thriller\n\nTwo 
+ brothers become entangled in a scheme that turns out to be too good to be 
+ true. As they try to navigate their way through the dangerous world of the
+  Russian mafia\, family bonds begin to fray with life-altering consequence
+ s.\n\nStarring: Adam Driver\, Miles Teller\, Scarlett Johansson\, Gavin Go
+ udey\, Roman Engel\, Cindy Katz\n\nFilm release at WTW Cinemas Newquay\nBo
+ ok tickets: https://wtwcinemas.co.uk/newquay/film/5795/paper-tiger\n\nFilm
+  details: https://evenwebb.github.io/wtw-cinemas/films/paper-tiger.html
+LOCATION:WTW Cinemas Newquay
+URL:https://wtwcinemas.co.uk/newquay/film/5795/paper-tiger
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
 UID:d623748fdfdffb770a06284a285c314a1a8ef0bb@wtw-cinemas
-DTSTAMP:20261203T120857Z
+DTSTAMP:20261204T183221Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:National Theatre Live: Hay Fever @ WTW Newquay
@@ -248,7 +208,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:547f052acae49aabe1bdbbcf7d0ae862d08c3a4a@wtw-cinemas
-DTSTAMP:20261203T120857Z
+DTSTAMP:20261204T183221Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:THE GEORGE GREENOUGH EXPERIENCE SHOW @ WTW Newquay
@@ -266,7 +226,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:32d4e5f38a17949d5cc00ed101bf8137f4bf9b8d@wtw-cinemas
-DTSTAMP:20261203T120857Z
+DTSTAMP:20261204T183221Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:La Fanciulla Del West - Royal Ballet & Opera 26-27 Season @ WTW New
@@ -297,7 +257,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:ad3ea926e033deb529671815db5c5ee576ed1c84@wtw-cinemas
-DTSTAMP:20261203T120857Z
+DTSTAMP:20261204T183221Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:Onwards and Sideways @ WTW Newquay
@@ -317,7 +277,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:444857168daf4ba7175f701df1ff0a3460600002@wtw-cinemas
-DTSTAMP:20261203T120857Z
+DTSTAMP:20261204T183221Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Elsinore @ WTW Newquay
@@ -336,7 +296,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:f6d39d9a60ae9727e36a26ae835afb5039c78136@wtw-cinemas
-DTSTAMP:20261203T120857Z
+DTSTAMP:20261204T183221Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
 SUMMARY:Götterdämmerung - Royal Ballet & Opera 26-27 Season @ WTW Newquay
@@ -364,7 +324,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:73066a18ac879f30ff31f906298696434f4b74d9@wtw-cinemas
-DTSTAMP:20261203T120857Z
+DTSTAMP:20261204T183221Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Ice Age: Boiling Point @ WTW Newquay
@@ -383,7 +343,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:29d6236bd9f411c2fbbc0ec913a0d1ea97d8575c@wtw-cinemas
-DTSTAMP:20261203T120857Z
+DTSTAMP:20261204T183221Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Narnia: The Magician's Nephew @ WTW Newquay
@@ -402,7 +362,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:7de2723200cdd816aecc45d87f3b10f19ef9699e@wtw-cinemas
-DTSTAMP:20261203T120857Z
+DTSTAMP:20261204T183221Z
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
 SUMMARY:National Theatre Live: The Motive and the Cue @ WTW Newquay
@@ -424,7 +384,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:8c8c4a85ce8eb65d740c2af8023c81beb387a7d4@wtw-cinemas
-DTSTAMP:20261203T120857Z
+DTSTAMP:20261204T183221Z
 DTSTART;VALUE=DATE:20270223
 DTEND;VALUE=DATE:20270224
 SUMMARY:Così Fan Tutte - Royal Ballet & Opera 26-27 Season @ WTW Newquay
@@ -453,7 +413,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:249513a8e2c357e97e044bc1ef7adbe134840537@wtw-cinemas
-DTSTAMP:20261203T120857Z
+DTSTAMP:20261204T183221Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:Gatto @ WTW Newquay
@@ -473,7 +433,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:8af76cf3f5065a91e8701cb8d060aef71888d230@wtw-cinemas
-DTSTAMP:20261203T120857Z
+DTSTAMP:20261204T183221Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
 SUMMARY:Sonic the Hedgehog 4 @ WTW Newquay
@@ -490,7 +450,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:35f9e1444906984f7df24b2ed7df3a14a78d5fab@wtw-cinemas
-DTSTAMP:20261203T120857Z
+DTSTAMP:20261204T183221Z
 DTSTART;VALUE=DATE:20270323
 DTEND;VALUE=DATE:20270324
 SUMMARY:Alice's Adventures In Wonderland - Royal Ballet & Opera 26-27 Seaso
@@ -511,7 +471,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:701819a4b21ac4e8d68fa43f21d0034a8ebc098b@wtw-cinemas
-DTSTAMP:20261203T120857Z
+DTSTAMP:20261204T183221Z
 DTSTART;VALUE=DATE:20270422
 DTEND;VALUE=DATE:20270423
 SUMMARY:Swan Lake - Royal Ballet & Opera 26-27 Season @ WTW Newquay
@@ -534,7 +494,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:38e9a9c1970f1c5b0e1d62869e7fd7f2641638d9@wtw-cinemas
-DTSTAMP:20261203T120857Z
+DTSTAMP:20261204T183221Z
 DTSTART;VALUE=DATE:20270430
 DTEND;VALUE=DATE:20270501
 SUMMARY:The Legend of Zelda @ WTW Newquay
@@ -551,7 +511,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:6f4f84b6ff4e1df32063b367bf43c083f29865b9@wtw-cinemas
-DTSTAMP:20261203T120857Z
+DTSTAMP:20261204T183221Z
 DTSTART;VALUE=DATE:20270505
 DTEND;VALUE=DATE:20270506
 SUMMARY:Tosca - Royal Ballet & Opera 26-27 Season @ WTW Newquay
@@ -574,7 +534,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:9ab5660140c194f5f9dcb84a73142f3ae94588cd@wtw-cinemas
-DTSTAMP:20261203T120857Z
+DTSTAMP:20261204T183221Z
 DTSTART;VALUE=DATE:20270525
 DTEND;VALUE=DATE:20270526
 SUMMARY:Romeo And Juliet - Royal Ballet & Opera 26-27 Season @ WTW Newquay
@@ -599,7 +559,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:a0658e8ad1f9778327e85abb1d485ceeeda4ee12@wtw-cinemas
-DTSTAMP:20261203T120857Z
+DTSTAMP:20261204T183221Z
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 SUMMARY:Shrek 5 @ WTW Newquay
@@ -614,6 +574,25 @@ DESCRIPTION:Shrek 5\nComedy\, Animation\, Fantasy\, Adventure\, Family\n\nS
  ek-5.html
 LOCATION:WTW Cinemas Newquay
 URL:https://wtwcinemas.co.uk/newquay/film/5762/shrek-5
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:a6e2971a9e8af3e14d0bd54081743e5dbfebf46c@wtw-cinemas
+DTSTAMP:20261204T183221Z
+DTSTART;VALUE=DATE:20270828
+DTEND;VALUE=DATE:20270829
+SUMMARY:André Rieu's 2027 Maastricht Concert @ WTW Newquay
+DESCRIPTION:André Rieu's 2027 Maastricht Concert (2h 26min)\nMusic\n\nFor m
+ any people\, Christmas is the most wonderful time of the year. This year t
+ he Christmas joy starts early with the cinema special André Rieu's White C
+ hristmas. It will be a party you will never forget.\n\nStarring: André Rie
+ u\n\nFilm release at WTW Cinemas Newquay\nBook tickets: https://wtwcinemas
+ .co.uk/newquay/film/5794/andr-rieus-2027-maastricht-concert\n\nFilm detail
+ s: https://evenwebb.github.io/wtw-cinemas/films/andr-rieu-s-2027-maastrich
+ t-concert.html
+LOCATION:WTW Cinemas Newquay
+URL:https://wtwcinemas.co.uk/newquay/film/5794/andr-rieus-2027-maastricht-c
+ oncert
 SEQUENCE:0
 END:VEVENT
 END:VCALENDAR
