@@ -10,7 +10,7 @@ X-WR-CALDESC:Upcoming movie premieres at WTW Cinemas Wadebridge
 X-WR-TIMEZONE:Europe/London
 BEGIN:VEVENT
 UID:cfadf8481755be6943651a354bcd9c7f198d7319@wtw-cinemas
-DTSTAMP:20261205T183152Z
+DTSTAMP:20261206T182310Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Die Hard @ WTW Wadebridge
@@ -29,7 +29,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:654c91c1336c58188b76a1e4db75a9912088802b@wtw-cinemas
-DTSTAMP:20261205T183152Z
+DTSTAMP:20261206T182310Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Avengers: Doomsday @ WTW Wadebridge
@@ -47,7 +47,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:5ae7d4881702693a9355d4cf060bf3ca4c28783a@wtw-cinemas
-DTSTAMP:20261205T183152Z
+DTSTAMP:20261206T182310Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Dune: Part Three @ WTW Wadebridge
@@ -70,24 +70,24 @@ SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:1e1c45698042ddb5e68b774e862f5f3a527edd76@wtw-cinemas
-DTSTAMP:20261205T183152Z
+DTSTAMP:20261206T182310Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:The Angry Birds Movie 3 @ WTW Wadebridge
 DESCRIPTION:The Angry Birds Movie 3 (1h 36min)\nAdventure\, Animation\, Com
- edy\, Family\n\nRed faces his greatest challenge yet—surviving fatherhood…
-  while saving the world.\n\nStarring: Jason Sudeikis\, Josh Gad\, Danny Mc
- Bride\, Rachel Bloom\, Emma Myers\, Walker Scobell\n\nFilm release at WTW 
- Cinemas Wadebridge\nBook tickets: https://wtwcinemas.co.uk/wadebridge/film
- /5781/the-angry-birds-movie-3\n\nFilm details: https://evenwebb.github.io/
- wtw-cinemas/films/the-angry-birds-movie-3.html
+ edy\, Family\, Science Fiction\n\nRed faces his greatest challenge yet—sur
+ viving fatherhood… while saving the world.\n\nStarring: Jason Sudeikis\, J
+ osh Gad\, Danny McBride\, Rachel Bloom\, Emma Myers\, Walker Scobell\n\nFi
+ lm release at WTW Cinemas Wadebridge\nBook tickets: https://wtwcinemas.co.
+ uk/wadebridge/film/5781/the-angry-birds-movie-3\n\nFilm details: https://e
+ venwebb.github.io/wtw-cinemas/films/the-angry-birds-movie-3.html
 LOCATION:WTW Cinemas Wadebridge
 URL:https://wtwcinemas.co.uk/wadebridge/film/5781/the-angry-birds-movie-3
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:d57df00005ba739cee61d719e3e33f88fb670a63@wtw-cinemas
-DTSTAMP:20261205T183152Z
+DTSTAMP:20261206T182310Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Jumanji: Open World @ WTW Wadebridge
@@ -105,27 +105,27 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:def4c0524bca086f254efe3d282f5b941e347087@wtw-cinemas
-DTSTAMP:20261205T183152Z
+DTSTAMP:20261206T182310Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Werwulf @ WTW Wadebridge
-DESCRIPTION:Werwulf (2h 1min)\nHorror\, Fantasy\n\nA harrowing tale of devo
- tion\, damnation and the devil within.\n\nStarring: Aaron Taylor-Johnson\,
-  Lily-Rose Depp\, Willem Dafoe\, Bodhi Rae Breathnach\, Ralph Ineson\, Vid
- al Arzoni\n\nFilm release at WTW Cinemas Wadebridge\nBook tickets: https:/
- /wtwcinemas.co.uk/wadebridge/film/5792/werwulf\n\nFilm details: https://ev
- enwebb.github.io/wtw-cinemas/films/werwulf.html
+DESCRIPTION:Werwulf (2h)\nHorror\, Fantasy\n\nA harrowing tale of devotion\
+ , damnation and the devil within.\n\nStarring: Aaron Taylor-Johnson\, Lily
+ -Rose Depp\, Willem Dafoe\, Bodhi Rae Breathnach\, Ralph Ineson\, Vidal Ar
+ zoni\n\nFilm release at WTW Cinemas Wadebridge\nBook tickets: https://wtwc
+ inemas.co.uk/wadebridge/film/5792/werwulf\n\nFilm details: https://evenweb
+ b.github.io/wtw-cinemas/films/werwulf.html
 LOCATION:WTW Cinemas Wadebridge
 URL:https://wtwcinemas.co.uk/wadebridge/film/5792/werwulf
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:1363352b38a2092301be67aea829904b419a8a48@wtw-cinemas
-DTSTAMP:20261205T183152Z
+DTSTAMP:20261206T182310Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Paper Tiger @ WTW Wadebridge
-DESCRIPTION:Paper Tiger (1h 55min)\n★★★☆☆\nCrime\, Drama\, Thriller\n\nTwo 
+DESCRIPTION:Paper Tiger (1h 55min)\n★★★★☆\nCrime\, Drama\, Thriller\n\nTwo 
  brothers become entangled in a scheme that turns out to be too good to be 
  true. As they try to navigate their way through the dangerous world of the
   Russian mafia\, family bonds begin to fray with life-altering consequence
@@ -140,7 +140,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:9bf194c331b0e5badd29c5ca6acac3da38983639@wtw-cinemas
-DTSTAMP:20261205T183152Z
+DTSTAMP:20261206T182310Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:National Theatre Live: Hay Fever @ WTW Wadebridge
@@ -171,7 +171,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:e946202c3d79e6b82fe3dcdbdbb3fc21048e609e@wtw-cinemas
-DTSTAMP:20261205T183152Z
+DTSTAMP:20261206T182310Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Renoir & Love - Exhibition On Screen @ WTW Wadebridge
@@ -193,7 +193,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:9103b988c7486fd82cbbdafcb54e2d25babb2825@wtw-cinemas
-DTSTAMP:20261205T183152Z
+DTSTAMP:20261206T182310Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:La Fanciulla Del West - Royal Ballet & Opera 26-27 Season @ WTW Wad
@@ -224,7 +224,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:ff091399d78feb2ab718d3deac0e113a999a2d94@wtw-cinemas
-DTSTAMP:20261205T183152Z
+DTSTAMP:20261206T182310Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:Onwards and Sideways @ WTW Wadebridge
@@ -244,7 +244,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:b0f7758cdec69ab14013c1e402094d7da5128e02@wtw-cinemas
-DTSTAMP:20261205T183152Z
+DTSTAMP:20261206T182310Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Elsinore @ WTW Wadebridge
@@ -263,7 +263,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:561f682c0c18af56edaad91535c9c258ba76003a@wtw-cinemas
-DTSTAMP:20261205T183152Z
+DTSTAMP:20261206T182310Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
 SUMMARY:Götterdämmerung - Royal Ballet & Opera 26-27 Season @ WTW Wadebridg
@@ -292,7 +292,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:c627e67fb77b6d72de3773c76ded9f2a92f3fdf1@wtw-cinemas
-DTSTAMP:20261205T183152Z
+DTSTAMP:20261206T182310Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Ice Age: Boiling Point @ WTW Wadebridge
@@ -311,7 +311,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:d5880b3ec502cac347c627ca58c3b58f309ccc1a@wtw-cinemas
-DTSTAMP:20261205T183152Z
+DTSTAMP:20261206T182310Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Narnia: The Magician's Nephew @ WTW Wadebridge
@@ -331,7 +331,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:94046208213e649f1c4e4c75e8c523b87423883a@wtw-cinemas
-DTSTAMP:20261205T183152Z
+DTSTAMP:20261206T182310Z
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
 SUMMARY:National Theatre Live: The Motive and the Cue @ WTW Wadebridge
@@ -355,7 +355,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:8a425195a90364c9afb77d5e7aabfc1fdb6802d9@wtw-cinemas
-DTSTAMP:20261205T183152Z
+DTSTAMP:20261206T182310Z
 DTSTART;VALUE=DATE:20270223
 DTEND;VALUE=DATE:20270224
 SUMMARY:Così Fan Tutte - Royal Ballet & Opera 26-27 Season @ WTW Wadebridge
@@ -384,7 +384,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:75ac1128e4acaf721dbe0eb069d47f11ad976331@wtw-cinemas
-DTSTAMP:20261205T183152Z
+DTSTAMP:20261206T182310Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:Gatto @ WTW Wadebridge
@@ -405,29 +405,28 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:1d885e0d63dd3db3757fa2fc870d22b1469d6b4a@wtw-cinemas
-DTSTAMP:20261205T183152Z
+DTSTAMP:20261206T182310Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
 SUMMARY:Sonic the Hedgehog 4 @ WTW Wadebridge
 DESCRIPTION:Sonic the Hedgehog 4 (2h)\nComedy\, Action\, Family\, Science F
  iction\n\nFrom a parallel universe where Eggman has won and rules the enti
- re world in San Francisco\, 2099\, alongside his best friend Neo Metal Son
- ic\, in a post-apocalyptic future\, Amy travels back to the present\, wher
- e Sonic\, Tails\, and Knuckles are\, to help them on a mission to travel t
- hrough time\, destroy the Metal Sonics\, and collect the Time Stones befor
- e the dangerous post-apocalyptic future timeline becomes reality.\n\nStarr
- ing: Ben Schwartz\, Jim Carrey\, Kristen Bell\, Idris Elba\, Keanu Reeves\
- , James Marsden\n\nFilm release at WTW Cinemas Wadebridge\nBook tickets: h
- ttps://wtwcinemas.co.uk/wadebridge/film/5760/sonic-the-hedgehog-4\n\nFilm 
- details: https://evenwebb.github.io/wtw-cinemas/films/sonic-the-hedgehog-4
- .html
+ re world in Tel Aviv\, 2099\, alongside his best friend Zavok\, in a post-
+ apocalyptic future\, Amy travels back to the present\, where Sonic\, Tails
+ \, and Knuckles are\, to help them on a mission to travel through time\, d
+ estroy the Deadly Six\, and collect the Time Stones before the dangerous p
+ ost-apocalyptic future timeline becomes reality.\n\nStarring: Ben Schwartz
+ \, Jim Carrey\, Kristen Bell\, Idris Elba\, Keanu Reeves\, James Marsden\n
+ \nFilm release at WTW Cinemas Wadebridge\nBook tickets: https://wtwcinemas
+ .co.uk/wadebridge/film/5760/sonic-the-hedgehog-4\n\nFilm details: https://
+ evenwebb.github.io/wtw-cinemas/films/sonic-the-hedgehog-4.html
 LOCATION:WTW Cinemas Wadebridge
 URL:https://wtwcinemas.co.uk/wadebridge/film/5760/sonic-the-hedgehog-4
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:90b7dba09378dd2d2a02950b9857a9b76935acbe@wtw-cinemas
-DTSTAMP:20261205T183152Z
+DTSTAMP:20261206T182310Z
 DTSTART;VALUE=DATE:20270323
 DTEND;VALUE=DATE:20270324
 SUMMARY:Alice's Adventures In Wonderland - Royal Ballet & Opera 26-27 Seaso
@@ -448,7 +447,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:5020767395f525964cf68b2a2f14235211fb48ac@wtw-cinemas
-DTSTAMP:20261205T183152Z
+DTSTAMP:20261206T182310Z
 DTSTART;VALUE=DATE:20270422
 DTEND;VALUE=DATE:20270423
 SUMMARY:Swan Lake - Royal Ballet & Opera 26-27 Season @ WTW Wadebridge
@@ -472,7 +471,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:2e14adb556693912d965465f73875eef7c6aa064@wtw-cinemas
-DTSTAMP:20261205T183152Z
+DTSTAMP:20261206T182310Z
 DTSTART;VALUE=DATE:20270430
 DTEND;VALUE=DATE:20270501
 SUMMARY:The Legend of Zelda @ WTW Wadebridge
@@ -489,7 +488,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:0d381b6f83ecf059f6b8cf4d4cc1d1314cba8361@wtw-cinemas
-DTSTAMP:20261205T183152Z
+DTSTAMP:20261206T182310Z
 DTSTART;VALUE=DATE:20270505
 DTEND;VALUE=DATE:20270506
 SUMMARY:Tosca - Royal Ballet & Opera 26-27 Season @ WTW Wadebridge
@@ -512,7 +511,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:0f9467c209ba97b79605fee9149fe794b2e844b8@wtw-cinemas
-DTSTAMP:20261205T183152Z
+DTSTAMP:20261206T182310Z
 DTSTART;VALUE=DATE:20270511
 DTEND;VALUE=DATE:20270512
 SUMMARY:Monet - Exhibition On Screen @ WTW Wadebridge
@@ -531,7 +530,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:389f8f13806597cf250c31d49ba3b7bef6262567@wtw-cinemas
-DTSTAMP:20261205T183152Z
+DTSTAMP:20261206T182310Z
 DTSTART;VALUE=DATE:20270525
 DTEND;VALUE=DATE:20270526
 SUMMARY:Romeo And Juliet - Royal Ballet & Opera 26-27 Season @ WTW Wadebrid
@@ -557,7 +556,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:5c4bc8c394564f028e6747e08e5eec8074c556d5@wtw-cinemas
-DTSTAMP:20261205T183152Z
+DTSTAMP:20261206T182310Z
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 SUMMARY:Shrek 5 @ WTW Wadebridge
@@ -576,7 +575,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:a8a01c90131d848556ce8e6785264e8ad7273dc4@wtw-cinemas
-DTSTAMP:20261205T183152Z
+DTSTAMP:20261206T182310Z
 DTSTART;VALUE=DATE:20270828
 DTEND;VALUE=DATE:20270829
 SUMMARY:André Rieu's 2027 Maastricht Concert @ WTW Wadebridge
