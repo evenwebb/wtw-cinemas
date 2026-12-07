@@ -10,7 +10,7 @@ X-WR-CALDESC:Upcoming movie premieres at WTW Cinemas Truro
 X-WR-TIMEZONE:Europe/London
 BEGIN:VEVENT
 UID:326d49e35f5c28011ec0de362b153a7464e88135@wtw-cinemas
-DTSTAMP:20261206T182310Z
+DTSTAMP:20261207T232802Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Violent Night 2 @ WTW Truro
@@ -20,8 +20,8 @@ DESCRIPTION:Violent Night 2 (1h 50min)\n★★★☆☆\nAction\, Comedy\n\nWhen
  c\, he’ll need another way to take on the goons threatening the mall\, and
   time is running out. Santa has to rediscover his faith in goodness and ca
  ll in some last-minute reinforcements from the one person no baddie wants 
- to tangle with: Mrs. Claus.\n\nStarring: David Harbour\, Kristen Bell\, Da
- niela Melchior\, Jared Harris\, Joe Pantoliano\, Maxwell Jacob Friedman\n\
+ to tangle with: Mrs. Claus.\n\nStarring: David Harbour\, Jared Harris\, Da
+ niela Melchior\, Kristen Bell\, Joe Pantoliano\, Maxwell Jacob Friedman\n\
  nFilm release at WTW Cinemas Truro\nBook tickets: https://wtwcinemas.co.uk
  /truro/film/5787/violent-night-2\n\nFilm details: https://evenwebb.github.
  io/wtw-cinemas/films/violent-night-2.html
@@ -30,8 +30,28 @@ URL:https://wtwcinemas.co.uk/truro/film/5787/violent-night-2
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
+UID:710bc51926d8a5d30c3ec849ea09181cc76f0915@wtw-cinemas
+DTSTAMP:20261207T232802Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:It's a Wonderful Life @ WTW Truro
+DESCRIPTION:It's a Wonderful Life (2h 11min)\n★★★★☆\nDrama\, Family\, Fanta
+ sy\n\nGeorge Bailey has spent his entire life giving to the people of Bedf
+ ord Falls.  All that prevents rich skinflint Mr. Potter from taking over t
+ he entire town is George's modest building and loan company.  But on Chris
+ tmas Eve the business's $8\,000 is lost and George's troubles begin.\n\nSt
+ arring: James Stewart\, Donna Reed\, Lionel Barrymore\, Thomas Mitchell\, 
+ Henry Travers\, Beulah Bondi\n\nFilm release at WTW Cinemas Truro\nBook ti
+ ckets: https://wtwcinemas.co.uk/truro/film/5798/its-a-wonderful-life\n\nFi
+ lm details: https://evenwebb.github.io/wtw-cinemas/films/it-s-a-wonderful-
+ life.html
+LOCATION:WTW Cinemas Truro
+URL:https://wtwcinemas.co.uk/truro/film/5798/its-a-wonderful-life
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
 UID:1d65d1814368ca21d140f9e0f6266c16f7f796fc@wtw-cinemas
-DTSTAMP:20261206T182310Z
+DTSTAMP:20261207T232802Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:See It First - Dune: Part Three @ WTW Truro
@@ -49,7 +69,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:161a2195ec75d6fc0a8c8c2c809914343eda2fcf@wtw-cinemas
-DTSTAMP:20261206T182310Z
+DTSTAMP:20261207T232802Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Avengers: Doomsday @ WTW Truro
@@ -67,7 +87,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:497bbe1bfa0f5d37b3d35c75cda4d2fdce1beb18@wtw-cinemas
-DTSTAMP:20261206T182310Z
+DTSTAMP:20261207T232802Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Dune: Part Three @ WTW Truro
@@ -90,24 +110,24 @@ SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:6d5370c29b8ab1a1fd194b48c0ad45ae112ec8b1@wtw-cinemas
-DTSTAMP:20261206T182310Z
+DTSTAMP:20261207T232802Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:The Angry Birds Movie 3 @ WTW Truro
 DESCRIPTION:The Angry Birds Movie 3 (1h 36min)\nAdventure\, Animation\, Com
- edy\, Family\, Science Fiction\n\nRed faces his greatest challenge yet—sur
- viving fatherhood… while saving the world.\n\nStarring: Jason Sudeikis\, J
- osh Gad\, Danny McBride\, Rachel Bloom\, Emma Myers\, Walker Scobell\n\nFi
- lm release at WTW Cinemas Truro\nBook tickets: https://wtwcinemas.co.uk/tr
- uro/film/5781/the-angry-birds-movie-3\n\nFilm details: https://evenwebb.gi
- thub.io/wtw-cinemas/films/the-angry-birds-movie-3.html
+ edy\, Family\n\nRed faces his greatest challenge yet—surviving fatherhood…
+  while saving the world.\n\nStarring: Jason Sudeikis\, Josh Gad\, Danny Mc
+ Bride\, Rachel Bloom\, Emma Myers\, Walker Scobell\n\nFilm release at WTW 
+ Cinemas Truro\nBook tickets: https://wtwcinemas.co.uk/truro/film/5781/the-
+ angry-birds-movie-3\n\nFilm details: https://evenwebb.github.io/wtw-cinema
+ s/films/the-angry-birds-movie-3.html
 LOCATION:WTW Cinemas Truro
 URL:https://wtwcinemas.co.uk/truro/film/5781/the-angry-birds-movie-3
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:20d3ee12c72add5bbadd8869276908216019eddf@wtw-cinemas
-DTSTAMP:20261206T182310Z
+DTSTAMP:20261207T232802Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Jumanji: Open World @ WTW Truro
@@ -124,24 +144,41 @@ URL:https://wtwcinemas.co.uk/truro/film/5590/jumanji-open-world
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
+UID:89dd974c4f88a973c7f65f15e954b2806d6ba27a@wtw-cinemas
+DTSTAMP:20261207T232802Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:La Bola Negra @ WTW Truro
+DESCRIPTION:La Bola Negra (2h 39min)\n★★★★☆\nDrama\, War\n\nThe intertwined
+  lives of three men in three different eras\, three lives intimately linke
+ d by sexuality and desire\, pain\, and legacy.\n\nStarring: Guitarricadela
+ fuente\, Miguel Bernardeau\, Carlos González\, Milo Quifes\, Lola Dueñas\,
+  Penélope Cruz\n\nFilm release at WTW Cinemas Truro\nBook tickets: https:/
+ /wtwcinemas.co.uk/truro/film/5799/la-bola-negra\n\nFilm details: https://e
+ venwebb.github.io/wtw-cinemas/films/la-bola-negra.html
+LOCATION:WTW Cinemas Truro
+URL:https://wtwcinemas.co.uk/truro/film/5799/la-bola-negra
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
 UID:f03120598c6ae0ef0043e0e5d8c859a583fb51dc@wtw-cinemas
-DTSTAMP:20261206T182310Z
+DTSTAMP:20261207T232802Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Werwulf @ WTW Truro
-DESCRIPTION:Werwulf (2h)\nHorror\, Fantasy\n\nA harrowing tale of devotion\
- , damnation and the devil within.\n\nStarring: Aaron Taylor-Johnson\, Lily
- -Rose Depp\, Willem Dafoe\, Bodhi Rae Breathnach\, Ralph Ineson\, Vidal Ar
- zoni\n\nFilm release at WTW Cinemas Truro\nBook tickets: https://wtwcinema
- s.co.uk/truro/film/5792/werwulf\n\nFilm details: https://evenwebb.github.i
- o/wtw-cinemas/films/werwulf.html
+DESCRIPTION:Werwulf (2h)\nHorror\, Drama\n\nA harrowing tale of devotion\, 
+ damnation and the devil within.\n\nStarring: Aaron Taylor-Johnson\, Lily-R
+ ose Depp\, Willem Dafoe\, Bodhi Rae Breathnach\, Ralph Ineson\, Vidal Arzo
+ ni\n\nFilm release at WTW Cinemas Truro\nBook tickets: https://wtwcinemas.
+ co.uk/truro/film/5792/werwulf\n\nFilm details: https://evenwebb.github.io/
+ wtw-cinemas/films/werwulf.html
 LOCATION:WTW Cinemas Truro
 URL:https://wtwcinemas.co.uk/truro/film/5792/werwulf
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:96eca6a2a9cb5629533bd032d9644f50b487719a@wtw-cinemas
-DTSTAMP:20261206T182310Z
+DTSTAMP:20261207T232802Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Paper Tiger @ WTW Truro
@@ -159,7 +196,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:2e952fefd5c3f6b20ab41258e4df7e0b7293f85c@wtw-cinemas
-DTSTAMP:20261206T182310Z
+DTSTAMP:20261207T232802Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:National Theatre Live: Hay Fever @ WTW Truro
@@ -190,7 +227,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:e593256b89ee65e907dcf0323751724107f58316@wtw-cinemas
-DTSTAMP:20261206T182310Z
+DTSTAMP:20261207T232802Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Renoir & Love - Exhibition On Screen @ WTW Truro
@@ -212,7 +249,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:81068bb6566a42b37cee550b74b54646f1e9fbbf@wtw-cinemas
-DTSTAMP:20261206T182310Z
+DTSTAMP:20261207T232802Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:La Fanciulla Del West - Royal Ballet & Opera 26-27 Season @ WTW Tru
@@ -243,7 +280,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:0bf1029176605394d06438c3d0e16b7aab57a359@wtw-cinemas
-DTSTAMP:20261206T182310Z
+DTSTAMP:20261207T232802Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:Onwards and Sideways @ WTW Truro
@@ -263,26 +300,24 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:b5da0ac87028e32ca0b1cea2e5c242cd9c95910e@wtw-cinemas
-DTSTAMP:20261206T182310Z
+DTSTAMP:20261207T232802Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Elsinore @ WTW Truro
-DESCRIPTION:Elsinore (1h 51min)\nDrama\n\nThe deeply emotional and inspirat
- ional true story of Ian Charleson\, a gifted actor whose greatest challeng
- e becomes his greatest triumph. Facing his own mortality with unflinching 
- honesty\, wit\, and grace\, Charleson delivers a courageous performance th
- at becomes a source of healing and inspiration for those around him.\n\nSt
- arring: Andrew Scott\, Olivia Colman\, Billie Piper\, Johnny Flynn\, Luke 
- Thompson\, David Dawson\n\nFilm release at WTW Cinemas Truro\nBook tickets
- : https://wtwcinemas.co.uk/truro/film/5756/elsinore\n\nFilm details: https
- ://evenwebb.github.io/wtw-cinemas/films/elsinore.html
+DESCRIPTION:Elsinore (1h 51min)\nDrama\n\nThe true story of a gifted actor 
+ who faces his own mortality with courage\, wit and grace\, turning his gre
+ atest personal challenge into a source of strength and inspiration for tho
+ se around him.\n\nStarring: Andrew Scott\, Olivia Colman\, Billie Piper\, 
+ Johnny Flynn\, Luke Thompson\, David Dawson\n\nFilm release at WTW Cinemas
+  Truro\nBook tickets: https://wtwcinemas.co.uk/truro/film/5756/elsinore\n\
+ nFilm details: https://evenwebb.github.io/wtw-cinemas/films/elsinore.html
 LOCATION:WTW Cinemas Truro
 URL:https://wtwcinemas.co.uk/truro/film/5756/elsinore
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:5a355359eb90afdf50230d9a220ee7597034e660@wtw-cinemas
-DTSTAMP:20261206T182310Z
+DTSTAMP:20261207T232802Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
 SUMMARY:Götterdämmerung - Royal Ballet & Opera 26-27 Season @ WTW Truro
@@ -310,7 +345,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:4709a025afd1b1f4afb02b49a982cb0977272d6f@wtw-cinemas
-DTSTAMP:20261206T182310Z
+DTSTAMP:20261207T232802Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Ice Age: Boiling Point @ WTW Truro
@@ -329,7 +364,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:01c017eb1c47497ec52ca52e548f60862e05b8f5@wtw-cinemas
-DTSTAMP:20261206T182310Z
+DTSTAMP:20261207T232802Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Narnia: The Magician's Nephew @ WTW Truro
@@ -348,7 +383,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:c2565c65a3b5ab28cfb5613c66cb911865d54e3e@wtw-cinemas
-DTSTAMP:20261206T182310Z
+DTSTAMP:20261207T232802Z
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
 SUMMARY:National Theatre Live: The Motive and the Cue @ WTW Truro
@@ -372,7 +407,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:818a8655cbdc6a27fc37ef655d4205d23259582a@wtw-cinemas
-DTSTAMP:20261206T182310Z
+DTSTAMP:20261207T232802Z
 DTSTART;VALUE=DATE:20270223
 DTEND;VALUE=DATE:20270224
 SUMMARY:Così Fan Tutte - Royal Ballet & Opera 26-27 Season @ WTW Truro
@@ -401,7 +436,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:b330651b4171ec64cbc026d9113cae38298fe86f@wtw-cinemas
-DTSTAMP:20261206T182310Z
+DTSTAMP:20261207T232802Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:Gatto @ WTW Truro
@@ -421,28 +456,28 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:ecaa74767d4489b44f71eb4bfd4e1d3a3928ed68@wtw-cinemas
-DTSTAMP:20261206T182310Z
+DTSTAMP:20261207T232802Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
 SUMMARY:Sonic the Hedgehog 4 @ WTW Truro
 DESCRIPTION:Sonic the Hedgehog 4 (2h)\nComedy\, Action\, Family\, Science F
- iction\n\nFrom a parallel universe where Eggman has won and rules the enti
- re world in Tel Aviv\, 2099\, alongside his best friend Zavok\, in a post-
- apocalyptic future\, Amy travels back to the present\, where Sonic\, Tails
- \, and Knuckles are\, to help them on a mission to travel through time\, d
- estroy the Deadly Six\, and collect the Time Stones before the dangerous p
- ost-apocalyptic future timeline becomes reality.\n\nStarring: Ben Schwartz
- \, Jim Carrey\, Kristen Bell\, Idris Elba\, Keanu Reeves\, James Marsden\n
- \nFilm release at WTW Cinemas Truro\nBook tickets: https://wtwcinemas.co.u
- k/truro/film/5760/sonic-the-hedgehog-4\n\nFilm details: https://evenwebb.g
- ithub.io/wtw-cinemas/films/sonic-the-hedgehog-4.html
+ iction\n\nWhen a new threat emerges from a fractured timeline\, Team Sonic
+  finds themselves facing an adventure unlike anything they've encountered 
+ before. With the Chaos Emeralds scattered across different periods in time
+ \, Sonic—alongside new friends and old—must journey through the past\, pre
+ sent\, and future to recover them before a dangerous alternate timeline be
+ comes reality.\n\nStarring: Ben Schwartz\, Jim Carrey\, Kristen Bell\, Idr
+ is Elba\, Keanu Reeves\, James Marsden\n\nFilm release at WTW Cinemas Trur
+ o\nBook tickets: https://wtwcinemas.co.uk/truro/film/5760/sonic-the-hedgeh
+ og-4\n\nFilm details: https://evenwebb.github.io/wtw-cinemas/films/sonic-t
+ he-hedgehog-4.html
 LOCATION:WTW Cinemas Truro
 URL:https://wtwcinemas.co.uk/truro/film/5760/sonic-the-hedgehog-4
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:b20decd0830713fb922fe47e26b79135c3fb67d4@wtw-cinemas
-DTSTAMP:20261206T182310Z
+DTSTAMP:20261207T232802Z
 DTSTART;VALUE=DATE:20270323
 DTEND;VALUE=DATE:20270324
 SUMMARY:Alice's Adventures In Wonderland - Royal Ballet & Opera 26-27 Seaso
@@ -463,7 +498,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:8b7441118300fd153816b47696db2d14f05735b5@wtw-cinemas
-DTSTAMP:20261206T182310Z
+DTSTAMP:20261207T232802Z
 DTSTART;VALUE=DATE:20270422
 DTEND;VALUE=DATE:20270423
 SUMMARY:Swan Lake - Royal Ballet & Opera 26-27 Season @ WTW Truro
@@ -486,7 +521,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:730cfb44246a6b9eb749fc0a1da8d0f943d89e85@wtw-cinemas
-DTSTAMP:20261206T182310Z
+DTSTAMP:20261207T232802Z
 DTSTART;VALUE=DATE:20270430
 DTEND;VALUE=DATE:20270501
 SUMMARY:The Legend of Zelda @ WTW Truro
@@ -503,7 +538,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:62ad9a3e4ae7f83555ab0fe3c1eae7ef83f86d7b@wtw-cinemas
-DTSTAMP:20261206T182310Z
+DTSTAMP:20261207T232802Z
 DTSTART;VALUE=DATE:20270505
 DTEND;VALUE=DATE:20270506
 SUMMARY:Tosca - Royal Ballet & Opera 26-27 Season @ WTW Truro
@@ -526,7 +561,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:854f1fd21d92ec61dda7dc121fb7a635cadddd34@wtw-cinemas
-DTSTAMP:20261206T182310Z
+DTSTAMP:20261207T232802Z
 DTSTART;VALUE=DATE:20270511
 DTEND;VALUE=DATE:20270512
 SUMMARY:Monet - Exhibition On Screen @ WTW Truro
@@ -544,7 +579,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:93a18ed5faecc85ba95f74e974c66c8f8d8812b8@wtw-cinemas
-DTSTAMP:20261206T182310Z
+DTSTAMP:20261207T232802Z
 DTSTART;VALUE=DATE:20270525
 DTEND;VALUE=DATE:20270526
 SUMMARY:Romeo And Juliet - Royal Ballet & Opera 26-27 Season @ WTW Truro
@@ -568,7 +603,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:37e4fd4bdecceba302b948a5a8faa86cd9a5e45b@wtw-cinemas
-DTSTAMP:20261206T182310Z
+DTSTAMP:20261207T232802Z
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 SUMMARY:Shrek 5 @ WTW Truro
@@ -587,7 +622,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:ca4af735057cffe4a3492e9a5bf396d9970651f8@wtw-cinemas
-DTSTAMP:20261206T182310Z
+DTSTAMP:20261207T232802Z
 DTSTART;VALUE=DATE:20270828
 DTEND;VALUE=DATE:20270829
 SUMMARY:André Rieu's 2027 Maastricht Concert @ WTW Truro
