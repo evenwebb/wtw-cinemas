@@ -10,7 +10,7 @@ X-WR-CALDESC:Upcoming movie premieres at WTW Cinemas Wadebridge
 X-WR-TIMEZONE:Europe/London
 BEGIN:VEVENT
 UID:cfadf8481755be6943651a354bcd9c7f198d7319@wtw-cinemas
-DTSTAMP:20261207T232802Z
+DTSTAMP:20261208T213934Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Die Hard @ WTW Wadebridge
@@ -29,7 +29,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:654c91c1336c58188b76a1e4db75a9912088802b@wtw-cinemas
-DTSTAMP:20261207T232802Z
+DTSTAMP:20261208T213934Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Avengers: Doomsday @ WTW Wadebridge
@@ -47,7 +47,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:5ae7d4881702693a9355d4cf060bf3ca4c28783a@wtw-cinemas
-DTSTAMP:20261207T232802Z
+DTSTAMP:20261208T213934Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Dune: Part Three @ WTW Wadebridge
@@ -70,7 +70,7 @@ SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:1e1c45698042ddb5e68b774e862f5f3a527edd76@wtw-cinemas
-DTSTAMP:20261207T232802Z
+DTSTAMP:20261208T213934Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:The Angry Birds Movie 3 @ WTW Wadebridge
@@ -87,7 +87,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:d57df00005ba739cee61d719e3e33f88fb670a63@wtw-cinemas
-DTSTAMP:20261207T232802Z
+DTSTAMP:20261208T213934Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Jumanji: Open World @ WTW Wadebridge
@@ -105,7 +105,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:740d339d0a36578997b5d17dbcd6b0c2184a2135@wtw-cinemas
-DTSTAMP:20261207T232802Z
+DTSTAMP:20261208T213934Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:La Bola Negra @ WTW Wadebridge
@@ -122,27 +122,27 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:def4c0524bca086f254efe3d282f5b941e347087@wtw-cinemas
-DTSTAMP:20261207T232802Z
+DTSTAMP:20261208T213934Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Werwulf @ WTW Wadebridge
-DESCRIPTION:Werwulf (2h)\nHorror\, Drama\n\nA harrowing tale of devotion\, 
- damnation and the devil within.\n\nStarring: Aaron Taylor-Johnson\, Lily-R
- ose Depp\, Willem Dafoe\, Bodhi Rae Breathnach\, Ralph Ineson\, Vidal Arzo
- ni\n\nFilm release at WTW Cinemas Wadebridge\nBook tickets: https://wtwcin
- emas.co.uk/wadebridge/film/5792/werwulf\n\nFilm details: https://evenwebb.
- github.io/wtw-cinemas/films/werwulf.html
+DESCRIPTION:Werwulf (2h)\nHorror\, Drama\, Mystery\, Thriller\n\nA harrowin
+ g tale of devotion\, damnation and the devil within.\n\nStarring: Aaron Ta
+ ylor-Johnson\, Lily-Rose Depp\, Willem Dafoe\, Bodhi Rae Breathnach\, Ralp
+ h Ineson\, Vidal Arzoni\n\nFilm release at WTW Cinemas Wadebridge\nBook ti
+ ckets: https://wtwcinemas.co.uk/wadebridge/film/5792/werwulf\n\nFilm detai
+ ls: https://evenwebb.github.io/wtw-cinemas/films/werwulf.html
 LOCATION:WTW Cinemas Wadebridge
 URL:https://wtwcinemas.co.uk/wadebridge/film/5792/werwulf
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:1363352b38a2092301be67aea829904b419a8a48@wtw-cinemas
-DTSTAMP:20261207T232802Z
+DTSTAMP:20261208T213934Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Paper Tiger @ WTW Wadebridge
-DESCRIPTION:Paper Tiger (1h 55min)\n★★★★☆\nCrime\, Drama\, Thriller\n\nTwo 
+DESCRIPTION:Paper Tiger (1h 55min)\n★★★☆☆\nCrime\, Drama\, Thriller\n\nTwo 
  brothers become entangled in a scheme that turns out to be too good to be 
  true. As they try to navigate their way through the dangerous world of the
   Russian mafia\, family bonds begin to fray with life-altering consequence
@@ -156,8 +156,28 @@ URL:https://wtwcinemas.co.uk/wadebridge/film/5795/paper-tiger
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
+UID:29a6470c929e415385d2244038686e33fe4148d4@wtw-cinemas
+DTSTAMP:20261208T213934Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Children of Blood and Bone @ WTW Wadebridge
+DESCRIPTION:Children of Blood and Bone (2h 26min)\nFantasy\, Action\, Adven
+ ture\n\nIn the world of Orïsha\, a young woman goes on a quest to reclaim 
+ the magic that was violently stolen from her people. She and her brother a
+ lly with the daughter and son of the king to fight back against his brutal
+  rule.\n\nStarring: Thuso Mbedu\, Damson Idris\, Amandla Stenberg\, Tosin 
+ Cole\, Viola Davis\, Cynthia Erivo\n\nFilm release at WTW Cinemas Wadebrid
+ ge\nBook tickets: https://wtwcinemas.co.uk/wadebridge/film/5807/children-o
+ f-blood-and-bone\n\nFilm details: https://evenwebb.github.io/wtw-cinemas/f
+ ilms/children-of-blood-and-bone.html
+LOCATION:WTW Cinemas Wadebridge
+URL:https://wtwcinemas.co.uk/wadebridge/film/5807/children-of-blood-and-bon
+ e
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
 UID:9bf194c331b0e5badd29c5ca6acac3da38983639@wtw-cinemas
-DTSTAMP:20261207T232802Z
+DTSTAMP:20261208T213934Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:National Theatre Live: Hay Fever @ WTW Wadebridge
@@ -188,7 +208,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:e946202c3d79e6b82fe3dcdbdbb3fc21048e609e@wtw-cinemas
-DTSTAMP:20261207T232802Z
+DTSTAMP:20261208T213934Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Renoir & Love - Exhibition On Screen @ WTW Wadebridge
@@ -210,7 +230,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:9103b988c7486fd82cbbdafcb54e2d25babb2825@wtw-cinemas
-DTSTAMP:20261207T232802Z
+DTSTAMP:20261208T213934Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:La Fanciulla Del West - Royal Ballet & Opera 26-27 Season @ WTW Wad
@@ -241,7 +261,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:ff091399d78feb2ab718d3deac0e113a999a2d94@wtw-cinemas
-DTSTAMP:20261207T232802Z
+DTSTAMP:20261208T213934Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:Onwards and Sideways @ WTW Wadebridge
@@ -261,7 +281,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:b0f7758cdec69ab14013c1e402094d7da5128e02@wtw-cinemas
-DTSTAMP:20261207T232802Z
+DTSTAMP:20261208T213934Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Elsinore @ WTW Wadebridge
@@ -279,7 +299,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:561f682c0c18af56edaad91535c9c258ba76003a@wtw-cinemas
-DTSTAMP:20261207T232802Z
+DTSTAMP:20261208T213934Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
 SUMMARY:Götterdämmerung - Royal Ballet & Opera 26-27 Season @ WTW Wadebridg
@@ -307,8 +327,29 @@ URL:https://wtwcinemas.co.uk/wadebridge/film/5560/gtterdmmerung-royal-balle
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
+UID:ff10b8462ca041f345224894222b04cb2730d05f@wtw-cinemas
+DTSTAMP:20261208T213934Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:CoComelon: The Movie @ WTW Wadebridge
+DESCRIPTION:CoComelon: The Movie\nAnimation\, Family\, Adventure\, Fantasy\
+ , Comedy\n\nJJ embarks on the biggest adventure of his life: Kindergarten.
+  But when\, on his first day at school\, JJ discovers that his beloved stu
+ ffed bear Boba has gone missing\, JJ and his friends Cody\, CeCe and Nina 
+ will begin a quest that will transport them into a magical land ruled by P
+ rincess Harmony\, who has created a world with one rule: No singing.\n\nSt
+ arring: Connor Esterson\, Camden Brooks\, Aerina DeBoer\, Olivia London Le
+ yva\, SZA\, Ike Barinholtz\n\nFilm release at WTW Cinemas Wadebridge\nBook
+  tickets: https://wtwcinemas.co.uk/wadebridge/film/5808/cocomelon-the-movi
+ e\n\nFilm details: https://evenwebb.github.io/wtw-cinemas/films/cocomelon-
+ the-movie.html
+LOCATION:WTW Cinemas Wadebridge
+URL:https://wtwcinemas.co.uk/wadebridge/film/5808/cocomelon-the-movie
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
 UID:c627e67fb77b6d72de3773c76ded9f2a92f3fdf1@wtw-cinemas
-DTSTAMP:20261207T232802Z
+DTSTAMP:20261208T213934Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Ice Age: Boiling Point @ WTW Wadebridge
@@ -327,7 +368,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:d5880b3ec502cac347c627ca58c3b58f309ccc1a@wtw-cinemas
-DTSTAMP:20261207T232802Z
+DTSTAMP:20261208T213934Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Narnia: The Magician's Nephew @ WTW Wadebridge
@@ -347,7 +388,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:94046208213e649f1c4e4c75e8c523b87423883a@wtw-cinemas
-DTSTAMP:20261207T232802Z
+DTSTAMP:20261208T213934Z
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
 SUMMARY:National Theatre Live: The Motive and the Cue @ WTW Wadebridge
@@ -371,7 +412,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:8a425195a90364c9afb77d5e7aabfc1fdb6802d9@wtw-cinemas
-DTSTAMP:20261207T232802Z
+DTSTAMP:20261208T213934Z
 DTSTART;VALUE=DATE:20270223
 DTEND;VALUE=DATE:20270224
 SUMMARY:Così Fan Tutte - Royal Ballet & Opera 26-27 Season @ WTW Wadebridge
@@ -399,8 +440,27 @@ URL:https://wtwcinemas.co.uk/wadebridge/film/5561/cos-fan-tutte-royal-balle
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
+UID:c49bc1ea607663386d0a11d84fdaf1b279068e0c@wtw-cinemas
+DTSTAMP:20261208T213934Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:The Thomas Crown Affair @ WTW Wadebridge
+DESCRIPTION:The Thomas Crown Affair (1h 53min)\n★★★☆☆\nDrama\, Crime\, Roma
+ nce\n\nBored billionaire executive Thomas Crown decides to plan a robbery 
+ and assigns a professional agent with the right information to the job. Ho
+ wever\, Crown is soon betrayed yet cannot blow his cover as he’s fallen in
+  love.\n\nStarring: Pierce Brosnan\, Rene Russo\, Denis Leary\, Frankie Fa
+ ison\, Faye Dunaway\, Esther Cañadas\n\nFilm release at WTW Cinemas Wadebr
+ idge\nBook tickets: https://wtwcinemas.co.uk/wadebridge/film/5806/the-thom
+ as-crown-affair\n\nFilm details: https://evenwebb.github.io/wtw-cinemas/fi
+ lms/the-thomas-crown-affair.html
+LOCATION:WTW Cinemas Wadebridge
+URL:https://wtwcinemas.co.uk/wadebridge/film/5806/the-thomas-crown-affair
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
 UID:75ac1128e4acaf721dbe0eb069d47f11ad976331@wtw-cinemas
-DTSTAMP:20261207T232802Z
+DTSTAMP:20261208T213934Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:Gatto @ WTW Wadebridge
@@ -420,29 +480,42 @@ URL:https://wtwcinemas.co.uk/wadebridge/film/5759/gatto
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
+UID:06696054ee3d618774c416698b2c990746c960f0@wtw-cinemas
+DTSTAMP:20261208T213934Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:The Nightingale @ WTW Wadebridge
+DESCRIPTION:The Nightingale\nDrama\n\nTwo sisters are forced to embark on s
+ eparate courageous\, dangerous paths in a fight for survival and freedom d
+ uring World War II.\n\nStarring: Elle Fanning\, Dakota Fanning\, Mark Ryla
+ nce\, Shira Haas\, Edmund Donovan\, Luke Newton\n\nFilm release at WTW Cin
+ emas Wadebridge\nBook tickets: https://wtwcinemas.co.uk/wadebridge/film/58
+ 09/the-nightingale\n\nFilm details: https://evenwebb.github.io/wtw-cinemas
+ /films/the-nightingale.html
+LOCATION:WTW Cinemas Wadebridge
+URL:https://wtwcinemas.co.uk/wadebridge/film/5809/the-nightingale
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
 UID:1d885e0d63dd3db3757fa2fc870d22b1469d6b4a@wtw-cinemas
-DTSTAMP:20261207T232802Z
+DTSTAMP:20261208T213934Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
 SUMMARY:Sonic the Hedgehog 4 @ WTW Wadebridge
 DESCRIPTION:Sonic the Hedgehog 4 (2h)\nComedy\, Action\, Family\, Science F
- iction\n\nWhen a new threat emerges from a fractured timeline\, Team Sonic
-  finds themselves facing an adventure unlike anything they've encountered 
- before. With the Chaos Emeralds scattered across different periods in time
- \, Sonic—alongside new friends and old—must journey through the past\, pre
- sent\, and future to recover them before a dangerous alternate timeline be
- comes reality.\n\nStarring: Ben Schwartz\, Jim Carrey\, Kristen Bell\, Idr
- is Elba\, Keanu Reeves\, James Marsden\n\nFilm release at WTW Cinemas Wade
- bridge\nBook tickets: https://wtwcinemas.co.uk/wadebridge/film/5760/sonic-
- the-hedgehog-4\n\nFilm details: https://evenwebb.github.io/wtw-cinemas/fil
- ms/sonic-the-hedgehog-4.html
+ iction\n\nThe fourth installment in the Sonic the Hedgehog film franchise.
+  Plot TBA.\n\nStarring: Ben Schwartz\, Jim Carrey\, Kristen Bell\, Idris E
+ lba\, Keanu Reeves\, James Marsden\n\nFilm release at WTW Cinemas Wadebrid
+ ge\nBook tickets: https://wtwcinemas.co.uk/wadebridge/film/5760/sonic-the-
+ hedgehog-4\n\nFilm details: https://evenwebb.github.io/wtw-cinemas/films/s
+ onic-the-hedgehog-4.html
 LOCATION:WTW Cinemas Wadebridge
 URL:https://wtwcinemas.co.uk/wadebridge/film/5760/sonic-the-hedgehog-4
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:90b7dba09378dd2d2a02950b9857a9b76935acbe@wtw-cinemas
-DTSTAMP:20261207T232802Z
+DTSTAMP:20261208T213934Z
 DTSTART;VALUE=DATE:20270323
 DTEND;VALUE=DATE:20270324
 SUMMARY:Alice's Adventures In Wonderland - Royal Ballet & Opera 26-27 Seaso
@@ -462,8 +535,29 @@ URL:https://wtwcinemas.co.uk/wadebridge/film/5562/alices-adventures-in-wond
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
+UID:789e390dc3a7f2601b8dcb0bf94cbd01eef9d295@wtw-cinemas
+DTSTAMP:20261208T213934Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:Godzilla x Kong: Supernova @ WTW Wadebridge
+DESCRIPTION:Godzilla x Kong: Supernova\nScience Fiction\, Action\, Adventur
+ e\n\nGodzilla and Kong are back\, bigger than ever. When a mysterious cosm
+ ic threat crashes on Earth\, nature is turned on itself and catastrophic T
+ itan activity breaks out all over the world. Kong is infected and turned i
+ nto a foe\, while Godzilla is faced with his deadliest opponent to date. N
+ ow people and the Titans must join forces to prevent a global disaster.\n\
+ nStarring: Kaitlyn Dever\, Dan Stevens\, Jack O'Connell\, Delroy Lindo\, M
+ atthew Modine\, Alycia Debnam-Carey\n\nFilm release at WTW Cinemas Wadebri
+ dge\nBook tickets: https://wtwcinemas.co.uk/wadebridge/film/5801/godzilla-
+ x-kong-supernova\n\nFilm details: https://evenwebb.github.io/wtw-cinemas/f
+ ilms/godzilla-x-kong-supernova.html
+LOCATION:WTW Cinemas Wadebridge
+URL:https://wtwcinemas.co.uk/wadebridge/film/5801/godzilla-x-kong-supernova
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
 UID:5020767395f525964cf68b2a2f14235211fb48ac@wtw-cinemas
-DTSTAMP:20261207T232802Z
+DTSTAMP:20261208T213934Z
 DTSTART;VALUE=DATE:20270422
 DTEND;VALUE=DATE:20270423
 SUMMARY:Swan Lake - Royal Ballet & Opera 26-27 Season @ WTW Wadebridge
@@ -487,7 +581,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:2e14adb556693912d965465f73875eef7c6aa064@wtw-cinemas
-DTSTAMP:20261207T232802Z
+DTSTAMP:20261208T213934Z
 DTSTART;VALUE=DATE:20270430
 DTEND;VALUE=DATE:20270501
 SUMMARY:The Legend of Zelda @ WTW Wadebridge
@@ -503,8 +597,28 @@ URL:https://wtwcinemas.co.uk/wadebridge/film/5761/the-legend-of-zelda
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
+UID:9b6af75eb2b1d8c6cf704a449012781a89900f0d@wtw-cinemas
+DTSTAMP:20261208T213934Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+SUMMARY:Beach Read @ WTW Wadebridge
+DESCRIPTION:Beach Read\nRomance\, Comedy\n\nWhen an idealistic romance nove
+ list and a cynical literary fiction writer—rival authors with dramatically
+  opposing worldviews and a serious case of writer's block—unexpectedly fin
+ d themselves living next door to each other in a small Lake Michigan beach
+  town for the summer\, they strike an unlikely bet to swap genres and the 
+ lines between fiction and romance begin to blur.\n\nStarring: Phoebe Dynev
+ or\, Patrick Schwarzenegger\, Kevin Bacon\, Andie MacDowell\, Tig Notaro\,
+  Kristin Davis\n\nFilm release at WTW Cinemas Wadebridge\nBook tickets: ht
+ tps://wtwcinemas.co.uk/wadebridge/film/5811/beach-read\n\nFilm details: ht
+ tps://evenwebb.github.io/wtw-cinemas/films/beach-read.html
+LOCATION:WTW Cinemas Wadebridge
+URL:https://wtwcinemas.co.uk/wadebridge/film/5811/beach-read
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
 UID:0d381b6f83ecf059f6b8cf4d4cc1d1314cba8361@wtw-cinemas
-DTSTAMP:20261207T232802Z
+DTSTAMP:20261208T213934Z
 DTSTART;VALUE=DATE:20270505
 DTEND;VALUE=DATE:20270506
 SUMMARY:Tosca - Royal Ballet & Opera 26-27 Season @ WTW Wadebridge
@@ -527,7 +641,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:0f9467c209ba97b79605fee9149fe794b2e844b8@wtw-cinemas
-DTSTAMP:20261207T232802Z
+DTSTAMP:20261208T213934Z
 DTSTART;VALUE=DATE:20270511
 DTEND;VALUE=DATE:20270512
 SUMMARY:Monet - Exhibition On Screen @ WTW Wadebridge
@@ -546,7 +660,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:389f8f13806597cf250c31d49ba3b7bef6262567@wtw-cinemas
-DTSTAMP:20261207T232802Z
+DTSTAMP:20261208T213934Z
 DTSTART;VALUE=DATE:20270525
 DTEND;VALUE=DATE:20270526
 SUMMARY:Romeo And Juliet - Royal Ballet & Opera 26-27 Season @ WTW Wadebrid
@@ -571,8 +685,49 @@ URL:https://wtwcinemas.co.uk/wadebridge/film/5565/romeo-and-juliet-royal-ba
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
+UID:c883f8226738fafba4ef2109ad1fe891b6f64af9@wtw-cinemas
+DTSTAMP:20261208T213934Z
+DTSTART;VALUE=DATE:20270526
+DTEND;VALUE=DATE:20270527
+SUMMARY:Star Wars: Starfighter @ WTW Wadebridge
+DESCRIPTION:Star Wars: Starfighter\nScience Fiction\, Adventure\, Action\n\
+ nWhen cynical rogue Kade Auberon is confronted by his mysterious past\, he
+  is hurled into a dangerous adventure across the galaxy that puts him on a
+  crash course with destiny.\n\nStarring: Ryan Gosling\, Flynn Gray\, Mia G
+ oth\, Matt Smith\, Aaron Pierre\, Jamael Westman\n\nFilm release at WTW Ci
+ nemas Wadebridge\nBook tickets: https://wtwcinemas.co.uk/wadebridge/film/5
+ 800/star-wars-starfighter\n\nFilm details: https://evenwebb.github.io/wtw-
+ cinemas/films/star-wars-starfighter.html
+LOCATION:WTW Cinemas Wadebridge
+URL:https://wtwcinemas.co.uk/wadebridge/film/5800/star-wars-starfighter
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:8ef7c6c91210ef70a7752c348c62205454fe215e@wtw-cinemas
+DTSTAMP:20261208T213934Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270617
+SUMMARY:Spider-Man: Beyond the Spider-Verse @ WTW Wadebridge
+DESCRIPTION:Spider-Man: Beyond the Spider-Verse\nAnimation\, Action\, Adven
+ ture\, Science Fiction\n\nHunted by Miguel O'Hara's Spider Society and unc
+ ertain whether he can trust the friends who once stood beside him\, Miles 
+ finds himself trapped in a universe where he comes face-to-face with the P
+ rowler - an alternate version of himself who never became Spider-Man. With
+  his father's life at stake\, Miles has to find his way home and fight to 
+ change a future he refuses to believe is already written.\n\nStarring: Sha
+ meik Moore\, Jharrel Jerome\, Brian Tyree Henry\, Oscar Isaac\, Hailee Ste
+ infeld\, Luna Lauren Vélez\n\nFilm release at WTW Cinemas Wadebridge\nBook
+  tickets: https://wtwcinemas.co.uk/wadebridge/film/5802/spiderman-beyond-t
+ he-spiderverse\n\nFilm details: https://evenwebb.github.io/wtw-cinemas/fil
+ ms/spider-man-beyond-the-spider-verse.html
+LOCATION:WTW Cinemas Wadebridge
+URL:https://wtwcinemas.co.uk/wadebridge/film/5802/spiderman-beyond-the-spid
+ erverse
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
 UID:5c4bc8c394564f028e6747e08e5eec8074c556d5@wtw-cinemas
-DTSTAMP:20261207T232802Z
+DTSTAMP:20261208T213934Z
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 SUMMARY:Shrek 5 @ WTW Wadebridge
@@ -590,8 +745,41 @@ URL:https://wtwcinemas.co.uk/wadebridge/film/5762/shrek-5
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
+UID:1fe66a6e707fb434c0bd0d99fde907bb1ca885db@wtw-cinemas
+DTSTAMP:20261208T213934Z
+DTSTART;VALUE=DATE:20270722
+DTEND;VALUE=DATE:20270723
+SUMMARY:A Minecraft Movie Squared @ WTW Wadebridge
+DESCRIPTION:A Minecraft Movie Squared\nFamily\, Fantasy\, Comedy\, Adventur
+ e\n\nThe second installment in the franchise. Plot TBA.\n\nStarring: Jason
+  Momoa\, Jack Black\, Kirsten Dunst\, Danielle Brooks\, Matt Berry\, Jenni
+ fer Coolidge\n\nFilm release at WTW Cinemas Wadebridge\nBook tickets: http
+ s://wtwcinemas.co.uk/wadebridge/film/5803/a-minecraft-movie-squared\n\nFil
+ m details: https://evenwebb.github.io/wtw-cinemas/films/a-minecraft-movie-
+ squared.html
+LOCATION:WTW Cinemas Wadebridge
+URL:https://wtwcinemas.co.uk/wadebridge/film/5803/a-minecraft-movie-squared
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:10738618d85c23470ebf04f73e5c4a6c39f7be63@wtw-cinemas
+DTSTAMP:20261208T213934Z
+DTSTART;VALUE=DATE:20270804
+DTEND;VALUE=DATE:20270805
+SUMMARY:The Bluey Movie @ WTW Wadebridge
+DESCRIPTION:The Bluey Movie\nAnimation\, Family\, Comedy\n\nOn an action-pa
+ cked day\, a big surprise changes everything for Bluey and her family.\n\n
+ Starring: Melanie Zanetti\, Dave McCormack\n\nFilm release at WTW Cinemas 
+ Wadebridge\nBook tickets: https://wtwcinemas.co.uk/wadebridge/film/5804/th
+ e-bluey-movie\n\nFilm details: https://evenwebb.github.io/wtw-cinemas/film
+ s/the-bluey-movie.html
+LOCATION:WTW Cinemas Wadebridge
+URL:https://wtwcinemas.co.uk/wadebridge/film/5804/the-bluey-movie
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
 UID:a8a01c90131d848556ce8e6785264e8ad7273dc4@wtw-cinemas
-DTSTAMP:20261207T232802Z
+DTSTAMP:20261208T213934Z
 DTSTART;VALUE=DATE:20270828
 DTEND;VALUE=DATE:20270829
 SUMMARY:André Rieu's 2027 Maastricht Concert @ WTW Wadebridge
@@ -606,6 +794,25 @@ DESCRIPTION:André Rieu's 2027 Maastricht Concert (2h 26min)\nMusic\n\nFor m
 LOCATION:WTW Cinemas Wadebridge
 URL:https://wtwcinemas.co.uk/wadebridge/film/5794/andr-rieus-2027-maastrich
  t-concert
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:a71d6a6c2ac32e922951988830da06826f4a24b2@wtw-cinemas
+DTSTAMP:20261208T213934Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270902
+SUMMARY:The Simpsons vs. the Future: The Movie @ WTW Wadebridge
+DESCRIPTION:The Simpsons vs. the Future: The Movie\nAnimation\, Comedy\, Sc
+ ience Fiction\n\nTwenty years after their big-screen debut\, the Simpsons 
+ are back in theaters\, and this time they’re taking on their future selves
+ .\n\nStarring: Dan Castellaneta\, Julie Kavner\, Nancy Cartwright\, Yeardl
+ ey Smith\n\nFilm release at WTW Cinemas Wadebridge\nBook tickets: https://
+ wtwcinemas.co.uk/wadebridge/film/5805/the-simpsons-vs-the-future-the-movie
+ \n\nFilm details: https://evenwebb.github.io/wtw-cinemas/films/the-simpson
+ s-vs-the-future-the-movie.html
+LOCATION:WTW Cinemas Wadebridge
+URL:https://wtwcinemas.co.uk/wadebridge/film/5805/the-simpsons-vs-the-futur
+ e-the-movie
 SEQUENCE:0
 END:VEVENT
 END:VCALENDAR
