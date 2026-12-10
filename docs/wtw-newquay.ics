@@ -10,7 +10,7 @@ X-WR-CALDESC:Upcoming movie premieres at WTW Cinemas Newquay
 X-WR-TIMEZONE:Europe/London
 BEGIN:VEVENT
 UID:e8918e859100d18ca23386c03900e0ee9b40785b@wtw-cinemas
-DTSTAMP:20261208T213934Z
+DTSTAMP:20261210T002726Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:THIS SYMPHONY MAY CONTAIN HOPE. @ WTW Newquay
@@ -32,7 +32,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:7edba74056498f6afb93a8b9beb82786d9f5ee70@wtw-cinemas
-DTSTAMP:20261208T213934Z
+DTSTAMP:20261210T002726Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:See It First - Dune: Part Three @ WTW Newquay
@@ -50,7 +50,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:744a6a063776624f07c93b55bffc8287e735befa@wtw-cinemas
-DTSTAMP:20261208T213934Z
+DTSTAMP:20261210T002726Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Avengers: Doomsday @ WTW Newquay
@@ -68,7 +68,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:ef88d4ef1eafdf0c4b9446b04ff564acf536adb5@wtw-cinemas
-DTSTAMP:20261208T213934Z
+DTSTAMP:20261210T002726Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Dune: Part Three @ WTW Newquay
@@ -91,7 +91,7 @@ SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:e6e3d5616c086f2b5f283ddb78cea1b5908ccc04@wtw-cinemas
-DTSTAMP:20261208T213934Z
+DTSTAMP:20261210T002726Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:The Angry Birds Movie 3 @ WTW Newquay
@@ -108,7 +108,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:44e65ff4d37973e4a79973e99e18d1f78b0fd4ab@wtw-cinemas
-DTSTAMP:20261208T213934Z
+DTSTAMP:20261210T002726Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Jumanji: Open World @ WTW Newquay
@@ -126,7 +126,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:e1013d6989b33000e5ea49abd8abdfd9e5d27f85@wtw-cinemas
-DTSTAMP:20261208T213934Z
+DTSTAMP:20261210T002726Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:La Bola Negra @ WTW Newquay
@@ -143,23 +143,23 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:9e41cb4cf497e5334ec0c0788e5b0874c89763be@wtw-cinemas
-DTSTAMP:20261208T213934Z
+DTSTAMP:20261210T002726Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Werwulf @ WTW Newquay
-DESCRIPTION:Werwulf (2h)\nHorror\, Drama\, Mystery\, Thriller\n\nA harrowin
- g tale of devotion\, damnation and the devil within.\n\nStarring: Aaron Ta
- ylor-Johnson\, Lily-Rose Depp\, Willem Dafoe\, Bodhi Rae Breathnach\, Ralp
- h Ineson\, Vidal Arzoni\n\nFilm release at WTW Cinemas Newquay\nBook ticke
- ts: https://wtwcinemas.co.uk/newquay/film/5792/werwulf\n\nFilm details: ht
- tps://evenwebb.github.io/wtw-cinemas/films/werwulf.html
+DESCRIPTION:Werwulf (2h 1min)\nHorror\, Drama\, Mystery\, Thriller\n\nA har
+ rowing tale of devotion\, damnation and the devil within.\n\nStarring: Aar
+ on Taylor-Johnson\, Lily-Rose Depp\, Willem Dafoe\, Vidal Arzoni\, Bodhi R
+ ae Breathnach\, Ralph Ineson\n\nFilm release at WTW Cinemas Newquay\nBook 
+ tickets: https://wtwcinemas.co.uk/newquay/film/5792/werwulf\n\nFilm detail
+ s: https://evenwebb.github.io/wtw-cinemas/films/werwulf.html
 LOCATION:WTW Cinemas Newquay
 URL:https://wtwcinemas.co.uk/newquay/film/5792/werwulf
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:15aaeaad4c87c4dc235bfcd44ff0b28df6aaf15d@wtw-cinemas
-DTSTAMP:20261208T213934Z
+DTSTAMP:20261210T002726Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Paper Tiger @ WTW Newquay
@@ -177,7 +177,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:4b1cdb84233dee965b4e84fa1fa5e80f9025c181@wtw-cinemas
-DTSTAMP:20261208T213934Z
+DTSTAMP:20261210T002726Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Children of Blood and Bone @ WTW Newquay
@@ -196,7 +196,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:d623748fdfdffb770a06284a285c314a1a8ef0bb@wtw-cinemas
-DTSTAMP:20261208T213934Z
+DTSTAMP:20261210T002726Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:National Theatre Live: Hay Fever @ WTW Newquay
@@ -227,7 +227,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:547f052acae49aabe1bdbbcf7d0ae862d08c3a4a@wtw-cinemas
-DTSTAMP:20261208T213934Z
+DTSTAMP:20261210T002726Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:THE GEORGE GREENOUGH EXPERIENCE SHOW @ WTW Newquay
@@ -245,7 +245,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:32d4e5f38a17949d5cc00ed101bf8137f4bf9b8d@wtw-cinemas
-DTSTAMP:20261208T213934Z
+DTSTAMP:20261210T002726Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:La Fanciulla Del West - Royal Ballet & Opera 26-27 Season @ WTW New
@@ -276,7 +276,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:ad3ea926e033deb529671815db5c5ee576ed1c84@wtw-cinemas
-DTSTAMP:20261208T213934Z
+DTSTAMP:20261210T002726Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:Onwards and Sideways @ WTW Newquay
@@ -296,7 +296,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:444857168daf4ba7175f701df1ff0a3460600002@wtw-cinemas
-DTSTAMP:20261208T213934Z
+DTSTAMP:20261210T002726Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Elsinore @ WTW Newquay
@@ -314,7 +314,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:f6d39d9a60ae9727e36a26ae835afb5039c78136@wtw-cinemas
-DTSTAMP:20261208T213934Z
+DTSTAMP:20261210T002726Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
 SUMMARY:Götterdämmerung - Royal Ballet & Opera 26-27 Season @ WTW Newquay
@@ -342,7 +342,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:3e9fc4849955a3bb8b026376c57869bb43211f8a@wtw-cinemas
-DTSTAMP:20261208T213934Z
+DTSTAMP:20261210T002726Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
 SUMMARY:CoComelon: The Movie @ WTW Newquay
@@ -363,11 +363,11 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:73066a18ac879f30ff31f906298696434f4b74d9@wtw-cinemas
-DTSTAMP:20261208T213934Z
+DTSTAMP:20261210T002726Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Ice Age: Boiling Point @ WTW Newquay
-DESCRIPTION:Ice Age: Boiling Point (1h 43min)\nAdventure\, Animation\, Fami
+DESCRIPTION:Ice Age: Boiling Point (1h 28min)\nAdventure\, Animation\, Fami
  ly\, Comedy\n\nA dinosaur-and-lava-filled madcap adventure takes Manny\, S
  id\, Diego\, Ellie\, Buck\, acorn-obsessed Scrat – this time joined by Bab
  y Scrat and the enormous Jurassic Scrat – and the rest of the herd to visi
@@ -382,7 +382,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:29d6236bd9f411c2fbbc0ec913a0d1ea97d8575c@wtw-cinemas
-DTSTAMP:20261208T213934Z
+DTSTAMP:20261210T002726Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Narnia: The Magician's Nephew @ WTW Newquay
@@ -401,7 +401,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:7de2723200cdd816aecc45d87f3b10f19ef9699e@wtw-cinemas
-DTSTAMP:20261208T213934Z
+DTSTAMP:20261210T002726Z
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
 SUMMARY:National Theatre Live: The Motive and the Cue @ WTW Newquay
@@ -425,7 +425,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:8c8c4a85ce8eb65d740c2af8023c81beb387a7d4@wtw-cinemas
-DTSTAMP:20261208T213934Z
+DTSTAMP:20261210T002726Z
 DTSTART;VALUE=DATE:20270223
 DTEND;VALUE=DATE:20270224
 SUMMARY:Così Fan Tutte - Royal Ballet & Opera 26-27 Season @ WTW Newquay
@@ -454,7 +454,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:a42347777c17d9307bf07d71e248e616c99157bd@wtw-cinemas
-DTSTAMP:20261208T213934Z
+DTSTAMP:20261210T002726Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 SUMMARY:The Thomas Crown Affair @ WTW Newquay
@@ -473,7 +473,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:249513a8e2c357e97e044bc1ef7adbe134840537@wtw-cinemas
-DTSTAMP:20261208T213934Z
+DTSTAMP:20261210T002726Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:Gatto @ WTW Newquay
@@ -493,7 +493,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:0800ec8d74898274e735b71611c733c5e21bda31@wtw-cinemas
-DTSTAMP:20261208T213934Z
+DTSTAMP:20261210T002726Z
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270318
 SUMMARY:The Nightingale @ WTW Newquay
@@ -510,24 +510,28 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:8af76cf3f5065a91e8701cb8d060aef71888d230@wtw-cinemas
-DTSTAMP:20261208T213934Z
+DTSTAMP:20261210T002726Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
 SUMMARY:Sonic the Hedgehog 4 @ WTW Newquay
 DESCRIPTION:Sonic the Hedgehog 4 (2h)\nComedy\, Action\, Family\, Science F
- iction\n\nThe fourth installment in the Sonic the Hedgehog film franchise.
-  Plot TBA.\n\nStarring: Ben Schwartz\, Jim Carrey\, Kristen Bell\, Idris E
- lba\, Keanu Reeves\, James Marsden\n\nFilm release at WTW Cinemas Newquay\
- nBook tickets: https://wtwcinemas.co.uk/newquay/film/5760/sonic-the-hedgeh
- og-4\n\nFilm details: https://evenwebb.github.io/wtw-cinemas/films/sonic-t
- he-hedgehog-4.html
+ iction\n\nJust when life in Green Hills seems back to normal\, a mysteriou
+ s hammer-wielding hedgehog named Amy arrives to deliver a warning\; Sonic'
+ s arch nemesis Dr. Robotnik is alive and planning to rewrite history in or
+ der to rule the world. Now it's up to Sonic and his friends\, along with S
+ hadow\, to embark on a high-speed thrill ride through time to stop Robotni
+ k and his seemingly unstoppable new creation.\n\nStarring: Ben Schwartz\, 
+ Jim Carrey\, Kristen Bell\, Idris Elba\, Keanu Reeves\, James Marsden\n\nF
+ ilm release at WTW Cinemas Newquay\nBook tickets: https://wtwcinemas.co.uk
+ /newquay/film/5760/sonic-the-hedgehog-4\n\nFilm details: https://evenwebb.
+ github.io/wtw-cinemas/films/sonic-the-hedgehog-4.html
 LOCATION:WTW Cinemas Newquay
 URL:https://wtwcinemas.co.uk/newquay/film/5760/sonic-the-hedgehog-4
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:35f9e1444906984f7df24b2ed7df3a14a78d5fab@wtw-cinemas
-DTSTAMP:20261208T213934Z
+DTSTAMP:20261210T002726Z
 DTSTART;VALUE=DATE:20270323
 DTEND;VALUE=DATE:20270324
 SUMMARY:Alice's Adventures In Wonderland - Royal Ballet & Opera 26-27 Seaso
@@ -548,28 +552,29 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:3ab59fb6b8918afce626d447f93d48a7e967cc6a@wtw-cinemas
-DTSTAMP:20261208T213934Z
+DTSTAMP:20261210T002726Z
 DTSTART;VALUE=DATE:20270325
 DTEND;VALUE=DATE:20270326
 SUMMARY:Godzilla x Kong: Supernova @ WTW Newquay
 DESCRIPTION:Godzilla x Kong: Supernova\nScience Fiction\, Action\, Adventur
- e\n\nGodzilla and Kong are back\, bigger than ever. When a mysterious cosm
- ic threat crashes on Earth\, nature is turned on itself and catastrophic T
- itan activity breaks out all over the world. Kong is infected and turned i
- nto a foe\, while Godzilla is faced with his deadliest opponent to date. N
- ow people and the Titans must join forces to prevent a global disaster.\n\
- nStarring: Kaitlyn Dever\, Dan Stevens\, Jack O'Connell\, Delroy Lindo\, M
- atthew Modine\, Alycia Debnam-Carey\n\nFilm release at WTW Cinemas Newquay
- \nBook tickets: https://wtwcinemas.co.uk/newquay/film/5801/godzilla-x-kong
- -supernova\n\nFilm details: https://evenwebb.github.io/wtw-cinemas/films/g
- odzilla-x-kong-supernova.html
+ e\n\nWhen crystalline meteors crash to Earth\, rookie Monarch employee Jes
+ se discovers they are the first sign of a far more dangerous cosmic threat
+ . Alliances both human and Titan are tested as she convinces her superiors
+ \, including Titan veterinarian Trapper\, to join forces with Godzilla and
+  Kong against an impending global cataclysm. But when Kong is infected by 
+ an enemy hellbent on destroying Godzilla\, Earth stands on the brink of an
+ nihilation.\n\nStarring: Kaitlyn Dever\, Jack O'Connell\, Dan Stevens\, Sa
+ m Neill\, Matthew Modine\, Delroy Lindo\n\nFilm release at WTW Cinemas New
+ quay\nBook tickets: https://wtwcinemas.co.uk/newquay/film/5801/godzilla-x-
+ kong-supernova\n\nFilm details: https://evenwebb.github.io/wtw-cinemas/fil
+ ms/godzilla-x-kong-supernova.html
 LOCATION:WTW Cinemas Newquay
 URL:https://wtwcinemas.co.uk/newquay/film/5801/godzilla-x-kong-supernova
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:701819a4b21ac4e8d68fa43f21d0034a8ebc098b@wtw-cinemas
-DTSTAMP:20261208T213934Z
+DTSTAMP:20261210T002726Z
 DTSTART;VALUE=DATE:20270422
 DTEND;VALUE=DATE:20270423
 SUMMARY:Swan Lake - Royal Ballet & Opera 26-27 Season @ WTW Newquay
@@ -592,7 +597,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:38e9a9c1970f1c5b0e1d62869e7fd7f2641638d9@wtw-cinemas
-DTSTAMP:20261208T213934Z
+DTSTAMP:20261210T002726Z
 DTSTART;VALUE=DATE:20270430
 DTEND;VALUE=DATE:20270501
 SUMMARY:The Legend of Zelda @ WTW Newquay
@@ -609,7 +614,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:8b77a87e1f26558a777e8df6c58c59d85911d0f2@wtw-cinemas
-DTSTAMP:20261208T213934Z
+DTSTAMP:20261210T002726Z
 DTSTART;VALUE=DATE:20270505
 DTEND;VALUE=DATE:20270506
 SUMMARY:Beach Read @ WTW Newquay
@@ -629,7 +634,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:6f4f84b6ff4e1df32063b367bf43c083f29865b9@wtw-cinemas
-DTSTAMP:20261208T213934Z
+DTSTAMP:20261210T002726Z
 DTSTART;VALUE=DATE:20270505
 DTEND;VALUE=DATE:20270506
 SUMMARY:Tosca - Royal Ballet & Opera 26-27 Season @ WTW Newquay
@@ -652,7 +657,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:9ab5660140c194f5f9dcb84a73142f3ae94588cd@wtw-cinemas
-DTSTAMP:20261208T213934Z
+DTSTAMP:20261210T002726Z
 DTSTART;VALUE=DATE:20270525
 DTEND;VALUE=DATE:20270526
 SUMMARY:Romeo And Juliet - Royal Ballet & Opera 26-27 Season @ WTW Newquay
@@ -677,7 +682,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:7f90b150704ad38805eb661cf6f6407c4af278df@wtw-cinemas
-DTSTAMP:20261208T213934Z
+DTSTAMP:20261210T002726Z
 DTSTART;VALUE=DATE:20270526
 DTEND;VALUE=DATE:20270527
 SUMMARY:Star Wars: Starfighter @ WTW Newquay
@@ -695,7 +700,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:3039393da6008cfc042b5ea6e00e5c93efa101cc@wtw-cinemas
-DTSTAMP:20261208T213934Z
+DTSTAMP:20261210T002726Z
 DTSTART;VALUE=DATE:20270616
 DTEND;VALUE=DATE:20270617
 SUMMARY:Spider-Man: Beyond the Spider-Verse @ WTW Newquay
@@ -718,7 +723,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:a0658e8ad1f9778327e85abb1d485ceeeda4ee12@wtw-cinemas
-DTSTAMP:20261208T213934Z
+DTSTAMP:20261210T002726Z
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 SUMMARY:Shrek 5 @ WTW Newquay
@@ -736,8 +741,26 @@ URL:https://wtwcinemas.co.uk/newquay/film/5762/shrek-5
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
+UID:afe4f962cffef61518c4ddf90c55dafbf902a1bd@wtw-cinemas
+DTSTAMP:20261210T002726Z
+DTSTART;VALUE=DATE:20270707
+DTEND;VALUE=DATE:20270708
+SUMMARY:Man of Tomorrow @ WTW Newquay
+DESCRIPTION:Man of Tomorrow\nAction\, Science Fiction\, Adventure\n\nSuperm
+ an and Lex Luthor find themselves forced to work together—to a certain deg
+ ree—against a much\, much bigger threat when Brainiac sets his sights on E
+ arth.\n\nStarring: David Corenswet\, Nicholas Hoult\, Rachel Brosnahan\, L
+ ars Eidinger\, Frank Grillo\, Isabela Merced\n\nFilm release at WTW Cinema
+ s Newquay\nBook tickets: https://wtwcinemas.co.uk/newquay/film/5812/man-of
+ -tomorrow\n\nFilm details: https://evenwebb.github.io/wtw-cinemas/films/ma
+ n-of-tomorrow.html
+LOCATION:WTW Cinemas Newquay
+URL:https://wtwcinemas.co.uk/newquay/film/5812/man-of-tomorrow
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
 UID:1da27e5d767e00a0c4780f4318f082319a069d17@wtw-cinemas
-DTSTAMP:20261208T213934Z
+DTSTAMP:20261210T002726Z
 DTSTART;VALUE=DATE:20270722
 DTEND;VALUE=DATE:20270723
 SUMMARY:A Minecraft Movie Squared @ WTW Newquay
@@ -754,7 +777,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:30a03e775727b7f955e17251e471812d06161ada@wtw-cinemas
-DTSTAMP:20261208T213934Z
+DTSTAMP:20261210T002726Z
 DTSTART;VALUE=DATE:20270804
 DTEND;VALUE=DATE:20270805
 SUMMARY:The Bluey Movie @ WTW Newquay
@@ -770,7 +793,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:a6e2971a9e8af3e14d0bd54081743e5dbfebf46c@wtw-cinemas
-DTSTAMP:20261208T213934Z
+DTSTAMP:20261210T002726Z
 DTSTART;VALUE=DATE:20270828
 DTEND;VALUE=DATE:20270829
 SUMMARY:André Rieu's 2027 Maastricht Concert @ WTW Newquay
@@ -789,7 +812,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:b357ed0c4a9d8e5cf2a5069b23d2821941057737@wtw-cinemas
-DTSTAMP:20261208T213934Z
+DTSTAMP:20261210T002726Z
 DTSTART;VALUE=DATE:20270901
 DTEND;VALUE=DATE:20270902
 SUMMARY:The Simpsons vs. the Future: The Movie @ WTW Newquay

@@ -10,7 +10,7 @@ X-WR-CALDESC:Upcoming movie premieres at WTW Cinemas St Austell
 X-WR-TIMEZONE:Europe/London
 BEGIN:VEVENT
 UID:14d91a50e9ced5622a535836754b2f2379eb5161@wtw-cinemas
-DTSTAMP:20261208T213934Z
+DTSTAMP:20261210T002726Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:See It First - Dune: Part Three @ WTW St Austell
@@ -29,7 +29,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:10c6948bd827c8cc4ae928a3c66eed5292a63c60@wtw-cinemas
-DTSTAMP:20261208T213934Z
+DTSTAMP:20261210T002726Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Avengers: Doomsday @ WTW St Austell
@@ -47,7 +47,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:365d40e0a98777e238825a79e5d4ba52445d40ff@wtw-cinemas
-DTSTAMP:20261208T213934Z
+DTSTAMP:20261210T002726Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Dune: Part Three @ WTW St Austell
@@ -70,7 +70,7 @@ SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:b395cbe3c7561400fa51da2a5f8b71e71fa93272@wtw-cinemas
-DTSTAMP:20261208T213934Z
+DTSTAMP:20261210T002726Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:The Angry Birds Movie 3 @ WTW St Austell
@@ -87,7 +87,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:f3b3a728fc272813833fe407fb87b95660d72741@wtw-cinemas
-DTSTAMP:20261208T213934Z
+DTSTAMP:20261210T002726Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Jumanji: Open World @ WTW St Austell
@@ -105,7 +105,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:af32082e21510637d17507c4aa31c30c02c22756@wtw-cinemas
-DTSTAMP:20261208T213934Z
+DTSTAMP:20261210T002726Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:La Bola Negra @ WTW St Austell
@@ -122,23 +122,23 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:27231d2e8fada4c9db58e7a1941480ac7674ce8c@wtw-cinemas
-DTSTAMP:20261208T213934Z
+DTSTAMP:20261210T002726Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Werwulf @ WTW St Austell
-DESCRIPTION:Werwulf (2h)\nHorror\, Drama\, Mystery\, Thriller\n\nA harrowin
- g tale of devotion\, damnation and the devil within.\n\nStarring: Aaron Ta
- ylor-Johnson\, Lily-Rose Depp\, Willem Dafoe\, Bodhi Rae Breathnach\, Ralp
- h Ineson\, Vidal Arzoni\n\nFilm release at WTW Cinemas St Austell\nBook ti
- ckets: https://wtwcinemas.co.uk/st-austell/film/5792/werwulf\n\nFilm detai
- ls: https://evenwebb.github.io/wtw-cinemas/films/werwulf.html
+DESCRIPTION:Werwulf (2h 1min)\nHorror\, Drama\, Mystery\, Thriller\n\nA har
+ rowing tale of devotion\, damnation and the devil within.\n\nStarring: Aar
+ on Taylor-Johnson\, Lily-Rose Depp\, Willem Dafoe\, Vidal Arzoni\, Bodhi R
+ ae Breathnach\, Ralph Ineson\n\nFilm release at WTW Cinemas St Austell\nBo
+ ok tickets: https://wtwcinemas.co.uk/st-austell/film/5792/werwulf\n\nFilm 
+ details: https://evenwebb.github.io/wtw-cinemas/films/werwulf.html
 LOCATION:WTW Cinemas St Austell
 URL:https://wtwcinemas.co.uk/st-austell/film/5792/werwulf
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:b5bc3e9882efa68d0ef8d4692bd128aa26f363c3@wtw-cinemas
-DTSTAMP:20261208T213934Z
+DTSTAMP:20261210T002726Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Paper Tiger @ WTW St Austell
@@ -157,7 +157,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:1c754b66c4fbfd2e98600c1bb14885d455416de1@wtw-cinemas
-DTSTAMP:20261208T213934Z
+DTSTAMP:20261210T002726Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Children of Blood and Bone @ WTW St Austell
@@ -177,7 +177,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:a440d72a240c56123fe334972d2fe2a23724af66@wtw-cinemas
-DTSTAMP:20261208T213934Z
+DTSTAMP:20261210T002726Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:National Theatre Live: Hay Fever @ WTW St Austell
@@ -208,7 +208,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:70e531dcc22782b1a5735bac959610c861b6bf01@wtw-cinemas
-DTSTAMP:20261208T213934Z
+DTSTAMP:20261210T002726Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:La Fanciulla Del West - Royal Ballet & Opera 26-27 Season @ WTW St 
@@ -239,7 +239,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:66a54e8ff8774e11c4cbe690752af4c2e5acb05f@wtw-cinemas
-DTSTAMP:20261208T213934Z
+DTSTAMP:20261210T002726Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:Onwards and Sideways @ WTW St Austell
@@ -259,7 +259,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:03ce0f4a81b72c6fe9d5127b6f0ed4cf449883f5@wtw-cinemas
-DTSTAMP:20261208T213934Z
+DTSTAMP:20261210T002726Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Elsinore @ WTW St Austell
@@ -277,7 +277,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:0af7f0515d41b03da6676d84c3f362b8fe957d9e@wtw-cinemas
-DTSTAMP:20261208T213934Z
+DTSTAMP:20261210T002726Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
 SUMMARY:Götterdämmerung - Royal Ballet & Opera 26-27 Season @ WTW St Austel
@@ -306,7 +306,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:35d5f500f83c833d67c14e6ca7519c27aa35f398@wtw-cinemas
-DTSTAMP:20261208T213934Z
+DTSTAMP:20261210T002726Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
 SUMMARY:CoComelon: The Movie @ WTW St Austell
@@ -327,11 +327,11 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:3fa1da346f27685308f68b1924d9986157d4d4ae@wtw-cinemas
-DTSTAMP:20261208T213934Z
+DTSTAMP:20261210T002726Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Ice Age: Boiling Point @ WTW St Austell
-DESCRIPTION:Ice Age: Boiling Point (1h 43min)\nAdventure\, Animation\, Fami
+DESCRIPTION:Ice Age: Boiling Point (1h 28min)\nAdventure\, Animation\, Fami
  ly\, Comedy\n\nA dinosaur-and-lava-filled madcap adventure takes Manny\, S
  id\, Diego\, Ellie\, Buck\, acorn-obsessed Scrat – this time joined by Bab
  y Scrat and the enormous Jurassic Scrat – and the rest of the herd to visi
@@ -346,7 +346,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:6f25350935c5ae6f50d7b7c95b5afcc94422a35e@wtw-cinemas
-DTSTAMP:20261208T213934Z
+DTSTAMP:20261210T002726Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Narnia: The Magician's Nephew @ WTW St Austell
@@ -366,7 +366,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:eb80e4a90ab10ff9a67e4552beb3841532a09e67@wtw-cinemas
-DTSTAMP:20261208T213934Z
+DTSTAMP:20261210T002726Z
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
 SUMMARY:National Theatre Live: The Motive and the Cue @ WTW St Austell
@@ -390,7 +390,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:e4049a9a6347e16284feb4fbbd411ccd842f6ba6@wtw-cinemas
-DTSTAMP:20261208T213934Z
+DTSTAMP:20261210T002726Z
 DTSTART;VALUE=DATE:20270223
 DTEND;VALUE=DATE:20270224
 SUMMARY:Così Fan Tutte - Royal Ballet & Opera 26-27 Season @ WTW St Austell
@@ -419,7 +419,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:65ee0d014c77be17a3fe3428848448238104eb82@wtw-cinemas
-DTSTAMP:20261208T213934Z
+DTSTAMP:20261210T002726Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 SUMMARY:The Thomas Crown Affair @ WTW St Austell
@@ -438,7 +438,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:91405f0f33ffc050dee6ed8f8a8b1ee68c1e4196@wtw-cinemas
-DTSTAMP:20261208T213934Z
+DTSTAMP:20261210T002726Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:Gatto @ WTW St Austell
@@ -459,7 +459,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:4809b3529d0622246e6e4acb54d2908cf64a34f5@wtw-cinemas
-DTSTAMP:20261208T213934Z
+DTSTAMP:20261210T002726Z
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270318
 SUMMARY:The Nightingale @ WTW St Austell
@@ -476,24 +476,28 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:2544f609e4238a613044be894930dee5a7e4241a@wtw-cinemas
-DTSTAMP:20261208T213934Z
+DTSTAMP:20261210T002726Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
 SUMMARY:Sonic the Hedgehog 4 @ WTW St Austell
 DESCRIPTION:Sonic the Hedgehog 4 (2h)\nComedy\, Action\, Family\, Science F
- iction\n\nThe fourth installment in the Sonic the Hedgehog film franchise.
-  Plot TBA.\n\nStarring: Ben Schwartz\, Jim Carrey\, Kristen Bell\, Idris E
- lba\, Keanu Reeves\, James Marsden\n\nFilm release at WTW Cinemas St Auste
- ll\nBook tickets: https://wtwcinemas.co.uk/st-austell/film/5760/sonic-the-
- hedgehog-4\n\nFilm details: https://evenwebb.github.io/wtw-cinemas/films/s
- onic-the-hedgehog-4.html
+ iction\n\nJust when life in Green Hills seems back to normal\, a mysteriou
+ s hammer-wielding hedgehog named Amy arrives to deliver a warning\; Sonic'
+ s arch nemesis Dr. Robotnik is alive and planning to rewrite history in or
+ der to rule the world. Now it's up to Sonic and his friends\, along with S
+ hadow\, to embark on a high-speed thrill ride through time to stop Robotni
+ k and his seemingly unstoppable new creation.\n\nStarring: Ben Schwartz\, 
+ Jim Carrey\, Kristen Bell\, Idris Elba\, Keanu Reeves\, James Marsden\n\nF
+ ilm release at WTW Cinemas St Austell\nBook tickets: https://wtwcinemas.co
+ .uk/st-austell/film/5760/sonic-the-hedgehog-4\n\nFilm details: https://eve
+ nwebb.github.io/wtw-cinemas/films/sonic-the-hedgehog-4.html
 LOCATION:WTW Cinemas St Austell
 URL:https://wtwcinemas.co.uk/st-austell/film/5760/sonic-the-hedgehog-4
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:db437e16e6910ec40f2fb1475481d5b9d903cd7d@wtw-cinemas
-DTSTAMP:20261208T213934Z
+DTSTAMP:20261210T002726Z
 DTSTART;VALUE=DATE:20270323
 DTEND;VALUE=DATE:20270324
 SUMMARY:Alice's Adventures In Wonderland - Royal Ballet & Opera 26-27 Seaso
@@ -514,28 +518,29 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:231a7560ba433225b345dd9f8a00b184d4432a68@wtw-cinemas
-DTSTAMP:20261208T213934Z
+DTSTAMP:20261210T002726Z
 DTSTART;VALUE=DATE:20270325
 DTEND;VALUE=DATE:20270326
 SUMMARY:Godzilla x Kong: Supernova @ WTW St Austell
 DESCRIPTION:Godzilla x Kong: Supernova\nScience Fiction\, Action\, Adventur
- e\n\nGodzilla and Kong are back\, bigger than ever. When a mysterious cosm
- ic threat crashes on Earth\, nature is turned on itself and catastrophic T
- itan activity breaks out all over the world. Kong is infected and turned i
- nto a foe\, while Godzilla is faced with his deadliest opponent to date. N
- ow people and the Titans must join forces to prevent a global disaster.\n\
- nStarring: Kaitlyn Dever\, Dan Stevens\, Jack O'Connell\, Delroy Lindo\, M
- atthew Modine\, Alycia Debnam-Carey\n\nFilm release at WTW Cinemas St Aust
- ell\nBook tickets: https://wtwcinemas.co.uk/st-austell/film/5801/godzilla-
- x-kong-supernova\n\nFilm details: https://evenwebb.github.io/wtw-cinemas/f
- ilms/godzilla-x-kong-supernova.html
+ e\n\nWhen crystalline meteors crash to Earth\, rookie Monarch employee Jes
+ se discovers they are the first sign of a far more dangerous cosmic threat
+ . Alliances both human and Titan are tested as she convinces her superiors
+ \, including Titan veterinarian Trapper\, to join forces with Godzilla and
+  Kong against an impending global cataclysm. But when Kong is infected by 
+ an enemy hellbent on destroying Godzilla\, Earth stands on the brink of an
+ nihilation.\n\nStarring: Kaitlyn Dever\, Jack O'Connell\, Dan Stevens\, Sa
+ m Neill\, Matthew Modine\, Delroy Lindo\n\nFilm release at WTW Cinemas St 
+ Austell\nBook tickets: https://wtwcinemas.co.uk/st-austell/film/5801/godzi
+ lla-x-kong-supernova\n\nFilm details: https://evenwebb.github.io/wtw-cinem
+ as/films/godzilla-x-kong-supernova.html
 LOCATION:WTW Cinemas St Austell
 URL:https://wtwcinemas.co.uk/st-austell/film/5801/godzilla-x-kong-supernova
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:bfe5163f3b754ee36a208d486f4ccce2fef5691c@wtw-cinemas
-DTSTAMP:20261208T213934Z
+DTSTAMP:20261210T002726Z
 DTSTART;VALUE=DATE:20270422
 DTEND;VALUE=DATE:20270423
 SUMMARY:Swan Lake - Royal Ballet & Opera 26-27 Season @ WTW St Austell
@@ -559,7 +564,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:d32fded33fc25a3b2ffc84c20238b292034b4aa5@wtw-cinemas
-DTSTAMP:20261208T213934Z
+DTSTAMP:20261210T002726Z
 DTSTART;VALUE=DATE:20270430
 DTEND;VALUE=DATE:20270501
 SUMMARY:The Legend of Zelda @ WTW St Austell
@@ -576,7 +581,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:b695a6ee135cb8e4c5aca5b9653efdee5ee08ef8@wtw-cinemas
-DTSTAMP:20261208T213934Z
+DTSTAMP:20261210T002726Z
 DTSTART;VALUE=DATE:20270505
 DTEND;VALUE=DATE:20270506
 SUMMARY:Beach Read @ WTW St Austell
@@ -596,7 +601,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:dd25e59f78018f2808c990617123f4ab67a08153@wtw-cinemas
-DTSTAMP:20261208T213934Z
+DTSTAMP:20261210T002726Z
 DTSTART;VALUE=DATE:20270505
 DTEND;VALUE=DATE:20270506
 SUMMARY:Tosca - Royal Ballet & Opera 26-27 Season @ WTW St Austell
@@ -619,7 +624,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:2f13f113479402885d114bfa74461352f749d4b1@wtw-cinemas
-DTSTAMP:20261208T213934Z
+DTSTAMP:20261210T002726Z
 DTSTART;VALUE=DATE:20270525
 DTEND;VALUE=DATE:20270526
 SUMMARY:Romeo And Juliet - Royal Ballet & Opera 26-27 Season @ WTW St Auste
@@ -645,7 +650,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:464c5d2d0b10190060f36bb3ba6414cc3b36c864@wtw-cinemas
-DTSTAMP:20261208T213934Z
+DTSTAMP:20261210T002726Z
 DTSTART;VALUE=DATE:20270526
 DTEND;VALUE=DATE:20270527
 SUMMARY:Star Wars: Starfighter @ WTW St Austell
@@ -663,7 +668,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:29e67b8ea5d45a8fa968a8db1ff8d45cdbbff4bf@wtw-cinemas
-DTSTAMP:20261208T213934Z
+DTSTAMP:20261210T002726Z
 DTSTART;VALUE=DATE:20270616
 DTEND;VALUE=DATE:20270617
 SUMMARY:Spider-Man: Beyond the Spider-Verse @ WTW St Austell
@@ -686,7 +691,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:03c329461a3decc2a5fee9db125e8a4febb50657@wtw-cinemas
-DTSTAMP:20261208T213934Z
+DTSTAMP:20261210T002726Z
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 SUMMARY:Shrek 5 @ WTW St Austell
@@ -705,7 +710,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:068809f8fb008045f3846238f6a8cfb6975ad74f@wtw-cinemas
-DTSTAMP:20261208T213934Z
+DTSTAMP:20261210T002726Z
 DTSTART;VALUE=DATE:20270707
 DTEND;VALUE=DATE:20270708
 SUMMARY:Man of Tomorrow @ WTW St Austell
@@ -723,7 +728,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:9e7ed7cb58616bf9194f213b784b647611fff205@wtw-cinemas
-DTSTAMP:20261208T213934Z
+DTSTAMP:20261210T002726Z
 DTSTART;VALUE=DATE:20270722
 DTEND;VALUE=DATE:20270723
 SUMMARY:A Minecraft Movie Squared @ WTW St Austell
@@ -740,7 +745,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:121533670a6da3dc78d8b893347edc8851747d18@wtw-cinemas
-DTSTAMP:20261208T213934Z
+DTSTAMP:20261210T002726Z
 DTSTART;VALUE=DATE:20270804
 DTEND;VALUE=DATE:20270805
 SUMMARY:The Bluey Movie @ WTW St Austell
@@ -756,7 +761,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:52ca95fef3a1546b4d62957079630f89c1243ee9@wtw-cinemas
-DTSTAMP:20261208T213934Z
+DTSTAMP:20261210T002726Z
 DTSTART;VALUE=DATE:20270828
 DTEND;VALUE=DATE:20270829
 SUMMARY:André Rieu's 2027 Maastricht Concert @ WTW St Austell
@@ -775,7 +780,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:9e49d705704a399363d732f9f901655b4a21a5f8@wtw-cinemas
-DTSTAMP:20261208T213934Z
+DTSTAMP:20261210T002726Z
 DTSTART;VALUE=DATE:20270901
 DTEND;VALUE=DATE:20270902
 SUMMARY:The Simpsons vs. the Future: The Movie @ WTW St Austell
