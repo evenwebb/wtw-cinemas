@@ -9,26 +9,8 @@ X-WR-CALNAME:WTW Truro Movie Premieres
 X-WR-CALDESC:Upcoming movie premieres at WTW Cinemas Truro
 X-WR-TIMEZONE:Europe/London
 BEGIN:VEVENT
-UID:1d65d1814368ca21d140f9e0f6266c16f7f796fc@wtw-cinemas
-DTSTAMP:20261214T012812Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:See It First - Dune: Part Three @ WTW Truro
-DESCRIPTION:See It First - Dune: Part Three (1h 36min)\n★★★☆☆\nTV Movie\, C
- omedy\, Mystery\n\nWhile producing a reality TV show\, a teenager meets a 
- magician whose powers are real but put him in danger.\n\nStarring: Aly Mic
- halka\, Johnny Pacar\, Frank Langella\, Brendan Hill\, Chris Olivero\, Gab
- riel Sunday\n\nFilm release at WTW Cinemas Truro\nBook tickets: https://wt
- wcinemas.co.uk/truro/film/5686/see-it-first-dune-part-three\n\nFilm detail
- s: https://evenwebb.github.io/wtw-cinemas/films/see-it-first-dune-part-thr
- ee.html
-LOCATION:WTW Cinemas Truro
-URL:https://wtwcinemas.co.uk/truro/film/5686/see-it-first-dune-part-three
-SEQUENCE:0
-END:VEVENT
-BEGIN:VEVENT
 UID:161a2195ec75d6fc0a8c8c2c809914343eda2fcf@wtw-cinemas
-DTSTAMP:20261214T012812Z
+DTSTAMP:20261215T071204Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Avengers: Doomsday @ WTW Truro
@@ -46,30 +28,30 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:497bbe1bfa0f5d37b3d35c75cda4d2fdce1beb18@wtw-cinemas
-DTSTAMP:20261214T012812Z
+DTSTAMP:20261215T071204Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Dune: Part Three @ WTW Truro
-DESCRIPTION:Dune: Part Three (2h 31min)\nScience Fiction\, Adventure\n\nNea
- rly two decades after he seized control of the Imperium\, Paul Atreides is
-  now a ruthless Emperor\, and must face the consequences of his reign as o
- ld allies return\, terrifying new threats emerge\, and betrayal lurks in e
- very shadow. Haunted by visions of Imperial collapse and the reappearance 
- of his long-lost love\, Paul is drawn into a sweeping conspiracy\, with Ch
- ani at the heart of its unfolding mystery. As enemies close in\, Paul must
-  confront the true cost of power and the fate of those he loves the most.\
- n\nStarring: Timothée Chalamet\, Zendaya\, Jason Momoa\, Florence Pugh\, R
- ebecca Ferguson\, Isaach de Bankolé\n\nFilm release at WTW Cinemas Truro\n
- Book tickets: https://wtwcinemas.co.uk/truro/film/5589/dune-part-three\n\n
- Film details: https://evenwebb.github.io/wtw-cinemas/films/dune-part-three
- .html
+DESCRIPTION:Dune: Part Three (2h 31min)\n★★★☆☆\nScience Fiction\, Adventure
+ \n\nNearly two decades after he seized control of the Imperium\, Paul Atre
+ ides is now a ruthless Emperor\, and must face the consequences of his rei
+ gn as old allies return\, terrifying new threats emerge\, and betrayal lur
+ ks in every shadow. Haunted by visions of Imperial collapse and the reappe
+ arance of his long-lost love\, Paul is drawn into a sweeping conspiracy\, 
+ with Chani at the heart of its unfolding mystery. As enemies close in\, Pa
+ ul must confront the true cost of power and the fate of those he loves the
+  most.\n\nStarring: Timothée Chalamet\, Zendaya\, Jason Momoa\, Florence P
+ ugh\, Rebecca Ferguson\, Isaach de Bankolé\n\nFilm release at WTW Cinemas 
+ Truro\nBook tickets: https://wtwcinemas.co.uk/truro/film/5589/dune-part-th
+ ree\n\nFilm details: https://evenwebb.github.io/wtw-cinemas/films/dune-par
+ t-three.html
 LOCATION:WTW Cinemas Truro
 URL:https://wtwcinemas.co.uk/truro/film/5589/dune-part-three
 SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:6d5370c29b8ab1a1fd194b48c0ad45ae112ec8b1@wtw-cinemas
-DTSTAMP:20261214T012812Z
+DTSTAMP:20261215T071204Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:The Angry Birds Movie 3 @ WTW Truro
@@ -86,7 +68,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:64fc97f876f3f136bf68cfc51bde38f769cff757@wtw-cinemas
-DTSTAMP:20261214T012812Z
+DTSTAMP:20261215T071204Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Jumanji: Open World @ WTW Truro
@@ -105,7 +87,7 @@ SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:20d3ee12c72add5bbadd8869276908216019eddf@wtw-cinemas
-DTSTAMP:20261214T012812Z
+DTSTAMP:20261215T071204Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Jumanji: Open World @ WTW Truro
@@ -123,7 +105,7 @@ SEQUENCE:2
 END:VEVENT
 BEGIN:VEVENT
 UID:89dd974c4f88a973c7f65f15e954b2806d6ba27a@wtw-cinemas
-DTSTAMP:20261214T012812Z
+DTSTAMP:20261215T071204Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:La Bola Negra @ WTW Truro
@@ -140,7 +122,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:f03120598c6ae0ef0043e0e5d8c859a583fb51dc@wtw-cinemas
-DTSTAMP:20261214T012812Z
+DTSTAMP:20261215T071204Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Werwulf @ WTW Truro
@@ -156,11 +138,11 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:96eca6a2a9cb5629533bd032d9644f50b487719a@wtw-cinemas
-DTSTAMP:20261214T012812Z
+DTSTAMP:20261215T071204Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Paper Tiger @ WTW Truro
-DESCRIPTION:Paper Tiger (1h 55min)\n★★★☆☆\nCrime\, Drama\, Thriller\n\nTwo 
+DESCRIPTION:Paper Tiger (1h 55min)\n★★★★☆\nCrime\, Drama\, Thriller\n\nTwo 
  brothers become entangled in a scheme that turns out to be too good to be 
  true. As they try to navigate their way through the dangerous world of the
   Russian mafia\, family bonds begin to fray with life-altering consequence
@@ -174,7 +156,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:0c98a5daf5f51f393d088698a02c9b60e7f35ac2@wtw-cinemas
-DTSTAMP:20261214T012812Z
+DTSTAMP:20261215T071204Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Children of Blood and Bone @ WTW Truro
@@ -193,7 +175,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:2e952fefd5c3f6b20ab41258e4df7e0b7293f85c@wtw-cinemas
-DTSTAMP:20261214T012812Z
+DTSTAMP:20261215T071204Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:National Theatre Live: Hay Fever @ WTW Truro
@@ -224,7 +206,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:e593256b89ee65e907dcf0323751724107f58316@wtw-cinemas
-DTSTAMP:20261214T012812Z
+DTSTAMP:20261215T071204Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Renoir & Love - Exhibition On Screen @ WTW Truro
@@ -246,7 +228,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:81068bb6566a42b37cee550b74b54646f1e9fbbf@wtw-cinemas
-DTSTAMP:20261214T012812Z
+DTSTAMP:20261215T071204Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:La Fanciulla Del West - Royal Ballet & Opera 26-27 Season @ WTW Tru
@@ -277,7 +259,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:0bf1029176605394d06438c3d0e16b7aab57a359@wtw-cinemas
-DTSTAMP:20261214T012812Z
+DTSTAMP:20261215T071204Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:Onwards and Sideways @ WTW Truro
@@ -297,7 +279,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:b5da0ac87028e32ca0b1cea2e5c242cd9c95910e@wtw-cinemas
-DTSTAMP:20261214T012812Z
+DTSTAMP:20261215T071204Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Elsinore @ WTW Truro
@@ -314,7 +296,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:5a355359eb90afdf50230d9a220ee7597034e660@wtw-cinemas
-DTSTAMP:20261214T012812Z
+DTSTAMP:20261215T071204Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
 SUMMARY:Götterdämmerung - Royal Ballet & Opera 26-27 Season @ WTW Truro
@@ -342,7 +324,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:ad3461e57ef5e66ca9a002c77582bfe70a872ccc@wtw-cinemas
-DTSTAMP:20261214T012812Z
+DTSTAMP:20261215T071204Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
 SUMMARY:CoComelon: The Movie @ WTW Truro
@@ -363,7 +345,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:4709a025afd1b1f4afb02b49a982cb0977272d6f@wtw-cinemas
-DTSTAMP:20261214T012812Z
+DTSTAMP:20261215T071204Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Ice Age: Boiling Point @ WTW Truro
@@ -382,7 +364,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:01c017eb1c47497ec52ca52e548f60862e05b8f5@wtw-cinemas
-DTSTAMP:20261214T012812Z
+DTSTAMP:20261215T071204Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Narnia: The Magician's Nephew @ WTW Truro
@@ -401,7 +383,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:c2565c65a3b5ab28cfb5613c66cb911865d54e3e@wtw-cinemas
-DTSTAMP:20261214T012812Z
+DTSTAMP:20261215T071204Z
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
 SUMMARY:National Theatre Live: The Motive and the Cue @ WTW Truro
@@ -425,7 +407,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:818a8655cbdc6a27fc37ef655d4205d23259582a@wtw-cinemas
-DTSTAMP:20261214T012812Z
+DTSTAMP:20261215T071204Z
 DTSTART;VALUE=DATE:20270223
 DTEND;VALUE=DATE:20270224
 SUMMARY:Così Fan Tutte - Royal Ballet & Opera 26-27 Season @ WTW Truro
@@ -454,7 +436,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:49e21d4f03fb1314524f8a4a0981cb4a33a24e29@wtw-cinemas
-DTSTAMP:20261214T012812Z
+DTSTAMP:20261215T071204Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 SUMMARY:The Thomas Crown Affair @ WTW Truro
@@ -473,7 +455,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:b330651b4171ec64cbc026d9113cae38298fe86f@wtw-cinemas
-DTSTAMP:20261214T012812Z
+DTSTAMP:20261215T071204Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:Gatto @ WTW Truro
@@ -493,7 +475,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:0ad76ffcf2dba4350b238f760c93c205bd11e140@wtw-cinemas
-DTSTAMP:20261214T012812Z
+DTSTAMP:20261215T071204Z
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270318
 SUMMARY:The Nightingale @ WTW Truro
@@ -510,26 +492,26 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:602eb04894ba19ead2cf5ca666a12f645e2f8e3b@wtw-cinemas
-DTSTAMP:20261214T012812Z
+DTSTAMP:20261215T071204Z
 DTSTART;VALUE=DATE:20270318
 DTEND;VALUE=DATE:20270319
 SUMMARY:National Theatre Live: Who's Afraid of Virginia Woolf? @ WTW Truro
 DESCRIPTION:National Theatre Live: Who's Afraid of Virginia Woolf? (3h)\nDr
- ama\n\nEmmy and Golden Globe winner Gillian Anderson stars alongside Emmy 
- and Tony winner Billy Crudup in this five-star\, powerhouse production of 
- Edward Albee’s Who’s Afraid of Virginia Woolf?.  In the early hours on an 
- American college campus\, Martha\, much to her husband George’s displeasur
- e\, invites new professor Nick and his wife Honey home for after-party dri
- nks. As the alcohol flows and dawn approaches\, the young couple are drawn
-  into George and Martha’s toxic games\, resulting in devastating truth-tel
- ling.  Filmed live at @sohoplace by Sonia Friedman Productions\, Tony and 
- Olivier Award-winning director Marianne Elliott draws every spectator into
-  the eye of the storm in this explosive theatrical experience.\n\nStarring
- : Gillian Anderson\, Billy Crudup\, Josh Dylan\, Phoebe Horn\, Jessica Kir
- ton\, Simon Willmont\n\nFilm release at WTW Cinemas Truro\nBook tickets: h
- ttps://wtwcinemas.co.uk/truro/film/5796/national-theatre-live-whos-afraid-
- of-virginia-woolf\n\nFilm details: https://evenwebb.github.io/wtw-cinemas/
- films/national-theatre-live-who-s-afraid-of-virginia-woolf.html
+ ama\n\nGillian Anderson stars alongside Billy Crudup in this five-star\, p
+ owerhouse production of Edward Albee’s Who’s Afraid of Virginia Woolf? In 
+ the early hours on an American college campus\, Martha\, much to her husba
+ nd George’s displeasure\, invites new professor Nick and his wife Honey ho
+ me for after-party drinks. As the alcohol flows and dawn approaches\, the 
+ young couple are drawn into George and Martha’s toxic games\, resulting in
+  devastating truth-telling.  Tony and Olivier Award-winning director Maria
+ nne Elliott draws every spectator into the eye of the storm in this explos
+ ive theatrical experience\, filmed live at @sohoplace by National Theatre 
+ Live.\n\nStarring: Gillian Anderson\, Billy Crudup\, Josh Dylan\, Phoebe H
+ orn\, Jessica Kirton\, Simon Willmont\n\nFilm release at WTW Cinemas Truro
+ \nBook tickets: https://wtwcinemas.co.uk/truro/film/5796/national-theatre-
+ live-whos-afraid-of-virginia-woolf\n\nFilm details: https://evenwebb.githu
+ b.io/wtw-cinemas/films/national-theatre-live-who-s-afraid-of-virginia-wool
+ f.html
 LOCATION:WTW Cinemas Truro
 URL:https://wtwcinemas.co.uk/truro/film/5796/national-theatre-live-whos-afr
  aid-of-virginia-woolf
@@ -537,7 +519,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:08e800a0120f64cd82d92c7d3435561d45672966@wtw-cinemas
-DTSTAMP:20261214T012812Z
+DTSTAMP:20261215T071204Z
 DTSTART;VALUE=DATE:20270318
 DTEND;VALUE=DATE:20270319
 SUMMARY:Not Alone @ WTW Truro
@@ -556,7 +538,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:ecaa74767d4489b44f71eb4bfd4e1d3a3928ed68@wtw-cinemas
-DTSTAMP:20261214T012812Z
+DTSTAMP:20261215T071204Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
 SUMMARY:Sonic the Hedgehog 4 @ WTW Truro
@@ -577,7 +559,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:b20decd0830713fb922fe47e26b79135c3fb67d4@wtw-cinemas
-DTSTAMP:20261214T012812Z
+DTSTAMP:20261215T071204Z
 DTSTART;VALUE=DATE:20270323
 DTEND;VALUE=DATE:20270324
 SUMMARY:Alice's Adventures In Wonderland - Royal Ballet & Opera 26-27 Seaso
@@ -598,7 +580,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:67abad9c2afad462f0456fb195c356540e4972f9@wtw-cinemas
-DTSTAMP:20261214T012812Z
+DTSTAMP:20261215T071204Z
 DTSTART;VALUE=DATE:20270325
 DTEND;VALUE=DATE:20270326
 SUMMARY:Godzilla x Kong: Supernova @ WTW Truro
@@ -620,7 +602,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:29e41194a55a83642d8aa007428af388b47f2c9a@wtw-cinemas
-DTSTAMP:20261214T012812Z
+DTSTAMP:20261215T071204Z
 DTSTART;VALUE=DATE:20270422
 DTEND;VALUE=DATE:20270423
 SUMMARY:Spaceballs: The New One @ WTW Truro
@@ -645,7 +627,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:8b7441118300fd153816b47696db2d14f05735b5@wtw-cinemas
-DTSTAMP:20261214T012812Z
+DTSTAMP:20261215T071204Z
 DTSTART;VALUE=DATE:20270422
 DTEND;VALUE=DATE:20270423
 SUMMARY:Swan Lake - Royal Ballet & Opera 26-27 Season @ WTW Truro
@@ -668,7 +650,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:730cfb44246a6b9eb749fc0a1da8d0f943d89e85@wtw-cinemas
-DTSTAMP:20261214T012812Z
+DTSTAMP:20261215T071204Z
 DTSTART;VALUE=DATE:20270430
 DTEND;VALUE=DATE:20270501
 SUMMARY:The Legend of Zelda @ WTW Truro
@@ -685,7 +667,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:1f7a7283085de7fcde2d5522ff17cbc3fc058c82@wtw-cinemas
-DTSTAMP:20261214T012812Z
+DTSTAMP:20261215T071204Z
 DTSTART;VALUE=DATE:20270505
 DTEND;VALUE=DATE:20270506
 SUMMARY:Beach Read @ WTW Truro
@@ -705,7 +687,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:62ad9a3e4ae7f83555ab0fe3c1eae7ef83f86d7b@wtw-cinemas
-DTSTAMP:20261214T012812Z
+DTSTAMP:20261215T071204Z
 DTSTART;VALUE=DATE:20270505
 DTEND;VALUE=DATE:20270506
 SUMMARY:Tosca - Royal Ballet & Opera 26-27 Season @ WTW Truro
@@ -728,7 +710,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:854f1fd21d92ec61dda7dc121fb7a635cadddd34@wtw-cinemas
-DTSTAMP:20261214T012812Z
+DTSTAMP:20261215T071204Z
 DTSTART;VALUE=DATE:20270511
 DTEND;VALUE=DATE:20270512
 SUMMARY:Monet - Exhibition On Screen @ WTW Truro
@@ -746,7 +728,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:93a18ed5faecc85ba95f74e974c66c8f8d8812b8@wtw-cinemas
-DTSTAMP:20261214T012812Z
+DTSTAMP:20261215T071204Z
 DTSTART;VALUE=DATE:20270525
 DTEND;VALUE=DATE:20270526
 SUMMARY:Romeo And Juliet - Royal Ballet & Opera 26-27 Season @ WTW Truro
@@ -770,7 +752,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:d1972a2c1854388c0442edf27bcb35f984876eeb@wtw-cinemas
-DTSTAMP:20261214T012812Z
+DTSTAMP:20261215T071204Z
 DTSTART;VALUE=DATE:20270526
 DTEND;VALUE=DATE:20270527
 SUMMARY:Star Wars: Starfighter @ WTW Truro
@@ -788,7 +770,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:000d1dc95f76e477159eef8d2be44d19cc6b07ae@wtw-cinemas
-DTSTAMP:20261214T012812Z
+DTSTAMP:20261215T071204Z
 DTSTART;VALUE=DATE:20270616
 DTEND;VALUE=DATE:20270617
 SUMMARY:Spider-Man: Beyond the Spider-Verse @ WTW Truro
@@ -811,7 +793,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:37e4fd4bdecceba302b948a5a8faa86cd9a5e45b@wtw-cinemas
-DTSTAMP:20261214T012812Z
+DTSTAMP:20261215T071204Z
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 SUMMARY:Shrek 5 @ WTW Truro
@@ -830,7 +812,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:e71bfd34394b60a0551febe14f6e7896b0bde098@wtw-cinemas
-DTSTAMP:20261214T012812Z
+DTSTAMP:20261215T071204Z
 DTSTART;VALUE=DATE:20270707
 DTEND;VALUE=DATE:20270708
 SUMMARY:Man of Tomorrow @ WTW Truro
@@ -848,7 +830,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:0ad85a359d9168fe884bf661e4592bb3750246a5@wtw-cinemas
-DTSTAMP:20261214T012812Z
+DTSTAMP:20261215T071204Z
 DTSTART;VALUE=DATE:20270722
 DTEND;VALUE=DATE:20270723
 SUMMARY:A Minecraft Movie Squared @ WTW Truro
@@ -865,7 +847,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:2d3543bb82a27a75a353bc163f73846e4e787a6b@wtw-cinemas
-DTSTAMP:20261214T012812Z
+DTSTAMP:20261215T071204Z
 DTSTART;VALUE=DATE:20270804
 DTEND;VALUE=DATE:20270805
 SUMMARY:The Bluey Movie @ WTW Truro
@@ -881,7 +863,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:ca4af735057cffe4a3492e9a5bf396d9970651f8@wtw-cinemas
-DTSTAMP:20261214T012812Z
+DTSTAMP:20261215T071204Z
 DTSTART;VALUE=DATE:20270828
 DTEND;VALUE=DATE:20270829
 SUMMARY:André Rieu's 2027 Maastricht Concert @ WTW Truro
@@ -901,7 +883,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:cc99faa2c3cf404b1e0c1e90cd9a55518800d123@wtw-cinemas
-DTSTAMP:20261214T012812Z
+DTSTAMP:20261215T071204Z
 DTSTART;VALUE=DATE:20270901
 DTEND;VALUE=DATE:20270902
 SUMMARY:The Simpsons vs. the Future: The Movie @ WTW Truro

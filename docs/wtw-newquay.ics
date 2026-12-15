@@ -9,26 +9,8 @@ X-WR-CALNAME:WTW Newquay Movie Premieres
 X-WR-CALDESC:Upcoming movie premieres at WTW Cinemas Newquay
 X-WR-TIMEZONE:Europe/London
 BEGIN:VEVENT
-UID:7edba74056498f6afb93a8b9beb82786d9f5ee70@wtw-cinemas
-DTSTAMP:20261214T012812Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:See It First - Dune: Part Three @ WTW Newquay
-DESCRIPTION:See It First - Dune: Part Three (1h 36min)\n★★★☆☆\nTV Movie\, C
- omedy\, Mystery\n\nWhile producing a reality TV show\, a teenager meets a 
- magician whose powers are real but put him in danger.\n\nStarring: Aly Mic
- halka\, Johnny Pacar\, Frank Langella\, Brendan Hill\, Chris Olivero\, Gab
- riel Sunday\n\nFilm release at WTW Cinemas Newquay\nBook tickets: https://
- wtwcinemas.co.uk/newquay/film/5686/see-it-first-dune-part-three\n\nFilm de
- tails: https://evenwebb.github.io/wtw-cinemas/films/see-it-first-dune-part
- -three.html
-LOCATION:WTW Cinemas Newquay
-URL:https://wtwcinemas.co.uk/newquay/film/5686/see-it-first-dune-part-three
-SEQUENCE:0
-END:VEVENT
-BEGIN:VEVENT
 UID:744a6a063776624f07c93b55bffc8287e735befa@wtw-cinemas
-DTSTAMP:20261214T012812Z
+DTSTAMP:20261215T071204Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Avengers: Doomsday @ WTW Newquay
@@ -46,30 +28,30 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:ef88d4ef1eafdf0c4b9446b04ff564acf536adb5@wtw-cinemas
-DTSTAMP:20261214T012812Z
+DTSTAMP:20261215T071204Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Dune: Part Three @ WTW Newquay
-DESCRIPTION:Dune: Part Three (2h 31min)\nScience Fiction\, Adventure\n\nNea
- rly two decades after he seized control of the Imperium\, Paul Atreides is
-  now a ruthless Emperor\, and must face the consequences of his reign as o
- ld allies return\, terrifying new threats emerge\, and betrayal lurks in e
- very shadow. Haunted by visions of Imperial collapse and the reappearance 
- of his long-lost love\, Paul is drawn into a sweeping conspiracy\, with Ch
- ani at the heart of its unfolding mystery. As enemies close in\, Paul must
-  confront the true cost of power and the fate of those he loves the most.\
- n\nStarring: Timothée Chalamet\, Zendaya\, Jason Momoa\, Florence Pugh\, R
- ebecca Ferguson\, Isaach de Bankolé\n\nFilm release at WTW Cinemas Newquay
- \nBook tickets: https://wtwcinemas.co.uk/newquay/film/5589/dune-part-three
- \n\nFilm details: https://evenwebb.github.io/wtw-cinemas/films/dune-part-t
- hree.html
+DESCRIPTION:Dune: Part Three (2h 31min)\n★★★☆☆\nScience Fiction\, Adventure
+ \n\nNearly two decades after he seized control of the Imperium\, Paul Atre
+ ides is now a ruthless Emperor\, and must face the consequences of his rei
+ gn as old allies return\, terrifying new threats emerge\, and betrayal lur
+ ks in every shadow. Haunted by visions of Imperial collapse and the reappe
+ arance of his long-lost love\, Paul is drawn into a sweeping conspiracy\, 
+ with Chani at the heart of its unfolding mystery. As enemies close in\, Pa
+ ul must confront the true cost of power and the fate of those he loves the
+  most.\n\nStarring: Timothée Chalamet\, Zendaya\, Jason Momoa\, Florence P
+ ugh\, Rebecca Ferguson\, Isaach de Bankolé\n\nFilm release at WTW Cinemas 
+ Newquay\nBook tickets: https://wtwcinemas.co.uk/newquay/film/5589/dune-par
+ t-three\n\nFilm details: https://evenwebb.github.io/wtw-cinemas/films/dune
+ -part-three.html
 LOCATION:WTW Cinemas Newquay
 URL:https://wtwcinemas.co.uk/newquay/film/5589/dune-part-three
 SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:e6e3d5616c086f2b5f283ddb78cea1b5908ccc04@wtw-cinemas
-DTSTAMP:20261214T012812Z
+DTSTAMP:20261215T071204Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:The Angry Birds Movie 3 @ WTW Newquay
@@ -86,7 +68,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:44e65ff4d37973e4a79973e99e18d1f78b0fd4ab@wtw-cinemas
-DTSTAMP:20261214T012812Z
+DTSTAMP:20261215T071204Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Jumanji: Open World @ WTW Newquay
@@ -104,7 +86,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:ade2c2fced1c4b71748204ea0ed83368485c6039@wtw-cinemas
-DTSTAMP:20261214T012812Z
+DTSTAMP:20261215T071204Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Jumanji: Open World @ WTW Newquay
@@ -123,7 +105,7 @@ SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:e1013d6989b33000e5ea49abd8abdfd9e5d27f85@wtw-cinemas
-DTSTAMP:20261214T012812Z
+DTSTAMP:20261215T071204Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:La Bola Negra @ WTW Newquay
@@ -140,7 +122,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:9e41cb4cf497e5334ec0c0788e5b0874c89763be@wtw-cinemas
-DTSTAMP:20261214T012812Z
+DTSTAMP:20261215T071204Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Werwulf @ WTW Newquay
@@ -156,11 +138,11 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:15aaeaad4c87c4dc235bfcd44ff0b28df6aaf15d@wtw-cinemas
-DTSTAMP:20261214T012812Z
+DTSTAMP:20261215T071204Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Paper Tiger @ WTW Newquay
-DESCRIPTION:Paper Tiger (1h 55min)\n★★★☆☆\nCrime\, Drama\, Thriller\n\nTwo 
+DESCRIPTION:Paper Tiger (1h 55min)\n★★★★☆\nCrime\, Drama\, Thriller\n\nTwo 
  brothers become entangled in a scheme that turns out to be too good to be 
  true. As they try to navigate their way through the dangerous world of the
   Russian mafia\, family bonds begin to fray with life-altering consequence
@@ -174,7 +156,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:4b1cdb84233dee965b4e84fa1fa5e80f9025c181@wtw-cinemas
-DTSTAMP:20261214T012812Z
+DTSTAMP:20261215T071204Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Children of Blood and Bone @ WTW Newquay
@@ -193,7 +175,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:d623748fdfdffb770a06284a285c314a1a8ef0bb@wtw-cinemas
-DTSTAMP:20261214T012812Z
+DTSTAMP:20261215T071204Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:National Theatre Live: Hay Fever @ WTW Newquay
@@ -224,7 +206,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:547f052acae49aabe1bdbbcf7d0ae862d08c3a4a@wtw-cinemas
-DTSTAMP:20261214T012812Z
+DTSTAMP:20261215T071204Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:THE GEORGE GREENOUGH EXPERIENCE SHOW @ WTW Newquay
@@ -242,7 +224,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:32d4e5f38a17949d5cc00ed101bf8137f4bf9b8d@wtw-cinemas
-DTSTAMP:20261214T012812Z
+DTSTAMP:20261215T071204Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:La Fanciulla Del West - Royal Ballet & Opera 26-27 Season @ WTW New
@@ -273,7 +255,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:ad3ea926e033deb529671815db5c5ee576ed1c84@wtw-cinemas
-DTSTAMP:20261214T012812Z
+DTSTAMP:20261215T071204Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:Onwards and Sideways @ WTW Newquay
@@ -293,7 +275,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:444857168daf4ba7175f701df1ff0a3460600002@wtw-cinemas
-DTSTAMP:20261214T012812Z
+DTSTAMP:20261215T071204Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Elsinore @ WTW Newquay
@@ -311,7 +293,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:f6d39d9a60ae9727e36a26ae835afb5039c78136@wtw-cinemas
-DTSTAMP:20261214T012812Z
+DTSTAMP:20261215T071204Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
 SUMMARY:Götterdämmerung - Royal Ballet & Opera 26-27 Season @ WTW Newquay
@@ -339,7 +321,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:3e9fc4849955a3bb8b026376c57869bb43211f8a@wtw-cinemas
-DTSTAMP:20261214T012812Z
+DTSTAMP:20261215T071204Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
 SUMMARY:CoComelon: The Movie @ WTW Newquay
@@ -360,7 +342,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:73066a18ac879f30ff31f906298696434f4b74d9@wtw-cinemas
-DTSTAMP:20261214T012812Z
+DTSTAMP:20261215T071204Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Ice Age: Boiling Point @ WTW Newquay
@@ -379,7 +361,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:29d6236bd9f411c2fbbc0ec913a0d1ea97d8575c@wtw-cinemas
-DTSTAMP:20261214T012812Z
+DTSTAMP:20261215T071204Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Narnia: The Magician's Nephew @ WTW Newquay
@@ -398,7 +380,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:7de2723200cdd816aecc45d87f3b10f19ef9699e@wtw-cinemas
-DTSTAMP:20261214T012812Z
+DTSTAMP:20261215T071204Z
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
 SUMMARY:National Theatre Live: The Motive and the Cue @ WTW Newquay
@@ -422,7 +404,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:8c8c4a85ce8eb65d740c2af8023c81beb387a7d4@wtw-cinemas
-DTSTAMP:20261214T012812Z
+DTSTAMP:20261215T071204Z
 DTSTART;VALUE=DATE:20270223
 DTEND;VALUE=DATE:20270224
 SUMMARY:Così Fan Tutte - Royal Ballet & Opera 26-27 Season @ WTW Newquay
@@ -451,7 +433,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:a42347777c17d9307bf07d71e248e616c99157bd@wtw-cinemas
-DTSTAMP:20261214T012812Z
+DTSTAMP:20261215T071204Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 SUMMARY:The Thomas Crown Affair @ WTW Newquay
@@ -470,7 +452,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:249513a8e2c357e97e044bc1ef7adbe134840537@wtw-cinemas
-DTSTAMP:20261214T012812Z
+DTSTAMP:20261215T071204Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:Gatto @ WTW Newquay
@@ -490,7 +472,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:0800ec8d74898274e735b71611c733c5e21bda31@wtw-cinemas
-DTSTAMP:20261214T012812Z
+DTSTAMP:20261215T071204Z
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270318
 SUMMARY:The Nightingale @ WTW Newquay
@@ -507,27 +489,27 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:655288cac16a193fe548064c7aa99573dbdc8a26@wtw-cinemas
-DTSTAMP:20261214T012812Z
+DTSTAMP:20261215T071204Z
 DTSTART;VALUE=DATE:20270318
 DTEND;VALUE=DATE:20270319
 SUMMARY:National Theatre Live: Who's Afraid of Virginia Woolf? @ WTW Newqua
  y
 DESCRIPTION:National Theatre Live: Who's Afraid of Virginia Woolf? (3h)\nDr
- ama\n\nEmmy and Golden Globe winner Gillian Anderson stars alongside Emmy 
- and Tony winner Billy Crudup in this five-star\, powerhouse production of 
- Edward Albee’s Who’s Afraid of Virginia Woolf?.  In the early hours on an 
- American college campus\, Martha\, much to her husband George’s displeasur
- e\, invites new professor Nick and his wife Honey home for after-party dri
- nks. As the alcohol flows and dawn approaches\, the young couple are drawn
-  into George and Martha’s toxic games\, resulting in devastating truth-tel
- ling.  Filmed live at @sohoplace by Sonia Friedman Productions\, Tony and 
- Olivier Award-winning director Marianne Elliott draws every spectator into
-  the eye of the storm in this explosive theatrical experience.\n\nStarring
- : Gillian Anderson\, Billy Crudup\, Josh Dylan\, Phoebe Horn\, Jessica Kir
- ton\, Simon Willmont\n\nFilm release at WTW Cinemas Newquay\nBook tickets:
-  https://wtwcinemas.co.uk/newquay/film/5796/national-theatre-live-whos-afr
- aid-of-virginia-woolf\n\nFilm details: https://evenwebb.github.io/wtw-cine
- mas/films/national-theatre-live-who-s-afraid-of-virginia-woolf.html
+ ama\n\nGillian Anderson stars alongside Billy Crudup in this five-star\, p
+ owerhouse production of Edward Albee’s Who’s Afraid of Virginia Woolf? In 
+ the early hours on an American college campus\, Martha\, much to her husba
+ nd George’s displeasure\, invites new professor Nick and his wife Honey ho
+ me for after-party drinks. As the alcohol flows and dawn approaches\, the 
+ young couple are drawn into George and Martha’s toxic games\, resulting in
+  devastating truth-telling.  Tony and Olivier Award-winning director Maria
+ nne Elliott draws every spectator into the eye of the storm in this explos
+ ive theatrical experience\, filmed live at @sohoplace by National Theatre 
+ Live.\n\nStarring: Gillian Anderson\, Billy Crudup\, Josh Dylan\, Phoebe H
+ orn\, Jessica Kirton\, Simon Willmont\n\nFilm release at WTW Cinemas Newqu
+ ay\nBook tickets: https://wtwcinemas.co.uk/newquay/film/5796/national-thea
+ tre-live-whos-afraid-of-virginia-woolf\n\nFilm details: https://evenwebb.g
+ ithub.io/wtw-cinemas/films/national-theatre-live-who-s-afraid-of-virginia-
+ woolf.html
 LOCATION:WTW Cinemas Newquay
 URL:https://wtwcinemas.co.uk/newquay/film/5796/national-theatre-live-whos-a
  fraid-of-virginia-woolf
@@ -535,7 +517,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:6246d32efc1ff49bc45aed8a4c687e7f2f11676b@wtw-cinemas
-DTSTAMP:20261214T012812Z
+DTSTAMP:20261215T071204Z
 DTSTART;VALUE=DATE:20270318
 DTEND;VALUE=DATE:20270319
 SUMMARY:Not Alone @ WTW Newquay
@@ -554,7 +536,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:8af76cf3f5065a91e8701cb8d060aef71888d230@wtw-cinemas
-DTSTAMP:20261214T012812Z
+DTSTAMP:20261215T071204Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
 SUMMARY:Sonic the Hedgehog 4 @ WTW Newquay
@@ -575,7 +557,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:35f9e1444906984f7df24b2ed7df3a14a78d5fab@wtw-cinemas
-DTSTAMP:20261214T012812Z
+DTSTAMP:20261215T071204Z
 DTSTART;VALUE=DATE:20270323
 DTEND;VALUE=DATE:20270324
 SUMMARY:Alice's Adventures In Wonderland - Royal Ballet & Opera 26-27 Seaso
@@ -596,7 +578,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:3ab59fb6b8918afce626d447f93d48a7e967cc6a@wtw-cinemas
-DTSTAMP:20261214T012812Z
+DTSTAMP:20261215T071204Z
 DTSTART;VALUE=DATE:20270325
 DTEND;VALUE=DATE:20270326
 SUMMARY:Godzilla x Kong: Supernova @ WTW Newquay
@@ -618,7 +600,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:fe489c25741407e35415e43fbf3a9a519ea14bf7@wtw-cinemas
-DTSTAMP:20261214T012812Z
+DTSTAMP:20261215T071204Z
 DTSTART;VALUE=DATE:20270422
 DTEND;VALUE=DATE:20270423
 SUMMARY:Spaceballs: The New One @ WTW Newquay
@@ -643,7 +625,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:701819a4b21ac4e8d68fa43f21d0034a8ebc098b@wtw-cinemas
-DTSTAMP:20261214T012812Z
+DTSTAMP:20261215T071204Z
 DTSTART;VALUE=DATE:20270422
 DTEND;VALUE=DATE:20270423
 SUMMARY:Swan Lake - Royal Ballet & Opera 26-27 Season @ WTW Newquay
@@ -666,7 +648,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:38e9a9c1970f1c5b0e1d62869e7fd7f2641638d9@wtw-cinemas
-DTSTAMP:20261214T012812Z
+DTSTAMP:20261215T071204Z
 DTSTART;VALUE=DATE:20270430
 DTEND;VALUE=DATE:20270501
 SUMMARY:The Legend of Zelda @ WTW Newquay
@@ -683,7 +665,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:8b77a87e1f26558a777e8df6c58c59d85911d0f2@wtw-cinemas
-DTSTAMP:20261214T012812Z
+DTSTAMP:20261215T071204Z
 DTSTART;VALUE=DATE:20270505
 DTEND;VALUE=DATE:20270506
 SUMMARY:Beach Read @ WTW Newquay
@@ -703,7 +685,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:6f4f84b6ff4e1df32063b367bf43c083f29865b9@wtw-cinemas
-DTSTAMP:20261214T012812Z
+DTSTAMP:20261215T071204Z
 DTSTART;VALUE=DATE:20270505
 DTEND;VALUE=DATE:20270506
 SUMMARY:Tosca - Royal Ballet & Opera 26-27 Season @ WTW Newquay
@@ -726,7 +708,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:9ab5660140c194f5f9dcb84a73142f3ae94588cd@wtw-cinemas
-DTSTAMP:20261214T012812Z
+DTSTAMP:20261215T071204Z
 DTSTART;VALUE=DATE:20270525
 DTEND;VALUE=DATE:20270526
 SUMMARY:Romeo And Juliet - Royal Ballet & Opera 26-27 Season @ WTW Newquay
@@ -751,7 +733,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:7f90b150704ad38805eb661cf6f6407c4af278df@wtw-cinemas
-DTSTAMP:20261214T012812Z
+DTSTAMP:20261215T071204Z
 DTSTART;VALUE=DATE:20270526
 DTEND;VALUE=DATE:20270527
 SUMMARY:Star Wars: Starfighter @ WTW Newquay
@@ -769,7 +751,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:3039393da6008cfc042b5ea6e00e5c93efa101cc@wtw-cinemas
-DTSTAMP:20261214T012812Z
+DTSTAMP:20261215T071204Z
 DTSTART;VALUE=DATE:20270616
 DTEND;VALUE=DATE:20270617
 SUMMARY:Spider-Man: Beyond the Spider-Verse @ WTW Newquay
@@ -792,7 +774,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:a0658e8ad1f9778327e85abb1d485ceeeda4ee12@wtw-cinemas
-DTSTAMP:20261214T012812Z
+DTSTAMP:20261215T071204Z
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 SUMMARY:Shrek 5 @ WTW Newquay
@@ -811,7 +793,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:afe4f962cffef61518c4ddf90c55dafbf902a1bd@wtw-cinemas
-DTSTAMP:20261214T012812Z
+DTSTAMP:20261215T071204Z
 DTSTART;VALUE=DATE:20270707
 DTEND;VALUE=DATE:20270708
 SUMMARY:Man of Tomorrow @ WTW Newquay
@@ -829,7 +811,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:1da27e5d767e00a0c4780f4318f082319a069d17@wtw-cinemas
-DTSTAMP:20261214T012812Z
+DTSTAMP:20261215T071204Z
 DTSTART;VALUE=DATE:20270722
 DTEND;VALUE=DATE:20270723
 SUMMARY:A Minecraft Movie Squared @ WTW Newquay
@@ -846,7 +828,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:30a03e775727b7f955e17251e471812d06161ada@wtw-cinemas
-DTSTAMP:20261214T012812Z
+DTSTAMP:20261215T071204Z
 DTSTART;VALUE=DATE:20270804
 DTEND;VALUE=DATE:20270805
 SUMMARY:The Bluey Movie @ WTW Newquay
@@ -862,7 +844,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:a6e2971a9e8af3e14d0bd54081743e5dbfebf46c@wtw-cinemas
-DTSTAMP:20261214T012812Z
+DTSTAMP:20261215T071204Z
 DTSTART;VALUE=DATE:20270828
 DTEND;VALUE=DATE:20270829
 SUMMARY:André Rieu's 2027 Maastricht Concert @ WTW Newquay
@@ -882,7 +864,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:b357ed0c4a9d8e5cf2a5069b23d2821941057737@wtw-cinemas
-DTSTAMP:20261214T012812Z
+DTSTAMP:20261215T071204Z
 DTSTART;VALUE=DATE:20270901
 DTEND;VALUE=DATE:20270902
 SUMMARY:The Simpsons vs. the Future: The Movie @ WTW Newquay
