@@ -1,35 +1,11 @@
 {
-  "https://wtwcinemas.co.uk/newquay/film/5588/avengers-doomsday": {
-    "runtime": "151 min",
-    "cast": "Robert Downey Jr., Chris Evans, Chris Hemsworth",
-    "synopsis": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
-    "director": "Joe Russo, Anthony Russo",
-    "title": "Avengers: Doomsday",
-    "cached_at": "2026-12-15T07:09:50.341809"
-  },
-  "https://wtwcinemas.co.uk/wadebridge/film/5588/avengers-doomsday": {
-    "runtime": "151 min",
-    "cast": "Robert Downey Jr., Chris Evans, Chris Hemsworth",
-    "synopsis": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
-    "director": "Joe Russo, Anthony Russo",
-    "title": "Avengers: Doomsday",
-    "cached_at": "2026-12-15T07:09:50.488786"
-  },
-  "https://wtwcinemas.co.uk/st-austell/film/5588/avengers-doomsday": {
-    "runtime": "151 min",
-    "cast": "Robert Downey Jr., Chris Evans, Chris Hemsworth",
-    "synopsis": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
-    "director": "Joe Russo, Anthony Russo",
-    "title": "Avengers: Doomsday",
-    "cached_at": "2026-12-15T07:09:50.563229"
-  },
-  "https://wtwcinemas.co.uk/truro/film/5588/avengers-doomsday": {
-    "runtime": "151 min",
-    "cast": "Robert Downey Jr., Chris Evans, Chris Hemsworth",
-    "synopsis": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
-    "director": "Joe Russo, Anthony Russo",
-    "title": "Avengers: Doomsday",
-    "cached_at": "2026-12-15T07:09:50.564404"
+  "https://wtwcinemas.co.uk/wadebridge/film/5589/dune-part-three": {
+    "runtime": "150 min",
+    "cast": "Timothée Chalamet, Zendaya, Jason Momoa",
+    "synopsis": "As Emperor, Paul Atreides grapples with the consequences of his rise to power as political conspiracies and a galaxy-spanning holy war threaten the future he alone can foresee.",
+    "director": "Denis Villeneuve",
+    "title": "Dune: Part Three",
+    "cached_at": "2026-12-16T04:35:04.802853"
   },
   "https://wtwcinemas.co.uk/newquay/film/5589/dune-part-three": {
     "runtime": "150 min",
@@ -37,15 +13,7 @@
     "synopsis": "As Emperor, Paul Atreides grapples with the consequences of his rise to power as political conspiracies and a galaxy-spanning holy war threaten the future he alone can foresee.",
     "director": "Denis Villeneuve",
     "title": "Dune: Part Three",
-    "cached_at": "2026-12-15T07:09:52.720901"
-  },
-  "https://wtwcinemas.co.uk/wadebridge/film/5589/dune-part-three": {
-    "runtime": "150 min",
-    "cast": "Timothée Chalamet, Zendaya, Jason Momoa",
-    "synopsis": "As Emperor, Paul Atreides grapples with the consequences of his rise to power as political conspiracies and a galaxy-spanning holy war threaten the future he alone can foresee.",
-    "director": "Denis Villeneuve",
-    "title": "Dune: Part Three",
-    "cached_at": "2026-12-15T07:09:52.918900"
+    "cached_at": "2026-12-16T04:35:05.368670"
   },
   "https://wtwcinemas.co.uk/st-austell/film/5589/dune-part-three": {
     "runtime": "150 min",
@@ -53,7 +21,7 @@
     "synopsis": "As Emperor, Paul Atreides grapples with the consequences of his rise to power as political conspiracies and a galaxy-spanning holy war threaten the future he alone can foresee.",
     "director": "Denis Villeneuve",
     "title": "Dune: Part Three",
-    "cached_at": "2026-12-15T07:09:52.947332"
+    "cached_at": "2026-12-16T04:35:05.597185"
   },
   "https://wtwcinemas.co.uk/truro/film/5589/dune-part-three": {
     "runtime": "150 min",
@@ -61,23 +29,7 @@
     "synopsis": "As Emperor, Paul Atreides grapples with the consequences of his rise to power as political conspiracies and a galaxy-spanning holy war threaten the future he alone can foresee.",
     "director": "Denis Villeneuve",
     "title": "Dune: Part Three",
-    "cached_at": "2026-12-15T07:09:53.220106"
-  },
-  "https://wtwcinemas.co.uk/newquay/film/5781/the-angry-birds-movie-3": {
-    "runtime": "97 min",
-    "cast": "Jason Sudeikis, Josh Gad, Danny McBride",
-    "synopsis": "Red faces his greatest challenge yet—surviving fatherhood… while saving the world.",
-    "director": "John Rice",
-    "title": "The Angry Birds Movie 3",
-    "cached_at": "2026-12-15T07:09:55.044225"
-  },
-  "https://wtwcinemas.co.uk/st-austell/film/5781/the-angry-birds-movie-3": {
-    "runtime": "97 min",
-    "cast": "Jason Sudeikis, Josh Gad, Danny McBride",
-    "synopsis": "Red faces his greatest challenge yet—surviving fatherhood… while saving the world.",
-    "director": "John Rice",
-    "title": "The Angry Birds Movie 3",
-    "cached_at": "2026-12-15T07:09:55.301372"
+    "cached_at": "2026-12-16T04:35:06.107484"
   },
   "https://wtwcinemas.co.uk/wadebridge/film/5781/the-angry-birds-movie-3": {
     "runtime": "97 min",
@@ -85,7 +37,23 @@
     "synopsis": "Red faces his greatest challenge yet—surviving fatherhood… while saving the world.",
     "director": "John Rice",
     "title": "The Angry Birds Movie 3",
-    "cached_at": "2026-12-15T07:09:55.317997"
+    "cached_at": "2026-12-16T04:35:08.025806"
+  },
+  "https://wtwcinemas.co.uk/newquay/film/5781/the-angry-birds-movie-3": {
+    "runtime": "97 min",
+    "cast": "Jason Sudeikis, Josh Gad, Danny McBride",
+    "synopsis": "Red faces his greatest challenge yet—surviving fatherhood… while saving the world.",
+    "director": "John Rice",
+    "title": "The Angry Birds Movie 3",
+    "cached_at": "2026-12-16T04:35:08.360930"
+  },
+  "https://wtwcinemas.co.uk/st-austell/film/5781/the-angry-birds-movie-3": {
+    "runtime": "97 min",
+    "cast": "Jason Sudeikis, Josh Gad, Danny McBride",
+    "synopsis": "Red faces his greatest challenge yet—surviving fatherhood… while saving the world.",
+    "director": "John Rice",
+    "title": "The Angry Birds Movie 3",
+    "cached_at": "2026-12-16T04:35:08.641628"
   },
   "https://wtwcinemas.co.uk/truro/film/5781/the-angry-birds-movie-3": {
     "runtime": "97 min",
@@ -93,23 +61,7 @@
     "synopsis": "Red faces his greatest challenge yet—surviving fatherhood… while saving the world.",
     "director": "John Rice",
     "title": "The Angry Birds Movie 3",
-    "cached_at": "2026-12-15T07:09:55.788534"
-  },
-  "https://wtwcinemas.co.uk/newquay/film/5590/jumanji-open-world": {
-    "runtime": "121 min",
-    "cast": "Dwayne Johnson, Jack Black, Kevin Hart",
-    "synopsis": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time the game comes to us - as Jumanji breaks free of its console, unleashing its chaos into our world.",
-    "director": "Jake Kasdan",
-    "title": "Jumanji: Open World",
-    "cached_at": "2026-12-15T07:09:57.675006"
-  },
-  "https://wtwcinemas.co.uk/st-austell/film/5816/jumanji-open-world-with-subtitles": {
-    "runtime": "121 min",
-    "cast": "Dwayne Johnson, Jack Black, Kevin Hart",
-    "synopsis": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time the game comes to us - as Jumanji breaks free of its console, unleashing its chaos into our world.",
-    "director": "Jake Kasdan",
-    "title": "Jumanji: Open World (with subtitles)",
-    "cached_at": "2026-12-15T07:09:57.722102"
+    "cached_at": "2026-12-16T04:35:09.077124"
   },
   "https://wtwcinemas.co.uk/wadebridge/film/5816/jumanji-open-world-with-subtitles": {
     "runtime": "121 min",
@@ -117,7 +69,23 @@
     "synopsis": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time the game comes to us - as Jumanji breaks free of its console, unleashing its chaos into our world.",
     "director": "Jake Kasdan",
     "title": "Jumanji: Open World (with subtitles)",
-    "cached_at": "2026-12-15T07:09:57.928347"
+    "cached_at": "2026-12-16T04:35:10.861506"
+  },
+  "https://wtwcinemas.co.uk/st-austell/film/5816/jumanji-open-world-with-subtitles": {
+    "runtime": "121 min",
+    "cast": "Dwayne Johnson, Jack Black, Kevin Hart",
+    "synopsis": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time the game comes to us - as Jumanji breaks free of its console, unleashing its chaos into our world.",
+    "director": "Jake Kasdan",
+    "title": "Jumanji: Open World (with subtitles)",
+    "cached_at": "2026-12-16T04:35:11.263034"
+  },
+  "https://wtwcinemas.co.uk/newquay/film/5590/jumanji-open-world": {
+    "runtime": "121 min",
+    "cast": "Dwayne Johnson, Jack Black, Kevin Hart",
+    "synopsis": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time the game comes to us - as Jumanji breaks free of its console, unleashing its chaos into our world.",
+    "director": "Jake Kasdan",
+    "title": "Jumanji: Open World",
+    "cached_at": "2026-12-16T04:35:11.328956"
   },
   "https://wtwcinemas.co.uk/truro/film/5816/jumanji-open-world-with-subtitles": {
     "runtime": "121 min",
@@ -125,23 +93,7 @@
     "synopsis": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time the game comes to us - as Jumanji breaks free of its console, unleashing its chaos into our world.",
     "director": "Jake Kasdan",
     "title": "Jumanji: Open World (with subtitles)",
-    "cached_at": "2026-12-15T07:09:58.232100"
-  },
-  "https://wtwcinemas.co.uk/newquay/film/5816/jumanji-open-world-with-subtitles": {
-    "runtime": "121 min",
-    "cast": "Dwayne Johnson, Jack Black, Kevin Hart",
-    "synopsis": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time the game comes to us - as Jumanji breaks free of its console, unleashing its chaos into our world.",
-    "director": "Jake Kasdan",
-    "title": "Jumanji: Open World (with subtitles)",
-    "cached_at": "2026-12-15T07:09:59.966235"
-  },
-  "https://wtwcinemas.co.uk/st-austell/film/5590/jumanji-open-world": {
-    "runtime": "121 min",
-    "cast": "Dwayne Johnson, Jack Black, Kevin Hart",
-    "synopsis": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time the game comes to us - as Jumanji breaks free of its console, unleashing its chaos into our world.",
-    "director": "Jake Kasdan",
-    "title": "Jumanji: Open World",
-    "cached_at": "2026-12-15T07:10:00.070717"
+    "cached_at": "2026-12-16T04:35:11.884270"
   },
   "https://wtwcinemas.co.uk/wadebridge/film/5590/jumanji-open-world": {
     "runtime": "121 min",
@@ -149,7 +101,23 @@
     "synopsis": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time the game comes to us - as Jumanji breaks free of its console, unleashing its chaos into our world.",
     "director": "Jake Kasdan",
     "title": "Jumanji: Open World",
-    "cached_at": "2026-12-15T07:10:00.148956"
+    "cached_at": "2026-12-16T04:35:13.393067"
+  },
+  "https://wtwcinemas.co.uk/st-austell/film/5590/jumanji-open-world": {
+    "runtime": "121 min",
+    "cast": "Dwayne Johnson, Jack Black, Kevin Hart",
+    "synopsis": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time the game comes to us - as Jumanji breaks free of its console, unleashing its chaos into our world.",
+    "director": "Jake Kasdan",
+    "title": "Jumanji: Open World",
+    "cached_at": "2026-12-16T04:35:13.978016"
+  },
+  "https://wtwcinemas.co.uk/newquay/film/5816/jumanji-open-world-with-subtitles": {
+    "runtime": "121 min",
+    "cast": "Dwayne Johnson, Jack Black, Kevin Hart",
+    "synopsis": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time the game comes to us - as Jumanji breaks free of its console, unleashing its chaos into our world.",
+    "director": "Jake Kasdan",
+    "title": "Jumanji: Open World (with subtitles)",
+    "cached_at": "2026-12-16T04:35:13.995655"
   },
   "https://wtwcinemas.co.uk/truro/film/5590/jumanji-open-world": {
     "runtime": "121 min",
@@ -157,23 +125,7 @@
     "synopsis": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time the game comes to us - as Jumanji breaks free of its console, unleashing its chaos into our world.",
     "director": "Jake Kasdan",
     "title": "Jumanji: Open World",
-    "cached_at": "2026-12-15T07:10:00.854444"
-  },
-  "https://wtwcinemas.co.uk/newquay/film/5799/la-bola-negra": {
-    "runtime": "159 min",
-    "cast": "Guitarricadelafuente, Miguel Bernardeau, Carlos González",
-    "synopsis": "The intertwined lives of three men in three different eras, three lives intimately linked by sexuality and desire, pain, and legacy.",
-    "director": "Javier Ambrossi, Javier Calvo",
-    "title": "La Bola Negra",
-    "cached_at": "2026-12-15T07:10:03.501160"
-  },
-  "https://wtwcinemas.co.uk/st-austell/film/5799/la-bola-negra": {
-    "runtime": "159 min",
-    "cast": "Guitarricadelafuente, Miguel Bernardeau, Carlos González",
-    "synopsis": "The intertwined lives of three men in three different eras, three lives intimately linked by sexuality and desire, pain, and legacy.",
-    "director": "Javier Ambrossi, Javier Calvo",
-    "title": "La Bola Negra",
-    "cached_at": "2026-12-15T07:10:03.519016"
+    "cached_at": "2026-12-16T04:35:14.565049"
   },
   "https://wtwcinemas.co.uk/wadebridge/film/5799/la-bola-negra": {
     "runtime": "159 min",
@@ -181,7 +133,23 @@
     "synopsis": "The intertwined lives of three men in three different eras, three lives intimately linked by sexuality and desire, pain, and legacy.",
     "director": "Javier Ambrossi, Javier Calvo",
     "title": "La Bola Negra",
-    "cached_at": "2026-12-15T07:10:03.587355"
+    "cached_at": "2026-12-16T04:35:15.904032"
+  },
+  "https://wtwcinemas.co.uk/st-austell/film/5799/la-bola-negra": {
+    "runtime": "159 min",
+    "cast": "Guitarricadelafuente, Miguel Bernardeau, Carlos González",
+    "synopsis": "The intertwined lives of three men in three different eras, three lives intimately linked by sexuality and desire, pain, and legacy.",
+    "director": "Javier Ambrossi, Javier Calvo",
+    "title": "La Bola Negra",
+    "cached_at": "2026-12-16T04:35:16.450917"
+  },
+  "https://wtwcinemas.co.uk/newquay/film/5799/la-bola-negra": {
+    "runtime": "159 min",
+    "cast": "Guitarricadelafuente, Miguel Bernardeau, Carlos González",
+    "synopsis": "The intertwined lives of three men in three different eras, three lives intimately linked by sexuality and desire, pain, and legacy.",
+    "director": "Javier Ambrossi, Javier Calvo",
+    "title": "La Bola Negra",
+    "cached_at": "2026-12-16T04:35:16.641678"
   },
   "https://wtwcinemas.co.uk/truro/film/5799/la-bola-negra": {
     "runtime": "159 min",
@@ -189,7 +157,7 @@
     "synopsis": "The intertwined lives of three men in three different eras, three lives intimately linked by sexuality and desire, pain, and legacy.",
     "director": "Javier Ambrossi, Javier Calvo",
     "title": "La Bola Negra",
-    "cached_at": "2026-12-15T07:10:04.654702"
+    "cached_at": "2026-12-16T04:35:17.375846"
   },
   "https://wtwcinemas.co.uk/wadebridge/film/5792/werwulf": {
     "runtime": "120 min",
@@ -197,15 +165,7 @@
     "synopsis": "A harrowing tale of devotion, damnation and the devil within.",
     "director": "Robert Eggers",
     "title": "Werwulf",
-    "cached_at": "2026-12-15T07:10:06.246246"
-  },
-  "https://wtwcinemas.co.uk/newquay/film/5792/werwulf": {
-    "runtime": "120 min",
-    "cast": "Aaron Taylor-Johnson, Lily-Rose Depp, Willem Dafoe",
-    "synopsis": "A harrowing tale of devotion, damnation and the devil within.",
-    "director": "Robert Eggers",
-    "title": "Werwulf",
-    "cached_at": "2026-12-15T07:10:06.369394"
+    "cached_at": "2026-12-16T04:35:18.398455"
   },
   "https://wtwcinemas.co.uk/st-austell/film/5792/werwulf": {
     "runtime": "120 min",
@@ -213,7 +173,15 @@
     "synopsis": "A harrowing tale of devotion, damnation and the devil within.",
     "director": "Robert Eggers",
     "title": "Werwulf",
-    "cached_at": "2026-12-15T07:10:06.442565"
+    "cached_at": "2026-12-16T04:35:18.889979"
+  },
+  "https://wtwcinemas.co.uk/newquay/film/5792/werwulf": {
+    "runtime": "120 min",
+    "cast": "Aaron Taylor-Johnson, Lily-Rose Depp, Willem Dafoe",
+    "synopsis": "A harrowing tale of devotion, damnation and the devil within.",
+    "director": "Robert Eggers",
+    "title": "Werwulf",
+    "cached_at": "2026-12-16T04:35:18.940966"
   },
   "https://wtwcinemas.co.uk/truro/film/5792/werwulf": {
     "runtime": "120 min",
@@ -221,7 +189,7 @@
     "synopsis": "A harrowing tale of devotion, damnation and the devil within.",
     "director": "Robert Eggers",
     "title": "Werwulf",
-    "cached_at": "2026-12-15T07:10:07.431799"
+    "cached_at": "2026-12-16T04:35:19.841721"
   },
   "https://wtwcinemas.co.uk/wadebridge/film/5795/paper-tiger": {
     "runtime": "114 min",
@@ -229,7 +197,7 @@
     "synopsis": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences.",
     "director": "James Gray",
     "title": "Paper Tiger",
-    "cached_at": "2026-12-15T07:10:08.759469"
+    "cached_at": "2026-12-16T04:35:20.961108"
   },
   "https://wtwcinemas.co.uk/newquay/film/5795/paper-tiger": {
     "runtime": "114 min",
@@ -237,7 +205,7 @@
     "synopsis": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences.",
     "director": "James Gray",
     "title": "Paper Tiger",
-    "cached_at": "2026-12-15T07:10:08.817724"
+    "cached_at": "2026-12-16T04:35:21.386337"
   },
   "https://wtwcinemas.co.uk/st-austell/film/5795/paper-tiger": {
     "runtime": "114 min",
@@ -245,7 +213,7 @@
     "synopsis": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences.",
     "director": "James Gray",
     "title": "Paper Tiger",
-    "cached_at": "2026-12-15T07:10:08.928711"
+    "cached_at": "2026-12-16T04:35:21.665740"
   },
   "https://wtwcinemas.co.uk/truro/film/5795/paper-tiger": {
     "runtime": "114 min",
@@ -253,39 +221,7 @@
     "synopsis": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences.",
     "director": "James Gray",
     "title": "Paper Tiger",
-    "cached_at": "2026-12-15T07:10:09.923620"
-  },
-  "https://wtwcinemas.co.uk/wadebridge/film/5807/children-of-blood-and-bone": {
-    "runtime": "146 min",
-    "cast": "Thuso Mbedu, Damson Idris, Amandla Stenberg",
-    "synopsis": "In the world of Orïsha, a young woman goes on a quest to reclaim the magic that was violently stolen from her people. She and her brother ally with the daughter and son of the king to fight back against his brutal rule.",
-    "director": "Gina Prince-Bythewood",
-    "title": "Children of Blood and Bone",
-    "cached_at": "2026-12-15T07:10:11.072474"
-  },
-  "https://wtwcinemas.co.uk/newquay/film/5807/children-of-blood-and-bone": {
-    "runtime": "146 min",
-    "cast": "Thuso Mbedu, Damson Idris, Amandla Stenberg",
-    "synopsis": "In the world of Orïsha, a young woman goes on a quest to reclaim the magic that was violently stolen from her people. She and her brother ally with the daughter and son of the king to fight back against his brutal rule.",
-    "director": "Gina Prince-Bythewood",
-    "title": "Children of Blood and Bone",
-    "cached_at": "2026-12-15T07:10:11.106144"
-  },
-  "https://wtwcinemas.co.uk/st-austell/film/5807/children-of-blood-and-bone": {
-    "runtime": "146 min",
-    "cast": "Thuso Mbedu, Damson Idris, Amandla Stenberg",
-    "synopsis": "In the world of Orïsha, a young woman goes on a quest to reclaim the magic that was violently stolen from her people. She and her brother ally with the daughter and son of the king to fight back against his brutal rule.",
-    "director": "Gina Prince-Bythewood",
-    "title": "Children of Blood and Bone",
-    "cached_at": "2026-12-15T07:10:11.307508"
-  },
-  "https://wtwcinemas.co.uk/truro/film/5807/children-of-blood-and-bone": {
-    "runtime": "146 min",
-    "cast": "Thuso Mbedu, Damson Idris, Amandla Stenberg",
-    "synopsis": "In the world of Orïsha, a young woman goes on a quest to reclaim the magic that was violently stolen from her people. She and her brother ally with the daughter and son of the king to fight back against his brutal rule.",
-    "director": "Gina Prince-Bythewood",
-    "title": "Children of Blood and Bone",
-    "cached_at": "2026-12-15T07:10:12.300875"
+    "cached_at": "2026-12-16T04:35:22.695891"
   },
   "https://wtwcinemas.co.uk/wadebridge/film/5717/national-theatre-live-hay-fever": {
     "runtime": "160 min",
@@ -293,7 +229,7 @@
     "synopsis": "Judith Bliss retired from her life-on-stage and she misses the applause. Idling away at their country home, the rest of the family are too self-involved to be a good audience. So, Judith invites a young fan as her guest for the weekend. But unbeknownst to her, each of the Blisses have a guest of their own arriving at the very same time.",
     "director": "Emily Burns",
     "title": "National Theatre Live: Hay Fever",
-    "cached_at": "2026-12-15T07:10:13.439507"
+    "cached_at": "2026-12-16T04:35:23.681019"
   },
   "https://wtwcinemas.co.uk/newquay/film/5717/national-theatre-live-hay-fever": {
     "runtime": "160 min",
@@ -301,7 +237,7 @@
     "synopsis": "Judith Bliss retired from her life-on-stage and she misses the applause. Idling away at their country home, the rest of the family are too self-involved to be a good audience. So, Judith invites a young fan as her guest for the weekend. But unbeknownst to her, each of the Blisses have a guest of their own arriving at the very same time.",
     "director": "Emily Burns",
     "title": "National Theatre Live: Hay Fever",
-    "cached_at": "2026-12-15T07:10:13.459341"
+    "cached_at": "2026-12-16T04:35:23.999198"
   },
   "https://wtwcinemas.co.uk/st-austell/film/5717/national-theatre-live-hay-fever": {
     "runtime": "160 min",
@@ -309,7 +245,7 @@
     "synopsis": "Judith Bliss retired from her life-on-stage and she misses the applause. Idling away at their country home, the rest of the family are too self-involved to be a good audience. So, Judith invites a young fan as her guest for the weekend. But unbeknownst to her, each of the Blisses have a guest of their own arriving at the very same time.",
     "director": "Emily Burns",
     "title": "National Theatre Live: Hay Fever",
-    "cached_at": "2026-12-15T07:10:14.294726"
+    "cached_at": "2026-12-16T04:35:24.201722"
   },
   "https://wtwcinemas.co.uk/truro/film/5717/national-theatre-live-hay-fever": {
     "runtime": "160 min",
@@ -317,7 +253,7 @@
     "synopsis": "Judith Bliss retired from her life-on-stage and she misses the applause. Idling away at their country home, the rest of the family are too self-involved to be a good audience. So, Judith invites a young fan as her guest for the weekend. But unbeknownst to her, each of the Blisses have a guest of their own arriving at the very same time.",
     "director": "Emily Burns",
     "title": "National Theatre Live: Hay Fever",
-    "cached_at": "2026-12-15T07:10:14.759478"
+    "cached_at": "2026-12-16T04:35:25.181701"
   },
   "https://wtwcinemas.co.uk/wadebridge/film/5549/renoir-love-exhibition-on-screen": {
     "runtime": "90 min",
@@ -325,7 +261,7 @@
     "synopsis": "Pierre-Auguste Renoir is one of the world's favourite artists, a founding member of the Impressionist movement and a constantly evolving artist. With exclusive access to the National Gallery's new exciting show of the same name (3 October 2026 - 31 January 2027), Exhibition on Screen will bring Renoir's world class works to cinema audiences. Be transported back to a Parisian summer of love through the eyes of a true visionary. An unmissable opportunity to fall in love with Renoir this winter.",
     "director": "Ali Ray",
     "title": "Renoir & Love - Exhibition On Screen",
-    "cached_at": "2026-12-15T07:10:15.893744"
+    "cached_at": "2026-12-16T04:35:26.059056"
   },
   "https://wtwcinemas.co.uk/newquay/film/5779/the-george-greenough-experience-show": {
     "runtime": "60 min",
@@ -333,15 +269,15 @@
     "synopsis": "Sit back and relax as George Greenough takes you on a trip to a place where space and time exists within a dreamy aquatic world away from distraction and chaos.  \r\n \r\nTake in the view of the stunning landscapes and beaches of both New South Wales and California during a moment in time known as the Country Soul era. \r\n \r\nListen to George narrating different scenarios from taking wipeouts and surfing within deep tubes. \r\n \r\nJourney above and beneath the waves as the timeless collaboration of George Greenough and Pink Floyd continues to awaken the senses in the remastered 4K version of the pioneering 1973 film that is 'Echoes'. \r\n \r\nVoyage below the surface of the ocean to a whole other dimension and get to see and feel the magical colours of its interior as seen through the eyes of the dolphin.  \r\n\r\nShot in 'Super 35mm'.",
     "director": "",
     "title": "THE GEORGE GREENOUGH EXPERIENCE SHOW",
-    "cached_at": "2026-12-15T07:10:15.912352"
+    "cached_at": "2026-12-16T04:35:26.374621"
   },
-  "https://wtwcinemas.co.uk/st-austell/film/5559/la-fanciulla-del-west-royal-ballet-opera-2627-season": {
-    "runtime": "195 min",
-    "cast": "",
-    "synopsis": "Puccini's exhilarating drama of the Wild West returns in a new staging by celebrated British director Richard Jones, marking the company's first new production of La Fanciulla del West in more than 30 years. Soprano Sondra Radvanovsky adds to her already remarkable Met repertoire, making her role debut as Minnie, the tough tavern owner with a heart of gold who finds love when she least expects it. Tenor SeokJong Baek is the dashing bandit who rambles into the remote California mining town to steal her heart, opposite baritone Christopher Maltman as the lawman determined to deliver rough justice—and win Minnie for himself. Maestro Keri-Lynn Wilson takes the podium to conduct one of opera's most action-packed adventures, live from the Met stage to cinemas worldwide. This production is part of the Met's award-winning Live in HD series, bringing opera to cinemas across the globe.",
-    "director": "",
-    "title": "La Fanciulla Del West - Royal Ballet & Opera 26-27 Season",
-    "cached_at": "2026-12-15T07:10:16.822979"
+  "https://wtwcinemas.co.uk/st-austell/film/5807/children-of-blood-and-bone": {
+    "runtime": "146 min",
+    "cast": "Thuso Mbedu, Damson Idris, Amandla Stenberg",
+    "synopsis": "In the world of Orïsha, a young woman goes on a quest to reclaim the magic that was violently stolen from her people. She and her brother ally with the daughter and son of the king to fight back against his brutal rule.",
+    "director": "Gina Prince-Bythewood",
+    "title": "Children of Blood and Bone",
+    "cached_at": "2026-12-16T04:35:26.561964"
   },
   "https://wtwcinemas.co.uk/truro/film/5549/renoir-love-exhibition-on-screen": {
     "runtime": "90 min",
@@ -349,15 +285,39 @@
     "synopsis": "Pierre-Auguste Renoir is one of the world's favourite artists, a founding member of the Impressionist movement and a constantly evolving artist. With exclusive access to the National Gallery's new exciting show of the same name (3 October 2026 - 31 January 2027), Exhibition on Screen will bring Renoir's world class works to cinema audiences. Be transported back to a Parisian summer of love through the eyes of a true visionary. An unmissable opportunity to fall in love with Renoir this winter.",
     "director": "Ali Ray",
     "title": "Renoir & Love - Exhibition On Screen",
-    "cached_at": "2026-12-15T07:10:17.450494"
+    "cached_at": "2026-12-16T04:35:27.591770"
   },
-  "https://wtwcinemas.co.uk/newquay/film/5559/la-fanciulla-del-west-royal-ballet-opera-2627-season": {
+  "https://wtwcinemas.co.uk/wadebridge/film/5807/children-of-blood-and-bone": {
+    "runtime": "146 min",
+    "cast": "Thuso Mbedu, Damson Idris, Amandla Stenberg",
+    "synopsis": "In the world of Orïsha, a young woman goes on a quest to reclaim the magic that was violently stolen from her people. She and her brother ally with the daughter and son of the king to fight back against his brutal rule.",
+    "director": "Gina Prince-Bythewood",
+    "title": "Children of Blood and Bone",
+    "cached_at": "2026-12-16T04:35:28.372246"
+  },
+  "https://wtwcinemas.co.uk/newquay/film/5807/children-of-blood-and-bone": {
+    "runtime": "146 min",
+    "cast": "Thuso Mbedu, Damson Idris, Amandla Stenberg",
+    "synopsis": "In the world of Orïsha, a young woman goes on a quest to reclaim the magic that was violently stolen from her people. She and her brother ally with the daughter and son of the king to fight back against his brutal rule.",
+    "director": "Gina Prince-Bythewood",
+    "title": "Children of Blood and Bone",
+    "cached_at": "2026-12-16T04:35:28.632334"
+  },
+  "https://wtwcinemas.co.uk/st-austell/film/5559/la-fanciulla-del-west-royal-ballet-opera-2627-season": {
     "runtime": "195 min",
     "cast": "",
     "synopsis": "Puccini's exhilarating drama of the Wild West returns in a new staging by celebrated British director Richard Jones, marking the company's first new production of La Fanciulla del West in more than 30 years. Soprano Sondra Radvanovsky adds to her already remarkable Met repertoire, making her role debut as Minnie, the tough tavern owner with a heart of gold who finds love when she least expects it. Tenor SeokJong Baek is the dashing bandit who rambles into the remote California mining town to steal her heart, opposite baritone Christopher Maltman as the lawman determined to deliver rough justice—and win Minnie for himself. Maestro Keri-Lynn Wilson takes the podium to conduct one of opera's most action-packed adventures, live from the Met stage to cinemas worldwide. This production is part of the Met's award-winning Live in HD series, bringing opera to cinemas across the globe.",
     "director": "",
     "title": "La Fanciulla Del West - Royal Ballet & Opera 26-27 Season",
-    "cached_at": "2026-12-15T07:10:18.472958"
+    "cached_at": "2026-12-16T04:35:28.895970"
+  },
+  "https://wtwcinemas.co.uk/truro/film/5807/children-of-blood-and-bone": {
+    "runtime": "146 min",
+    "cast": "Thuso Mbedu, Damson Idris, Amandla Stenberg",
+    "synopsis": "In the world of Orïsha, a young woman goes on a quest to reclaim the magic that was violently stolen from her people. She and her brother ally with the daughter and son of the king to fight back against his brutal rule.",
+    "director": "Gina Prince-Bythewood",
+    "title": "Children of Blood and Bone",
+    "cached_at": "2026-12-16T04:35:29.980605"
   },
   "https://wtwcinemas.co.uk/wadebridge/film/5559/la-fanciulla-del-west-royal-ballet-opera-2627-season": {
     "runtime": "195 min",
@@ -365,7 +325,15 @@
     "synopsis": "Puccini's exhilarating drama of the Wild West returns in a new staging by celebrated British director Richard Jones, marking the company's first new production of La Fanciulla del West in more than 30 years. Soprano Sondra Radvanovsky adds to her already remarkable Met repertoire, making her role debut as Minnie, the tough tavern owner with a heart of gold who finds love when she least expects it. Tenor SeokJong Baek is the dashing bandit who rambles into the remote California mining town to steal her heart, opposite baritone Christopher Maltman as the lawman determined to deliver rough justice—and win Minnie for himself. Maestro Keri-Lynn Wilson takes the podium to conduct one of opera's most action-packed adventures, live from the Met stage to cinemas worldwide. This production is part of the Met's award-winning Live in HD series, bringing opera to cinemas across the globe.",
     "director": "",
     "title": "La Fanciulla Del West - Royal Ballet & Opera 26-27 Season",
-    "cached_at": "2026-12-15T07:10:18.514807"
+    "cached_at": "2026-12-16T04:35:30.760780"
+  },
+  "https://wtwcinemas.co.uk/newquay/film/5559/la-fanciulla-del-west-royal-ballet-opera-2627-season": {
+    "runtime": "195 min",
+    "cast": "",
+    "synopsis": "Puccini's exhilarating drama of the Wild West returns in a new staging by celebrated British director Richard Jones, marking the company's first new production of La Fanciulla del West in more than 30 years. Soprano Sondra Radvanovsky adds to her already remarkable Met repertoire, making her role debut as Minnie, the tough tavern owner with a heart of gold who finds love when she least expects it. Tenor SeokJong Baek is the dashing bandit who rambles into the remote California mining town to steal her heart, opposite baritone Christopher Maltman as the lawman determined to deliver rough justice—and win Minnie for himself. Maestro Keri-Lynn Wilson takes the podium to conduct one of opera's most action-packed adventures, live from the Met stage to cinemas worldwide. This production is part of the Met's award-winning Live in HD series, bringing opera to cinemas across the globe.",
+    "director": "",
+    "title": "La Fanciulla Del West - Royal Ballet & Opera 26-27 Season",
+    "cached_at": "2026-12-16T04:35:31.003476"
   },
   "https://wtwcinemas.co.uk/st-austell/film/5786/onwards-and-sideways": {
     "runtime": "115 min",
@@ -373,7 +341,7 @@
     "synopsis": "Tony Evans is the deputy head of a local primary school. Emma Dretzin is a pianist, composer and single mother of two daughters. Neither knows the other until a startling encounter changes the course of their lives: on the same morning, they are both confronted with a diagnosis of Parkinson's.",
     "director": "John Madden",
     "title": "Onwards and Sideways",
-    "cached_at": "2026-12-15T07:10:19.356978"
+    "cached_at": "2026-12-16T04:35:31.430722"
   },
   "https://wtwcinemas.co.uk/truro/film/5559/la-fanciulla-del-west-royal-ballet-opera-2627-season": {
     "runtime": "195 min",
@@ -381,15 +349,7 @@
     "synopsis": "Puccini's exhilarating drama of the Wild West returns in a new staging by celebrated British director Richard Jones, marking the company's first new production of La Fanciulla del West in more than 30 years. Soprano Sondra Radvanovsky adds to her already remarkable Met repertoire, making her role debut as Minnie, the tough tavern owner with a heart of gold who finds love when she least expects it. Tenor SeokJong Baek is the dashing bandit who rambles into the remote California mining town to steal her heart, opposite baritone Christopher Maltman as the lawman determined to deliver rough justice—and win Minnie for himself. Maestro Keri-Lynn Wilson takes the podium to conduct one of opera's most action-packed adventures, live from the Met stage to cinemas worldwide. This production is part of the Met's award-winning Live in HD series, bringing opera to cinemas across the globe.",
     "director": "",
     "title": "La Fanciulla Del West - Royal Ballet & Opera 26-27 Season",
-    "cached_at": "2026-12-15T07:10:20.151175"
-  },
-  "https://wtwcinemas.co.uk/newquay/film/5786/onwards-and-sideways": {
-    "runtime": "115 min",
-    "cast": "Rhys Ifans, Laura Linney, Monica Dolan",
-    "synopsis": "Tony Evans is the deputy head of a local primary school. Emma Dretzin is a pianist, composer and single mother of two daughters. Neither knows the other until a startling encounter changes the course of their lives: on the same morning, they are both confronted with a diagnosis of Parkinson's.",
-    "director": "John Madden",
-    "title": "Onwards and Sideways",
-    "cached_at": "2026-12-15T07:10:21.049400"
+    "cached_at": "2026-12-16T04:35:32.693045"
   },
   "https://wtwcinemas.co.uk/wadebridge/film/5786/onwards-and-sideways": {
     "runtime": "115 min",
@@ -397,7 +357,15 @@
     "synopsis": "Tony Evans is the deputy head of a local primary school. Emma Dretzin is a pianist, composer and single mother of two daughters. Neither knows the other until a startling encounter changes the course of their lives: on the same morning, they are both confronted with a diagnosis of Parkinson's.",
     "director": "John Madden",
     "title": "Onwards and Sideways",
-    "cached_at": "2026-12-15T07:10:21.085101"
+    "cached_at": "2026-12-16T04:35:33.249568"
+  },
+  "https://wtwcinemas.co.uk/newquay/film/5786/onwards-and-sideways": {
+    "runtime": "115 min",
+    "cast": "Rhys Ifans, Laura Linney, Monica Dolan",
+    "synopsis": "Tony Evans is the deputy head of a local primary school. Emma Dretzin is a pianist, composer and single mother of two daughters. Neither knows the other until a startling encounter changes the course of their lives: on the same morning, they are both confronted with a diagnosis of Parkinson's.",
+    "director": "John Madden",
+    "title": "Onwards and Sideways",
+    "cached_at": "2026-12-16T04:35:33.438183"
   },
   "https://wtwcinemas.co.uk/st-austell/film/5756/elsinore": {
     "runtime": "111 min",
@@ -405,7 +373,7 @@
     "synopsis": "The deeply emotional and inspirational true story of Ian Charleson, a gifted actor whose greatest challenge becomes his greatest triumph. Facing his own mortality with unflinching honesty, wit, and grace, Charleson delivers a courageous performance that becomes a source of healing and inspiration for those around him.",
     "director": "Simon Stone",
     "title": "Elsinore",
-    "cached_at": "2026-12-15T07:10:21.958273"
+    "cached_at": "2026-12-16T04:35:33.979884"
   },
   "https://wtwcinemas.co.uk/truro/film/5786/onwards-and-sideways": {
     "runtime": "115 min",
@@ -413,15 +381,7 @@
     "synopsis": "Tony Evans is the deputy head of a local primary school. Emma Dretzin is a pianist, composer and single mother of two daughters. Neither knows the other until a startling encounter changes the course of their lives: on the same morning, they are both confronted with a diagnosis of Parkinson's.",
     "director": "John Madden",
     "title": "Onwards and Sideways",
-    "cached_at": "2026-12-15T07:10:22.800643"
-  },
-  "https://wtwcinemas.co.uk/newquay/film/5756/elsinore": {
-    "runtime": "111 min",
-    "cast": "Andrew Scott, Olivia Colman, Billie Piper",
-    "synopsis": "The deeply emotional and inspirational true story of Ian Charleson, a gifted actor whose greatest challenge becomes his greatest triumph. Facing his own mortality with unflinching honesty, wit, and grace, Charleson delivers a courageous performance that becomes a source of healing and inspiration for those around him.",
-    "director": "Simon Stone",
-    "title": "Elsinore",
-    "cached_at": "2026-12-15T07:10:23.433601"
+    "cached_at": "2026-12-16T04:35:35.254920"
   },
   "https://wtwcinemas.co.uk/wadebridge/film/5756/elsinore": {
     "runtime": "111 min",
@@ -429,7 +389,15 @@
     "synopsis": "The deeply emotional and inspirational true story of Ian Charleson, a gifted actor whose greatest challenge becomes his greatest triumph. Facing his own mortality with unflinching honesty, wit, and grace, Charleson delivers a courageous performance that becomes a source of healing and inspiration for those around him.",
     "director": "Simon Stone",
     "title": "Elsinore",
-    "cached_at": "2026-12-15T07:10:23.461507"
+    "cached_at": "2026-12-16T04:35:35.666189"
+  },
+  "https://wtwcinemas.co.uk/newquay/film/5756/elsinore": {
+    "runtime": "111 min",
+    "cast": "Andrew Scott, Olivia Colman, Billie Piper",
+    "synopsis": "The deeply emotional and inspirational true story of Ian Charleson, a gifted actor whose greatest challenge becomes his greatest triumph. Facing his own mortality with unflinching honesty, wit, and grace, Charleson delivers a courageous performance that becomes a source of healing and inspiration for those around him.",
+    "director": "Simon Stone",
+    "title": "Elsinore",
+    "cached_at": "2026-12-16T04:35:35.874121"
   },
   "https://wtwcinemas.co.uk/st-austell/film/5560/gtterdmmerung-royal-ballet-opera-2627-season": {
     "runtime": "350 min",
@@ -437,7 +405,7 @@
     "synopsis": "An earth in ruin. The twilight of the Gods. \r\nDeception leads to treachery, then devastation, when Siegfried is tricked into betraying Brünnhilde. Learning the truth of her beloved's innocence, Brünnhilde at last returns the ring to the Rhinemaidens, before ordering that Valhalla be swallowed in flames. For the long-awaited finale of Wagner's epic saga, director Barrie Kosky situates the rich apocalyptic drama in a contemporary world of dream-like turmoil. Antonio Pappano, Conductor Laureate of The Royal Opera, returns to take on the impassioned, otherworldly music – including Siegfried's transporting Funeral March and Brünnhilde's electrifying Immolation Scene. The brilliant cast is led by Elisabet Strid, Andreas Schager and Mika Kares, who together with the full forces of the Orchestra of the Royal Opera House and the Royal Opera Chorus bring opera's greatest journey to its shattering end.",
     "director": "",
     "title": "Götterdämmerung - Royal Ballet & Opera 26-27 Season",
-    "cached_at": "2026-12-15T07:10:24.407442"
+    "cached_at": "2026-12-16T04:35:36.362607"
   },
   "https://wtwcinemas.co.uk/truro/film/5756/elsinore": {
     "runtime": "111 min",
@@ -445,15 +413,7 @@
     "synopsis": "The deeply emotional and inspirational true story of Ian Charleson, a gifted actor whose greatest challenge becomes his greatest triumph. Facing his own mortality with unflinching honesty, wit, and grace, Charleson delivers a courageous performance that becomes a source of healing and inspiration for those around him.",
     "director": "Simon Stone",
     "title": "Elsinore",
-    "cached_at": "2026-12-15T07:10:25.360079"
-  },
-  "https://wtwcinemas.co.uk/newquay/film/5560/gtterdmmerung-royal-ballet-opera-2627-season": {
-    "runtime": "350 min",
-    "cast": "",
-    "synopsis": "An earth in ruin. The twilight of the Gods. \r\nDeception leads to treachery, then devastation, when Siegfried is tricked into betraying Brünnhilde. Learning the truth of her beloved's innocence, Brünnhilde at last returns the ring to the Rhinemaidens, before ordering that Valhalla be swallowed in flames. For the long-awaited finale of Wagner's epic saga, director Barrie Kosky situates the rich apocalyptic drama in a contemporary world of dream-like turmoil. Antonio Pappano, Conductor Laureate of The Royal Opera, returns to take on the impassioned, otherworldly music – including Siegfried's transporting Funeral March and Brünnhilde's electrifying Immolation Scene. The brilliant cast is led by Elisabet Strid, Andreas Schager and Mika Kares, who together with the full forces of the Orchestra of the Royal Opera House and the Royal Opera Chorus bring opera's greatest journey to its shattering end.",
-    "director": "",
-    "title": "Götterdämmerung - Royal Ballet & Opera 26-27 Season",
-    "cached_at": "2026-12-15T07:10:25.863621"
+    "cached_at": "2026-12-16T04:35:37.665183"
   },
   "https://wtwcinemas.co.uk/wadebridge/film/5560/gtterdmmerung-royal-ballet-opera-2627-season": {
     "runtime": "350 min",
@@ -461,7 +421,15 @@
     "synopsis": "An earth in ruin. The twilight of the Gods. \r\nDeception leads to treachery, then devastation, when Siegfried is tricked into betraying Brünnhilde. Learning the truth of her beloved's innocence, Brünnhilde at last returns the ring to the Rhinemaidens, before ordering that Valhalla be swallowed in flames. For the long-awaited finale of Wagner's epic saga, director Barrie Kosky situates the rich apocalyptic drama in a contemporary world of dream-like turmoil. Antonio Pappano, Conductor Laureate of The Royal Opera, returns to take on the impassioned, otherworldly music – including Siegfried's transporting Funeral March and Brünnhilde's electrifying Immolation Scene. The brilliant cast is led by Elisabet Strid, Andreas Schager and Mika Kares, who together with the full forces of the Orchestra of the Royal Opera House and the Royal Opera Chorus bring opera's greatest journey to its shattering end.",
     "director": "",
     "title": "Götterdämmerung - Royal Ballet & Opera 26-27 Season",
-    "cached_at": "2026-12-15T07:10:25.899811"
+    "cached_at": "2026-12-16T04:35:37.994550"
+  },
+  "https://wtwcinemas.co.uk/newquay/film/5560/gtterdmmerung-royal-ballet-opera-2627-season": {
+    "runtime": "350 min",
+    "cast": "",
+    "synopsis": "An earth in ruin. The twilight of the Gods. \r\nDeception leads to treachery, then devastation, when Siegfried is tricked into betraying Brünnhilde. Learning the truth of her beloved's innocence, Brünnhilde at last returns the ring to the Rhinemaidens, before ordering that Valhalla be swallowed in flames. For the long-awaited finale of Wagner's epic saga, director Barrie Kosky situates the rich apocalyptic drama in a contemporary world of dream-like turmoil. Antonio Pappano, Conductor Laureate of The Royal Opera, returns to take on the impassioned, otherworldly music – including Siegfried's transporting Funeral March and Brünnhilde's electrifying Immolation Scene. The brilliant cast is led by Elisabet Strid, Andreas Schager and Mika Kares, who together with the full forces of the Orchestra of the Royal Opera House and the Royal Opera Chorus bring opera's greatest journey to its shattering end.",
+    "director": "",
+    "title": "Götterdämmerung - Royal Ballet & Opera 26-27 Season",
+    "cached_at": "2026-12-16T04:35:38.191128"
   },
   "https://wtwcinemas.co.uk/st-austell/film/5808/cocomelon-the-movie": {
     "runtime": "1 min",
@@ -469,7 +437,7 @@
     "synopsis": "JJ embarks on the biggest adventure of his life: Kindergarten. But when, on his first day at school, JJ discovers that his beloved stuffed bear Boba has gone missing, JJ and his friends Cody, CeCe and Nina will begin a quest that will transport them into a magical land ruled by Princess Harmony, who has created a world with one rule: No singing.",
     "director": "Kathleen Good",
     "title": "CoComelon: The Movie",
-    "cached_at": "2026-12-15T07:10:26.836488"
+    "cached_at": "2026-12-16T04:35:38.727841"
   },
   "https://wtwcinemas.co.uk/truro/film/5560/gtterdmmerung-royal-ballet-opera-2627-season": {
     "runtime": "350 min",
@@ -477,15 +445,7 @@
     "synopsis": "An earth in ruin. The twilight of the Gods. \r\nDeception leads to treachery, then devastation, when Siegfried is tricked into betraying Brünnhilde. Learning the truth of her beloved's innocence, Brünnhilde at last returns the ring to the Rhinemaidens, before ordering that Valhalla be swallowed in flames. For the long-awaited finale of Wagner's epic saga, director Barrie Kosky situates the rich apocalyptic drama in a contemporary world of dream-like turmoil. Antonio Pappano, Conductor Laureate of The Royal Opera, returns to take on the impassioned, otherworldly music – including Siegfried's transporting Funeral March and Brünnhilde's electrifying Immolation Scene. The brilliant cast is led by Elisabet Strid, Andreas Schager and Mika Kares, who together with the full forces of the Orchestra of the Royal Opera House and the Royal Opera Chorus bring opera's greatest journey to its shattering end.",
     "director": "",
     "title": "Götterdämmerung - Royal Ballet & Opera 26-27 Season",
-    "cached_at": "2026-12-15T07:10:27.928086"
-  },
-  "https://wtwcinemas.co.uk/newquay/film/5808/cocomelon-the-movie": {
-    "runtime": "1 min",
-    "cast": "Connor Esterson, Camden Brooks, Aerina DeBoer",
-    "synopsis": "JJ embarks on the biggest adventure of his life: Kindergarten. But when, on his first day at school, JJ discovers that his beloved stuffed bear Boba has gone missing, JJ and his friends Cody, CeCe and Nina will begin a quest that will transport them into a magical land ruled by Princess Harmony, who has created a world with one rule: No singing.",
-    "director": "Kathleen Good",
-    "title": "CoComelon: The Movie",
-    "cached_at": "2026-12-15T07:10:28.280038"
+    "cached_at": "2026-12-16T04:35:40.137052"
   },
   "https://wtwcinemas.co.uk/wadebridge/film/5808/cocomelon-the-movie": {
     "runtime": "1 min",
@@ -493,7 +453,15 @@
     "synopsis": "JJ embarks on the biggest adventure of his life: Kindergarten. But when, on his first day at school, JJ discovers that his beloved stuffed bear Boba has gone missing, JJ and his friends Cody, CeCe and Nina will begin a quest that will transport them into a magical land ruled by Princess Harmony, who has created a world with one rule: No singing.",
     "director": "Kathleen Good",
     "title": "CoComelon: The Movie",
-    "cached_at": "2026-12-15T07:10:28.298647"
+    "cached_at": "2026-12-16T04:35:40.295790"
+  },
+  "https://wtwcinemas.co.uk/newquay/film/5808/cocomelon-the-movie": {
+    "runtime": "1 min",
+    "cast": "Connor Esterson, Camden Brooks, Aerina DeBoer",
+    "synopsis": "JJ embarks on the biggest adventure of his life: Kindergarten. But when, on his first day at school, JJ discovers that his beloved stuffed bear Boba has gone missing, JJ and his friends Cody, CeCe and Nina will begin a quest that will transport them into a magical land ruled by Princess Harmony, who has created a world with one rule: No singing.",
+    "director": "Kathleen Good",
+    "title": "CoComelon: The Movie",
+    "cached_at": "2026-12-16T04:35:40.516625"
   },
   "https://wtwcinemas.co.uk/st-austell/film/5757/ice-age-boiling-point": {
     "runtime": "103 min",
@@ -501,23 +469,7 @@
     "synopsis": "A dinosaur-and-lava-filled madcap adventure takes Manny, Sid, Diego, Ellie, Buck, acorn-obsessed Scrat – this time joined by Baby Scrat and the enormous Jurassic Scrat – and the rest of the herd to visit never before-seen corners of the treacherous Lost World.",
     "director": "John Donkin",
     "title": "Ice Age: Boiling Point",
-    "cached_at": "2026-12-15T07:10:29.179952"
-  },
-  "https://wtwcinemas.co.uk/truro/film/5808/cocomelon-the-movie": {
-    "runtime": "1 min",
-    "cast": "Connor Esterson, Camden Brooks, Aerina DeBoer",
-    "synopsis": "JJ embarks on the biggest adventure of his life: Kindergarten. But when, on his first day at school, JJ discovers that his beloved stuffed bear Boba has gone missing, JJ and his friends Cody, CeCe and Nina will begin a quest that will transport them into a magical land ruled by Princess Harmony, who has created a world with one rule: No singing.",
-    "director": "Kathleen Good",
-    "title": "CoComelon: The Movie",
-    "cached_at": "2026-12-15T07:10:30.318320"
-  },
-  "https://wtwcinemas.co.uk/newquay/film/5757/ice-age-boiling-point": {
-    "runtime": "103 min",
-    "cast": "Ray Romano, John Leguizamo, Denis Leary",
-    "synopsis": "A dinosaur-and-lava-filled madcap adventure takes Manny, Sid, Diego, Ellie, Buck, acorn-obsessed Scrat – this time joined by Baby Scrat and the enormous Jurassic Scrat – and the rest of the herd to visit never before-seen corners of the treacherous Lost World.",
-    "director": "John Donkin",
-    "title": "Ice Age: Boiling Point",
-    "cached_at": "2026-12-15T07:10:30.583017"
+    "cached_at": "2026-12-16T04:35:41.128289"
   },
   "https://wtwcinemas.co.uk/wadebridge/film/5757/ice-age-boiling-point": {
     "runtime": "103 min",
@@ -525,7 +477,23 @@
     "synopsis": "A dinosaur-and-lava-filled madcap adventure takes Manny, Sid, Diego, Ellie, Buck, acorn-obsessed Scrat – this time joined by Baby Scrat and the enormous Jurassic Scrat – and the rest of the herd to visit never before-seen corners of the treacherous Lost World.",
     "director": "John Donkin",
     "title": "Ice Age: Boiling Point",
-    "cached_at": "2026-12-15T07:10:30.601353"
+    "cached_at": "2026-12-16T04:35:42.535962"
+  },
+  "https://wtwcinemas.co.uk/truro/film/5808/cocomelon-the-movie": {
+    "runtime": "1 min",
+    "cast": "Connor Esterson, Camden Brooks, Aerina DeBoer",
+    "synopsis": "JJ embarks on the biggest adventure of his life: Kindergarten. But when, on his first day at school, JJ discovers that his beloved stuffed bear Boba has gone missing, JJ and his friends Cody, CeCe and Nina will begin a quest that will transport them into a magical land ruled by Princess Harmony, who has created a world with one rule: No singing.",
+    "director": "Kathleen Good",
+    "title": "CoComelon: The Movie",
+    "cached_at": "2026-12-16T04:35:42.553783"
+  },
+  "https://wtwcinemas.co.uk/newquay/film/5757/ice-age-boiling-point": {
+    "runtime": "103 min",
+    "cast": "Ray Romano, John Leguizamo, Denis Leary",
+    "synopsis": "A dinosaur-and-lava-filled madcap adventure takes Manny, Sid, Diego, Ellie, Buck, acorn-obsessed Scrat – this time joined by Baby Scrat and the enormous Jurassic Scrat – and the rest of the herd to visit never before-seen corners of the treacherous Lost World.",
+    "director": "John Donkin",
+    "title": "Ice Age: Boiling Point",
+    "cached_at": "2026-12-16T04:35:42.805796"
   },
   "https://wtwcinemas.co.uk/st-austell/film/5758/narnia-the-magicians-nephew": {
     "runtime": "1 min",
@@ -533,15 +501,7 @@
     "synopsis": "Two children discover a wood full of pools leading to other worlds. One takes them to a dead city beneath a dying sun, where they wake a queen who exterminated its population and accidentally bring her back to London.",
     "director": "Greta Gerwig",
     "title": "Narnia: The Magician's Nephew",
-    "cached_at": "2026-12-15T07:10:31.551599"
-  },
-  "https://wtwcinemas.co.uk/truro/film/5757/ice-age-boiling-point": {
-    "runtime": "103 min",
-    "cast": "Ray Romano, John Leguizamo, Denis Leary",
-    "synopsis": "A dinosaur-and-lava-filled madcap adventure takes Manny, Sid, Diego, Ellie, Buck, acorn-obsessed Scrat – this time joined by Baby Scrat and the enormous Jurassic Scrat – and the rest of the herd to visit never before-seen corners of the treacherous Lost World.",
-    "director": "John Donkin",
-    "title": "Ice Age: Boiling Point",
-    "cached_at": "2026-12-15T07:10:33.302210"
+    "cached_at": "2026-12-16T04:35:43.352214"
   },
   "https://wtwcinemas.co.uk/wadebridge/film/5758/narnia-the-magicians-nephew": {
     "runtime": "1 min",
@@ -549,7 +509,15 @@
     "synopsis": "Two children discover a wood full of pools leading to other worlds. One takes them to a dead city beneath a dying sun, where they wake a queen who exterminated its population and accidentally bring her back to London.",
     "director": "Greta Gerwig",
     "title": "Narnia: The Magician's Nephew",
-    "cached_at": "2026-12-15T07:10:33.349473"
+    "cached_at": "2026-12-16T04:35:44.760502"
+  },
+  "https://wtwcinemas.co.uk/truro/film/5757/ice-age-boiling-point": {
+    "runtime": "103 min",
+    "cast": "Ray Romano, John Leguizamo, Denis Leary",
+    "synopsis": "A dinosaur-and-lava-filled madcap adventure takes Manny, Sid, Diego, Ellie, Buck, acorn-obsessed Scrat – this time joined by Baby Scrat and the enormous Jurassic Scrat – and the rest of the herd to visit never before-seen corners of the treacherous Lost World.",
+    "director": "John Donkin",
+    "title": "Ice Age: Boiling Point",
+    "cached_at": "2026-12-16T04:35:44.833447"
   },
   "https://wtwcinemas.co.uk/newquay/film/5758/narnia-the-magicians-nephew": {
     "runtime": "1 min",
@@ -557,7 +525,7 @@
     "synopsis": "Two children discover a wood full of pools leading to other worlds. One takes them to a dead city beneath a dying sun, where they wake a queen who exterminated its population and accidentally bring her back to London.",
     "director": "Greta Gerwig",
     "title": "Narnia: The Magician's Nephew",
-    "cached_at": "2026-12-15T07:10:33.402879"
+    "cached_at": "2026-12-16T04:35:45.019784"
   },
   "https://wtwcinemas.co.uk/st-austell/film/5718/national-theatre-live-the-motive-and-the-cue": {
     "runtime": "180 min",
@@ -565,7 +533,7 @@
     "synopsis": "The fierce and funny five-star play returns to the big screen. Sam Mendes (The Lehman Trilogy) directs Mark Gatiss in an Olivier Award-winning performance as John Gielgud.\n1964: Richard Burton (Johnny Flynn), newly married to Elizabeth Taylor (Tuppence Middleton), is set to play the title role in an experimental new Broadway production of Hamlet under Gielgud's exacting direction. But as rehearsals progress, two ages of theatre collide and the collaboration between actor and director soon threatens to unravel.\nFrom multi-award-winning writer Jack Thorne (Adolescence), this acclaimed production was filmed live during its sold-out London run in 2023.",
     "director": "Sam Mendes",
     "title": "National Theatre Live: The Motive and the Cue",
-    "cached_at": "2026-12-15T07:10:34.363544"
+    "cached_at": "2026-12-16T04:35:45.611460"
   },
   "https://wtwcinemas.co.uk/wadebridge/film/5718/national-theatre-live-the-motive-and-the-cue": {
     "runtime": "180 min",
@@ -573,7 +541,7 @@
     "synopsis": "The fierce and funny five-star play returns to the big screen. Sam Mendes (The Lehman Trilogy) directs Mark Gatiss in an Olivier Award-winning performance as John Gielgud.\n1964: Richard Burton (Johnny Flynn), newly married to Elizabeth Taylor (Tuppence Middleton), is set to play the title role in an experimental new Broadway production of Hamlet under Gielgud's exacting direction. But as rehearsals progress, two ages of theatre collide and the collaboration between actor and director soon threatens to unravel.\nFrom multi-award-winning writer Jack Thorne (Adolescence), this acclaimed production was filmed live during its sold-out London run in 2023.",
     "director": "Sam Mendes",
     "title": "National Theatre Live: The Motive and the Cue",
-    "cached_at": "2026-12-15T07:10:35.539749"
+    "cached_at": "2026-12-16T04:35:47.030843"
   },
   "https://wtwcinemas.co.uk/truro/film/5758/narnia-the-magicians-nephew": {
     "runtime": "1 min",
@@ -581,7 +549,7 @@
     "synopsis": "Two children discover a wood full of pools leading to other worlds. One takes them to a dead city beneath a dying sun, where they wake a queen who exterminated its population and accidentally bring her back to London.",
     "director": "Greta Gerwig",
     "title": "Narnia: The Magician's Nephew",
-    "cached_at": "2026-12-15T07:10:35.629728"
+    "cached_at": "2026-12-16T04:35:47.213208"
   },
   "https://wtwcinemas.co.uk/newquay/film/5718/national-theatre-live-the-motive-and-the-cue": {
     "runtime": "180 min",
@@ -589,7 +557,7 @@
     "synopsis": "The fierce and funny five-star play returns to the big screen. Sam Mendes (The Lehman Trilogy) directs Mark Gatiss in an Olivier Award-winning performance as John Gielgud.\n1964: Richard Burton (Johnny Flynn), newly married to Elizabeth Taylor (Tuppence Middleton), is set to play the title role in an experimental new Broadway production of Hamlet under Gielgud's exacting direction. But as rehearsals progress, two ages of theatre collide and the collaboration between actor and director soon threatens to unravel.\nFrom multi-award-winning writer Jack Thorne (Adolescence), this acclaimed production was filmed live during its sold-out London run in 2023.",
     "director": "Sam Mendes",
     "title": "National Theatre Live: The Motive and the Cue",
-    "cached_at": "2026-12-15T07:10:35.742505"
+    "cached_at": "2026-12-16T04:35:47.284005"
   },
   "https://wtwcinemas.co.uk/st-austell/film/5561/cos-fan-tutte-royal-ballet-opera-2627-season": {
     "runtime": "210 min",
@@ -597,7 +565,7 @@
     "synopsis": "Spurred on by a bet, two young men hatch a plan to test the fidelity of their girlfriends. What follows is a slippery game of seduction and power, the four lovers plunging into a dizzying world of shifting reality, where truth becomes increasingly unstable. \r\nCosì fan tutte has lost none of its sting since it first scandalised audiences in 1790. In her Main Stage debut, Netia Jones, Associate Director of The Royal Opera, reimagines Mozart's comedy of manners through a sharp contemporary lens, where 18th-century romantic trickery meets deeply satirical high-tech deceit. Taking on the roles of the lovers is an exciting young cast led by Louise Alder, Simone McIntosh, Mingjie Lei and Huw Montague Rendall, with Gerald Finley as their manipulative game-master Don Alfonso and Emily Pogorelc as Despina. Thomas Hengelbrock conducts, bringing out the exquisite melodies that underpin the provocative, and resolutely modern, themes at the heart of the opera.",
     "director": "",
     "title": "Così Fan Tutte - Royal Ballet & Opera 26-27 Season",
-    "cached_at": "2026-12-15T07:10:36.593163"
+    "cached_at": "2026-12-16T04:35:47.974293"
   },
   "https://wtwcinemas.co.uk/wadebridge/film/5561/cos-fan-tutte-royal-ballet-opera-2627-season": {
     "runtime": "210 min",
@@ -605,7 +573,7 @@
     "synopsis": "Spurred on by a bet, two young men hatch a plan to test the fidelity of their girlfriends. What follows is a slippery game of seduction and power, the four lovers plunging into a dizzying world of shifting reality, where truth becomes increasingly unstable. \r\nCosì fan tutte has lost none of its sting since it first scandalised audiences in 1790. In her Main Stage debut, Netia Jones, Associate Director of The Royal Opera, reimagines Mozart's comedy of manners through a sharp contemporary lens, where 18th-century romantic trickery meets deeply satirical high-tech deceit. Taking on the roles of the lovers is an exciting young cast led by Louise Alder, Simone McIntosh, Mingjie Lei and Huw Montague Rendall, with Gerald Finley as their manipulative game-master Don Alfonso and Emily Pogorelc as Despina. Thomas Hengelbrock conducts, bringing out the exquisite melodies that underpin the provocative, and resolutely modern, themes at the heart of the opera.",
     "director": "",
     "title": "Così Fan Tutte - Royal Ballet & Opera 26-27 Season",
-    "cached_at": "2026-12-15T07:10:37.825925"
+    "cached_at": "2026-12-16T04:35:49.291111"
   },
   "https://wtwcinemas.co.uk/newquay/film/5561/cos-fan-tutte-royal-ballet-opera-2627-season": {
     "runtime": "210 min",
@@ -613,7 +581,7 @@
     "synopsis": "Spurred on by a bet, two young men hatch a plan to test the fidelity of their girlfriends. What follows is a slippery game of seduction and power, the four lovers plunging into a dizzying world of shifting reality, where truth becomes increasingly unstable. \r\nCosì fan tutte has lost none of its sting since it first scandalised audiences in 1790. In her Main Stage debut, Netia Jones, Associate Director of The Royal Opera, reimagines Mozart's comedy of manners through a sharp contemporary lens, where 18th-century romantic trickery meets deeply satirical high-tech deceit. Taking on the roles of the lovers is an exciting young cast led by Louise Alder, Simone McIntosh, Mingjie Lei and Huw Montague Rendall, with Gerald Finley as their manipulative game-master Don Alfonso and Emily Pogorelc as Despina. Thomas Hengelbrock conducts, bringing out the exquisite melodies that underpin the provocative, and resolutely modern, themes at the heart of the opera.",
     "director": "",
     "title": "Così Fan Tutte - Royal Ballet & Opera 26-27 Season",
-    "cached_at": "2026-12-15T07:10:38.089707"
+    "cached_at": "2026-12-16T04:35:49.584623"
   },
   "https://wtwcinemas.co.uk/truro/film/5718/national-theatre-live-the-motive-and-the-cue": {
     "runtime": "180 min",
@@ -621,39 +589,7 @@
     "synopsis": "The fierce and funny five-star play returns to the big screen. Sam Mendes (The Lehman Trilogy) directs Mark Gatiss in an Olivier Award-winning performance as John Gielgud.\n1964: Richard Burton (Johnny Flynn), newly married to Elizabeth Taylor (Tuppence Middleton), is set to play the title role in an experimental new Broadway production of Hamlet under Gielgud's exacting direction. But as rehearsals progress, two ages of theatre collide and the collaboration between actor and director soon threatens to unravel.\nFrom multi-award-winning writer Jack Thorne (Adolescence), this acclaimed production was filmed live during its sold-out London run in 2023.",
     "director": "Sam Mendes",
     "title": "National Theatre Live: The Motive and the Cue",
-    "cached_at": "2026-12-15T07:10:38.136496"
-  },
-  "https://wtwcinemas.co.uk/st-austell/film/5806/the-thomas-crown-affair": {
-    "runtime": "130 min",
-    "cast": "Michael B. Jordan, Adria Arjona, Kenneth Branagh",
-    "synopsis": "A debonair, adventuresome man believes he has pulled off the perfect multi-million dollar heist, only to match wits with an insurance investigator who will do anything to get her man.",
-    "director": "Michael B. Jordan",
-    "title": "The Thomas Crown Affair",
-    "cached_at": "2026-12-15T07:10:39.020300"
-  },
-  "https://wtwcinemas.co.uk/wadebridge/film/5806/the-thomas-crown-affair": {
-    "runtime": "130 min",
-    "cast": "Michael B. Jordan, Adria Arjona, Kenneth Branagh",
-    "synopsis": "A debonair, adventuresome man believes he has pulled off the perfect multi-million dollar heist, only to match wits with an insurance investigator who will do anything to get her man.",
-    "director": "Michael B. Jordan",
-    "title": "The Thomas Crown Affair",
-    "cached_at": "2026-12-15T07:10:40.014246"
-  },
-  "https://wtwcinemas.co.uk/newquay/film/5806/the-thomas-crown-affair": {
-    "runtime": "130 min",
-    "cast": "Michael B. Jordan, Adria Arjona, Kenneth Branagh",
-    "synopsis": "A debonair, adventuresome man believes he has pulled off the perfect multi-million dollar heist, only to match wits with an insurance investigator who will do anything to get her man.",
-    "director": "Michael B. Jordan",
-    "title": "The Thomas Crown Affair",
-    "cached_at": "2026-12-15T07:10:40.330951"
-  },
-  "https://wtwcinemas.co.uk/truro/film/5561/cos-fan-tutte-royal-ballet-opera-2627-season": {
-    "runtime": "210 min",
-    "cast": "",
-    "synopsis": "Spurred on by a bet, two young men hatch a plan to test the fidelity of their girlfriends. What follows is a slippery game of seduction and power, the four lovers plunging into a dizzying world of shifting reality, where truth becomes increasingly unstable. \r\nCosì fan tutte has lost none of its sting since it first scandalised audiences in 1790. In her Main Stage debut, Netia Jones, Associate Director of The Royal Opera, reimagines Mozart's comedy of manners through a sharp contemporary lens, where 18th-century romantic trickery meets deeply satirical high-tech deceit. Taking on the roles of the lovers is an exciting young cast led by Louise Alder, Simone McIntosh, Mingjie Lei and Huw Montague Rendall, with Gerald Finley as their manipulative game-master Don Alfonso and Emily Pogorelc as Despina. Thomas Hengelbrock conducts, bringing out the exquisite melodies that underpin the provocative, and resolutely modern, themes at the heart of the opera.",
-    "director": "",
-    "title": "Così Fan Tutte - Royal Ballet & Opera 26-27 Season",
-    "cached_at": "2026-12-15T07:10:40.465737"
+    "cached_at": "2026-12-16T04:35:49.683573"
   },
   "https://wtwcinemas.co.uk/st-austell/film/5759/gatto": {
     "runtime": "1 min",
@@ -661,7 +597,7 @@
     "synopsis": "After years of maneuvering the canal-ridden, superstitious city of Venice, Italy, a scrappy black cat named Nero begins to question whether he's lived the right lives. Indebted to Rocco, a ruthless local feline mob boss, Nero finds himself in a quandary and is forced to forge a truly unexpected friendship that may finally lead him to his purpose — unless Venice gets the better of him first.",
     "director": "Enrico Casarosa",
     "title": "Gatto",
-    "cached_at": "2026-12-15T07:10:41.230543"
+    "cached_at": "2026-12-16T04:35:50.252324"
   },
   "https://wtwcinemas.co.uk/wadebridge/film/5759/gatto": {
     "runtime": "1 min",
@@ -669,7 +605,39 @@
     "synopsis": "After years of maneuvering the canal-ridden, superstitious city of Venice, Italy, a scrappy black cat named Nero begins to question whether he's lived the right lives. Indebted to Rocco, a ruthless local feline mob boss, Nero finds himself in a quandary and is forced to forge a truly unexpected friendship that may finally lead him to his purpose — unless Venice gets the better of him first.",
     "director": "Enrico Casarosa",
     "title": "Gatto",
-    "cached_at": "2026-12-15T07:10:42.207826"
+    "cached_at": "2026-12-16T04:35:51.553152"
+  },
+  "https://wtwcinemas.co.uk/newquay/film/5806/the-thomas-crown-affair": {
+    "runtime": "130 min",
+    "cast": "Michael B. Jordan, Adria Arjona, Kenneth Branagh",
+    "synopsis": "A debonair, adventuresome man believes he has pulled off the perfect multi-million dollar heist, only to match wits with an insurance investigator who will do anything to get her man.",
+    "director": "Michael B. Jordan",
+    "title": "The Thomas Crown Affair",
+    "cached_at": "2026-12-16T04:35:51.838976"
+  },
+  "https://wtwcinemas.co.uk/truro/film/5561/cos-fan-tutte-royal-ballet-opera-2627-season": {
+    "runtime": "210 min",
+    "cast": "",
+    "synopsis": "Spurred on by a bet, two young men hatch a plan to test the fidelity of their girlfriends. What follows is a slippery game of seduction and power, the four lovers plunging into a dizzying world of shifting reality, where truth becomes increasingly unstable. \r\nCosì fan tutte has lost none of its sting since it first scandalised audiences in 1790. In her Main Stage debut, Netia Jones, Associate Director of The Royal Opera, reimagines Mozart's comedy of manners through a sharp contemporary lens, where 18th-century romantic trickery meets deeply satirical high-tech deceit. Taking on the roles of the lovers is an exciting young cast led by Louise Alder, Simone McIntosh, Mingjie Lei and Huw Montague Rendall, with Gerald Finley as their manipulative game-master Don Alfonso and Emily Pogorelc as Despina. Thomas Hengelbrock conducts, bringing out the exquisite melodies that underpin the provocative, and resolutely modern, themes at the heart of the opera.",
+    "director": "",
+    "title": "Così Fan Tutte - Royal Ballet & Opera 26-27 Season",
+    "cached_at": "2026-12-16T04:35:52.128322"
+  },
+  "https://wtwcinemas.co.uk/st-austell/film/5806/the-thomas-crown-affair": {
+    "runtime": "130 min",
+    "cast": "Michael B. Jordan, Adria Arjona, Kenneth Branagh",
+    "synopsis": "A debonair, adventuresome man believes he has pulled off the perfect multi-million dollar heist, only to match wits with an insurance investigator who will do anything to get her man.",
+    "director": "Michael B. Jordan",
+    "title": "The Thomas Crown Affair",
+    "cached_at": "2026-12-16T04:35:52.626453"
+  },
+  "https://wtwcinemas.co.uk/wadebridge/film/5806/the-thomas-crown-affair": {
+    "runtime": "130 min",
+    "cast": "Michael B. Jordan, Adria Arjona, Kenneth Branagh",
+    "synopsis": "A debonair, adventuresome man believes he has pulled off the perfect multi-million dollar heist, only to match wits with an insurance investigator who will do anything to get her man.",
+    "director": "Michael B. Jordan",
+    "title": "The Thomas Crown Affair",
+    "cached_at": "2026-12-16T04:35:53.901178"
   },
   "https://wtwcinemas.co.uk/newquay/film/5759/gatto": {
     "runtime": "1 min",
@@ -677,39 +645,7 @@
     "synopsis": "After years of maneuvering the canal-ridden, superstitious city of Venice, Italy, a scrappy black cat named Nero begins to question whether he's lived the right lives. Indebted to Rocco, a ruthless local feline mob boss, Nero finds himself in a quandary and is forced to forge a truly unexpected friendship that may finally lead him to his purpose — unless Venice gets the better of him first.",
     "director": "Enrico Casarosa",
     "title": "Gatto",
-    "cached_at": "2026-12-15T07:10:42.622822"
-  },
-  "https://wtwcinemas.co.uk/truro/film/5806/the-thomas-crown-affair": {
-    "runtime": "130 min",
-    "cast": "Michael B. Jordan, Adria Arjona, Kenneth Branagh",
-    "synopsis": "A debonair, adventuresome man believes he has pulled off the perfect multi-million dollar heist, only to match wits with an insurance investigator who will do anything to get her man.",
-    "director": "Michael B. Jordan",
-    "title": "The Thomas Crown Affair",
-    "cached_at": "2026-12-15T07:10:42.755754"
-  },
-  "https://wtwcinemas.co.uk/st-austell/film/5809/the-nightingale": {
-    "runtime": "1 min",
-    "cast": "Elle Fanning, Dakota Fanning, Mark Rylance",
-    "synopsis": "Two sisters are forced to embark on separate courageous, dangerous paths in a fight for survival and freedom during World War II.",
-    "director": "Michael Morris",
-    "title": "The Nightingale",
-    "cached_at": "2026-12-15T07:10:43.497529"
-  },
-  "https://wtwcinemas.co.uk/wadebridge/film/5809/the-nightingale": {
-    "runtime": "1 min",
-    "cast": "Elle Fanning, Dakota Fanning, Mark Rylance",
-    "synopsis": "Two sisters are forced to embark on separate courageous, dangerous paths in a fight for survival and freedom during World War II.",
-    "director": "Michael Morris",
-    "title": "The Nightingale",
-    "cached_at": "2026-12-15T07:10:44.439502"
-  },
-  "https://wtwcinemas.co.uk/newquay/film/5809/the-nightingale": {
-    "runtime": "1 min",
-    "cast": "Elle Fanning, Dakota Fanning, Mark Rylance",
-    "synopsis": "Two sisters are forced to embark on separate courageous, dangerous paths in a fight for survival and freedom during World War II.",
-    "director": "Michael Morris",
-    "title": "The Nightingale",
-    "cached_at": "2026-12-15T07:10:44.904523"
+    "cached_at": "2026-12-16T04:35:54.058230"
   },
   "https://wtwcinemas.co.uk/truro/film/5759/gatto": {
     "runtime": "1 min",
@@ -717,7 +653,7 @@
     "synopsis": "After years of maneuvering the canal-ridden, superstitious city of Venice, Italy, a scrappy black cat named Nero begins to question whether he's lived the right lives. Indebted to Rocco, a ruthless local feline mob boss, Nero finds himself in a quandary and is forced to forge a truly unexpected friendship that may finally lead him to his purpose — unless Venice gets the better of him first.",
     "director": "Enrico Casarosa",
     "title": "Gatto",
-    "cached_at": "2026-12-15T07:10:45.166522"
+    "cached_at": "2026-12-16T04:35:54.607117"
   },
   "https://wtwcinemas.co.uk/st-austell/film/5796/national-theatre-live-whos-afraid-of-virginia-woolf": {
     "runtime": "220 min",
@@ -725,7 +661,7 @@
     "synopsis": "Emmy and Golden Globe winner Gillian Anderson stars alongside Emmy and Tony winner Billy Crudup in this five-star, powerhouse production of Edward Albee's Who's Afraid of Virginia Woolf?.\r\nIn the early hours on an American college campus, Martha, much to her husband George's displeasure, invites new professor Nick and his wife Honey home for after-party drinks. As the alcohol flows and dawn approaches, the young couple are drawn into George and Martha's toxic games, resulting in devastating truth-telling.\r\nFilmed live at London's @sohoplace by Sonia Friedman Productions, Tony and Olivier\r\nAward-winning director Marianne Elliott draws every spectator into the eye of the storm in this explosive theatrical experience.",
     "director": "Marianne Elliott",
     "title": "National Theatre Live: Who's Afraid of Virginia Woolf?",
-    "cached_at": "2026-12-15T07:10:45.913276"
+    "cached_at": "2026-12-16T04:35:55.269997"
   },
   "https://wtwcinemas.co.uk/wadebridge/film/5796/national-theatre-live-whos-afraid-of-virginia-woolf": {
     "runtime": "220 min",
@@ -733,7 +669,7 @@
     "synopsis": "Emmy and Golden Globe winner Gillian Anderson stars alongside Emmy and Tony winner Billy Crudup in this five-star, powerhouse production of Edward Albee's Who's Afraid of Virginia Woolf?.\r\nIn the early hours on an American college campus, Martha, much to her husband George's displeasure, invites new professor Nick and his wife Honey home for after-party drinks. As the alcohol flows and dawn approaches, the young couple are drawn into George and Martha's toxic games, resulting in devastating truth-telling.\r\nFilmed live at London's @sohoplace by Sonia Friedman Productions, Tony and Olivier\r\nAward-winning director Marianne Elliott draws every spectator into the eye of the storm in this explosive theatrical experience.",
     "director": "Marianne Elliott",
     "title": "National Theatre Live: Who's Afraid of Virginia Woolf?",
-    "cached_at": "2026-12-15T07:10:46.829886"
+    "cached_at": "2026-12-16T04:35:56.250667"
   },
   "https://wtwcinemas.co.uk/newquay/film/5796/national-theatre-live-whos-afraid-of-virginia-woolf": {
     "runtime": "220 min",
@@ -741,47 +677,15 @@
     "synopsis": "Emmy and Golden Globe winner Gillian Anderson stars alongside Emmy and Tony winner Billy Crudup in this five-star, powerhouse production of Edward Albee's Who's Afraid of Virginia Woolf?.\r\nIn the early hours on an American college campus, Martha, much to her husband George's displeasure, invites new professor Nick and his wife Honey home for after-party drinks. As the alcohol flows and dawn approaches, the young couple are drawn into George and Martha's toxic games, resulting in devastating truth-telling.\r\nFilmed live at London's @sohoplace by Sonia Friedman Productions, Tony and Olivier\r\nAward-winning director Marianne Elliott draws every spectator into the eye of the storm in this explosive theatrical experience.",
     "director": "Marianne Elliott",
     "title": "National Theatre Live: Who's Afraid of Virginia Woolf?",
-    "cached_at": "2026-12-15T07:10:47.256739"
+    "cached_at": "2026-12-16T04:35:56.364504"
   },
-  "https://wtwcinemas.co.uk/truro/film/5809/the-nightingale": {
-    "runtime": "1 min",
-    "cast": "Elle Fanning, Dakota Fanning, Mark Rylance",
-    "synopsis": "Two sisters are forced to embark on separate courageous, dangerous paths in a fight for survival and freedom during World War II.",
-    "director": "Michael Morris",
-    "title": "The Nightingale",
-    "cached_at": "2026-12-15T07:10:47.690772"
-  },
-  "https://wtwcinemas.co.uk/st-austell/film/5814/not-alone": {
-    "runtime": "1 min",
-    "cast": "Timothée Chalamet, Selena Gomez, Rob Brydon",
-    "synopsis": "While preparing for a revolutionary space launch, an introverted rocket mechanic and a brilliant astro-botanist spark an unexpected romance—only for three runaway aliens to crash-land in his home, looking for a ride back to the stars.",
-    "director": "Eric Guillon, Claire Dodgson, Jonathan del Val",
-    "title": "Not Alone",
-    "cached_at": "2026-12-15T07:10:48.313525"
-  },
-  "https://wtwcinemas.co.uk/wadebridge/film/5814/not-alone": {
-    "runtime": "1 min",
-    "cast": "Timothée Chalamet, Selena Gomez, Rob Brydon",
-    "synopsis": "While preparing for a revolutionary space launch, an introverted rocket mechanic and a brilliant astro-botanist spark an unexpected romance—only for three runaway aliens to crash-land in his home, looking for a ride back to the stars.",
-    "director": "Eric Guillon, Claire Dodgson, Jonathan del Val",
-    "title": "Not Alone",
-    "cached_at": "2026-12-15T07:10:49.227121"
-  },
-  "https://wtwcinemas.co.uk/newquay/film/5814/not-alone": {
-    "runtime": "1 min",
-    "cast": "Timothée Chalamet, Selena Gomez, Rob Brydon",
-    "synopsis": "While preparing for a revolutionary space launch, an introverted rocket mechanic and a brilliant astro-botanist spark an unexpected romance—only for three runaway aliens to crash-land in his home, looking for a ride back to the stars.",
-    "director": "Eric Guillon, Claire Dodgson, Jonathan del Val",
-    "title": "Not Alone",
-    "cached_at": "2026-12-15T07:10:49.691823"
-  },
-  "https://wtwcinemas.co.uk/truro/film/5796/national-theatre-live-whos-afraid-of-virginia-woolf": {
-    "runtime": "220 min",
-    "cast": "Billy Crudup, Gillian Anderson",
-    "synopsis": "Emmy and Golden Globe winner Gillian Anderson stars alongside Emmy and Tony winner Billy Crudup in this five-star, powerhouse production of Edward Albee's Who's Afraid of Virginia Woolf?.\r\nIn the early hours on an American college campus, Martha, much to her husband George's displeasure, invites new professor Nick and his wife Honey home for after-party drinks. As the alcohol flows and dawn approaches, the young couple are drawn into George and Martha's toxic games, resulting in devastating truth-telling.\r\nFilmed live at London's @sohoplace by Sonia Friedman Productions, Tony and Olivier\r\nAward-winning director Marianne Elliott draws every spectator into the eye of the storm in this explosive theatrical experience.",
-    "director": "Marianne Elliott",
-    "title": "National Theatre Live: Who's Afraid of Virginia Woolf?",
-    "cached_at": "2026-12-15T07:10:50.138085"
+  "https://wtwcinemas.co.uk/truro/film/5806/the-thomas-crown-affair": {
+    "runtime": "130 min",
+    "cast": "Michael B. Jordan, Adria Arjona, Kenneth Branagh",
+    "synopsis": "A debonair, adventuresome man believes he has pulled off the perfect multi-million dollar heist, only to match wits with an insurance investigator who will do anything to get her man.",
+    "director": "Michael B. Jordan",
+    "title": "The Thomas Crown Affair",
+    "cached_at": "2026-12-16T04:35:57.047494"
   },
   "https://wtwcinemas.co.uk/st-austell/film/5760/sonic-the-hedgehog-4": {
     "runtime": "120 min",
@@ -789,7 +693,7 @@
     "synopsis": "Sonic the Hedgehog, joined by a new hero named Amy, faces a new technological nemesis known as Metal Sonic.",
     "director": "Jeff Fowler",
     "title": "Sonic the Hedgehog 4",
-    "cached_at": "2026-12-15T07:10:50.634106"
+    "cached_at": "2026-12-16T04:35:57.625188"
   },
   "https://wtwcinemas.co.uk/wadebridge/film/5760/sonic-the-hedgehog-4": {
     "runtime": "120 min",
@@ -797,7 +701,7 @@
     "synopsis": "Sonic the Hedgehog, joined by a new hero named Amy, faces a new technological nemesis known as Metal Sonic.",
     "director": "Jeff Fowler",
     "title": "Sonic the Hedgehog 4",
-    "cached_at": "2026-12-15T07:10:51.593852"
+    "cached_at": "2026-12-16T04:35:58.608060"
   },
   "https://wtwcinemas.co.uk/newquay/film/5760/sonic-the-hedgehog-4": {
     "runtime": "120 min",
@@ -805,39 +709,39 @@
     "synopsis": "Sonic the Hedgehog, joined by a new hero named Amy, faces a new technological nemesis known as Metal Sonic.",
     "director": "Jeff Fowler",
     "title": "Sonic the Hedgehog 4",
-    "cached_at": "2026-12-15T07:10:51.994895"
+    "cached_at": "2026-12-16T04:35:58.725721"
   },
-  "https://wtwcinemas.co.uk/truro/film/5814/not-alone": {
+  "https://wtwcinemas.co.uk/truro/film/5796/national-theatre-live-whos-afraid-of-virginia-woolf": {
+    "runtime": "220 min",
+    "cast": "Billy Crudup, Gillian Anderson",
+    "synopsis": "Emmy and Golden Globe winner Gillian Anderson stars alongside Emmy and Tony winner Billy Crudup in this five-star, powerhouse production of Edward Albee's Who's Afraid of Virginia Woolf?.\r\nIn the early hours on an American college campus, Martha, much to her husband George's displeasure, invites new professor Nick and his wife Honey home for after-party drinks. As the alcohol flows and dawn approaches, the young couple are drawn into George and Martha's toxic games, resulting in devastating truth-telling.\r\nFilmed live at London's @sohoplace by Sonia Friedman Productions, Tony and Olivier\r\nAward-winning director Marianne Elliott draws every spectator into the eye of the storm in this explosive theatrical experience.",
+    "director": "Marianne Elliott",
+    "title": "National Theatre Live: Who's Afraid of Virginia Woolf?",
+    "cached_at": "2026-12-16T04:35:59.608306"
+  },
+  "https://wtwcinemas.co.uk/st-austell/film/5809/the-nightingale": {
     "runtime": "1 min",
-    "cast": "Timothée Chalamet, Selena Gomez, Rob Brydon",
-    "synopsis": "While preparing for a revolutionary space launch, an introverted rocket mechanic and a brilliant astro-botanist spark an unexpected romance—only for three runaway aliens to crash-land in his home, looking for a ride back to the stars.",
-    "director": "Eric Guillon, Claire Dodgson, Jonathan del Val",
-    "title": "Not Alone",
-    "cached_at": "2026-12-15T07:10:52.648917"
+    "cast": "Elle Fanning, Dakota Fanning, Mark Rylance",
+    "synopsis": "Two sisters are forced to embark on separate courageous, dangerous paths in a fight for survival and freedom during World War II.",
+    "director": "Michael Morris",
+    "title": "The Nightingale",
+    "cached_at": "2026-12-16T04:36:00.003570"
   },
-  "https://wtwcinemas.co.uk/st-austell/film/5562/alices-adventures-in-wonderland-royal-ballet-opera-2627-season": {
-    "runtime": "170 min",
-    "cast": "",
-    "synopsis": "At a garden party on a sunny afternoon, Alice is surprised to see her parents' friend Lewis Carroll transform into a white rabbit. When she follows him down a rabbit hole, events become curiouser and curiouser…As Alice journeys through Wonderland, she encounters countless strange creatures. She's swept off her feet by the charming Knave of Hearts, who's on the run for stealing the tarts. Confusion piles upon confusion. Then Alice wakes with a start. Was it all a daydream? \r\nChristopher Wheeldon's Alice's Adventures in Wonderland burst onto the stage in 2011 in an explosion of colour, stage magic and inventive, sophisticated choreography. Joby Talbot's score combines contemporary soundworlds with sweeping melodies that gesture to ballet scores of the 19th century. Bob Crowley's wildly imaginative, eye-popping designs draw on everything from puppetry to projections to make Wonderland wonderfully real. The result shows The Royal Ballet at its best, bringing together world-class dance with enchanting family entertainment and ingenious music and design.",
-    "director": "",
-    "title": "Alice's Adventures In Wonderland - Royal Ballet & Opera 26-27 Season",
-    "cached_at": "2026-12-15T07:10:52.997140"
+  "https://wtwcinemas.co.uk/wadebridge/film/5809/the-nightingale": {
+    "runtime": "1 min",
+    "cast": "Elle Fanning, Dakota Fanning, Mark Rylance",
+    "synopsis": "Two sisters are forced to embark on separate courageous, dangerous paths in a fight for survival and freedom during World War II.",
+    "director": "Michael Morris",
+    "title": "The Nightingale",
+    "cached_at": "2026-12-16T04:36:01.231550"
   },
-  "https://wtwcinemas.co.uk/wadebridge/film/5562/alices-adventures-in-wonderland-royal-ballet-opera-2627-season": {
-    "runtime": "170 min",
-    "cast": "",
-    "synopsis": "At a garden party on a sunny afternoon, Alice is surprised to see her parents' friend Lewis Carroll transform into a white rabbit. When she follows him down a rabbit hole, events become curiouser and curiouser…As Alice journeys through Wonderland, she encounters countless strange creatures. She's swept off her feet by the charming Knave of Hearts, who's on the run for stealing the tarts. Confusion piles upon confusion. Then Alice wakes with a start. Was it all a daydream? \r\nChristopher Wheeldon's Alice's Adventures in Wonderland burst onto the stage in 2011 in an explosion of colour, stage magic and inventive, sophisticated choreography. Joby Talbot's score combines contemporary soundworlds with sweeping melodies that gesture to ballet scores of the 19th century. Bob Crowley's wildly imaginative, eye-popping designs draw on everything from puppetry to projections to make Wonderland wonderfully real. The result shows The Royal Ballet at its best, bringing together world-class dance with enchanting family entertainment and ingenious music and design.",
-    "director": "",
-    "title": "Alice's Adventures In Wonderland - Royal Ballet & Opera 26-27 Season",
-    "cached_at": "2026-12-15T07:10:53.958670"
-  },
-  "https://wtwcinemas.co.uk/newquay/film/5562/alices-adventures-in-wonderland-royal-ballet-opera-2627-season": {
-    "runtime": "170 min",
-    "cast": "",
-    "synopsis": "At a garden party on a sunny afternoon, Alice is surprised to see her parents' friend Lewis Carroll transform into a white rabbit. When she follows him down a rabbit hole, events become curiouser and curiouser…As Alice journeys through Wonderland, she encounters countless strange creatures. She's swept off her feet by the charming Knave of Hearts, who's on the run for stealing the tarts. Confusion piles upon confusion. Then Alice wakes with a start. Was it all a daydream? \r\nChristopher Wheeldon's Alice's Adventures in Wonderland burst onto the stage in 2011 in an explosion of colour, stage magic and inventive, sophisticated choreography. Joby Talbot's score combines contemporary soundworlds with sweeping melodies that gesture to ballet scores of the 19th century. Bob Crowley's wildly imaginative, eye-popping designs draw on everything from puppetry to projections to make Wonderland wonderfully real. The result shows The Royal Ballet at its best, bringing together world-class dance with enchanting family entertainment and ingenious music and design.",
-    "director": "",
-    "title": "Alice's Adventures In Wonderland - Royal Ballet & Opera 26-27 Season",
-    "cached_at": "2026-12-15T07:10:54.282569"
+  "https://wtwcinemas.co.uk/newquay/film/5809/the-nightingale": {
+    "runtime": "1 min",
+    "cast": "Elle Fanning, Dakota Fanning, Mark Rylance",
+    "synopsis": "Two sisters are forced to embark on separate courageous, dangerous paths in a fight for survival and freedom during World War II.",
+    "director": "Michael Morris",
+    "title": "The Nightingale",
+    "cached_at": "2026-12-16T04:36:01.248972"
   },
   "https://wtwcinemas.co.uk/truro/film/5760/sonic-the-hedgehog-4": {
     "runtime": "120 min",
@@ -845,7 +749,39 @@
     "synopsis": "Sonic the Hedgehog, joined by a new hero named Amy, faces a new technological nemesis known as Metal Sonic.",
     "director": "Jeff Fowler",
     "title": "Sonic the Hedgehog 4",
-    "cached_at": "2026-12-15T07:10:55.049556"
+    "cached_at": "2026-12-16T04:36:02.597471"
+  },
+  "https://wtwcinemas.co.uk/st-austell/film/5562/alices-adventures-in-wonderland-royal-ballet-opera-2627-season": {
+    "runtime": "170 min",
+    "cast": "",
+    "synopsis": "At a garden party on a sunny afternoon, Alice is surprised to see her parents' friend Lewis Carroll transform into a white rabbit. When she follows him down a rabbit hole, events become curiouser and curiouser…As Alice journeys through Wonderland, she encounters countless strange creatures. She's swept off her feet by the charming Knave of Hearts, who's on the run for stealing the tarts. Confusion piles upon confusion. Then Alice wakes with a start. Was it all a daydream? \r\nChristopher Wheeldon's Alice's Adventures in Wonderland burst onto the stage in 2011 in an explosion of colour, stage magic and inventive, sophisticated choreography. Joby Talbot's score combines contemporary soundworlds with sweeping melodies that gesture to ballet scores of the 19th century. Bob Crowley's wildly imaginative, eye-popping designs draw on everything from puppetry to projections to make Wonderland wonderfully real. The result shows The Royal Ballet at its best, bringing together world-class dance with enchanting family entertainment and ingenious music and design.",
+    "director": "",
+    "title": "Alice's Adventures In Wonderland - Royal Ballet & Opera 26-27 Season",
+    "cached_at": "2026-12-16T04:36:03.201357"
+  },
+  "https://wtwcinemas.co.uk/wadebridge/film/5562/alices-adventures-in-wonderland-royal-ballet-opera-2627-season": {
+    "runtime": "170 min",
+    "cast": "",
+    "synopsis": "At a garden party on a sunny afternoon, Alice is surprised to see her parents' friend Lewis Carroll transform into a white rabbit. When she follows him down a rabbit hole, events become curiouser and curiouser…As Alice journeys through Wonderland, she encounters countless strange creatures. She's swept off her feet by the charming Knave of Hearts, who's on the run for stealing the tarts. Confusion piles upon confusion. Then Alice wakes with a start. Was it all a daydream? \r\nChristopher Wheeldon's Alice's Adventures in Wonderland burst onto the stage in 2011 in an explosion of colour, stage magic and inventive, sophisticated choreography. Joby Talbot's score combines contemporary soundworlds with sweeping melodies that gesture to ballet scores of the 19th century. Bob Crowley's wildly imaginative, eye-popping designs draw on everything from puppetry to projections to make Wonderland wonderfully real. The result shows The Royal Ballet at its best, bringing together world-class dance with enchanting family entertainment and ingenious music and design.",
+    "director": "",
+    "title": "Alice's Adventures In Wonderland - Royal Ballet & Opera 26-27 Season",
+    "cached_at": "2026-12-16T04:36:04.092713"
+  },
+  "https://wtwcinemas.co.uk/newquay/film/5562/alices-adventures-in-wonderland-royal-ballet-opera-2627-season": {
+    "runtime": "170 min",
+    "cast": "",
+    "synopsis": "At a garden party on a sunny afternoon, Alice is surprised to see her parents' friend Lewis Carroll transform into a white rabbit. When she follows him down a rabbit hole, events become curiouser and curiouser…As Alice journeys through Wonderland, she encounters countless strange creatures. She's swept off her feet by the charming Knave of Hearts, who's on the run for stealing the tarts. Confusion piles upon confusion. Then Alice wakes with a start. Was it all a daydream? \r\nChristopher Wheeldon's Alice's Adventures in Wonderland burst onto the stage in 2011 in an explosion of colour, stage magic and inventive, sophisticated choreography. Joby Talbot's score combines contemporary soundworlds with sweeping melodies that gesture to ballet scores of the 19th century. Bob Crowley's wildly imaginative, eye-popping designs draw on everything from puppetry to projections to make Wonderland wonderfully real. The result shows The Royal Ballet at its best, bringing together world-class dance with enchanting family entertainment and ingenious music and design.",
+    "director": "",
+    "title": "Alice's Adventures In Wonderland - Royal Ballet & Opera 26-27 Season",
+    "cached_at": "2026-12-16T04:36:04.215594"
+  },
+  "https://wtwcinemas.co.uk/truro/film/5809/the-nightingale": {
+    "runtime": "1 min",
+    "cast": "Elle Fanning, Dakota Fanning, Mark Rylance",
+    "synopsis": "Two sisters are forced to embark on separate courageous, dangerous paths in a fight for survival and freedom during World War II.",
+    "director": "Michael Morris",
+    "title": "The Nightingale",
+    "cached_at": "2026-12-16T04:36:05.204074"
   },
   "https://wtwcinemas.co.uk/st-austell/film/5801/godzilla-x-kong-supernova": {
     "runtime": "1 min",
@@ -853,7 +789,7 @@
     "synopsis": "Godzilla and Kong are back, bigger than ever. When a mysterious cosmic threat crashes on Earth, nature is turned on itself and catastrophic Titan activity breaks out all over the world. Kong is infected and turned into a foe, while Godzilla is faced with his deadliest opponent to date. Now people and the Titans must join forces to prevent a global disaster.",
     "director": "Grant Sputore",
     "title": "Godzilla x Kong: Supernova",
-    "cached_at": "2026-12-15T07:10:55.260270"
+    "cached_at": "2026-12-16T04:36:05.735543"
   },
   "https://wtwcinemas.co.uk/wadebridge/film/5801/godzilla-x-kong-supernova": {
     "runtime": "1 min",
@@ -861,7 +797,7 @@
     "synopsis": "Godzilla and Kong are back, bigger than ever. When a mysterious cosmic threat crashes on Earth, nature is turned on itself and catastrophic Titan activity breaks out all over the world. Kong is infected and turned into a foe, while Godzilla is faced with his deadliest opponent to date. Now people and the Titans must join forces to prevent a global disaster.",
     "director": "Grant Sputore",
     "title": "Godzilla x Kong: Supernova",
-    "cached_at": "2026-12-15T07:10:56.224239"
+    "cached_at": "2026-12-16T04:36:06.499501"
   },
   "https://wtwcinemas.co.uk/newquay/film/5801/godzilla-x-kong-supernova": {
     "runtime": "1 min",
@@ -869,7 +805,7 @@
     "synopsis": "Godzilla and Kong are back, bigger than ever. When a mysterious cosmic threat crashes on Earth, nature is turned on itself and catastrophic Titan activity breaks out all over the world. Kong is infected and turned into a foe, while Godzilla is faced with his deadliest opponent to date. Now people and the Titans must join forces to prevent a global disaster.",
     "director": "Grant Sputore",
     "title": "Godzilla x Kong: Supernova",
-    "cached_at": "2026-12-15T07:10:56.473819"
+    "cached_at": "2026-12-16T04:36:06.704367"
   },
   "https://wtwcinemas.co.uk/truro/film/5562/alices-adventures-in-wonderland-royal-ballet-opera-2627-season": {
     "runtime": "170 min",
@@ -877,39 +813,31 @@
     "synopsis": "At a garden party on a sunny afternoon, Alice is surprised to see her parents' friend Lewis Carroll transform into a white rabbit. When she follows him down a rabbit hole, events become curiouser and curiouser…As Alice journeys through Wonderland, she encounters countless strange creatures. She's swept off her feet by the charming Knave of Hearts, who's on the run for stealing the tarts. Confusion piles upon confusion. Then Alice wakes with a start. Was it all a daydream? \r\nChristopher Wheeldon's Alice's Adventures in Wonderland burst onto the stage in 2011 in an explosion of colour, stage magic and inventive, sophisticated choreography. Joby Talbot's score combines contemporary soundworlds with sweeping melodies that gesture to ballet scores of the 19th century. Bob Crowley's wildly imaginative, eye-popping designs draw on everything from puppetry to projections to make Wonderland wonderfully real. The result shows The Royal Ballet at its best, bringing together world-class dance with enchanting family entertainment and ingenious music and design.",
     "director": "",
     "title": "Alice's Adventures In Wonderland - Royal Ballet & Opera 26-27 Season",
-    "cached_at": "2026-12-15T07:10:57.380211"
+    "cached_at": "2026-12-16T04:36:07.676559"
   },
-  "https://wtwcinemas.co.uk/st-austell/film/5813/spaceballs-the-new-one": {
+  "https://wtwcinemas.co.uk/st-austell/film/5814/not-alone": {
     "runtime": "1 min",
-    "cast": "Mel Brooks, Rick Moranis, Keke Palmer",
-    "synopsis": "Forty years after the events of the first Spaceballs, the galaxy is once again under threat. A threat so evil, so unstoppable, so completely lacking in any original ideas, that it has vowed to bring back the past... every last bit of it. With Lone Starr in hiding, Queen Vespa on the throne, and the Schwartz stretched thinner than a franchise releasing TV episodes theatrically, the only hope for the galaxy is Vespa's undisciplined son, Prince Starburst, and a mysterious Palace advisor named Destiny. Together, they must find Lone Starr, Yogurt, and any other iconic legacy characters fans are demanding before they discover the hard way that, while some threats you can fight, the reboot is not one of them.",
-    "director": "Josh Greenbaum",
-    "title": "Spaceballs: The New One",
-    "cached_at": "2026-12-15T07:10:57.426072"
+    "cast": "Timothée Chalamet, Selena Gomez, Rob Brydon",
+    "synopsis": "While preparing for a revolutionary space launch, an introverted rocket mechanic and a brilliant astro-botanist spark an unexpected romance—only for three runaway aliens to crash-land in his home, looking for a ride back to the stars.",
+    "director": "Eric Guillon, Claire Dodgson, Jonathan del Val",
+    "title": "Not Alone",
+    "cached_at": "2026-12-16T04:36:08.159101"
   },
-  "https://wtwcinemas.co.uk/wadebridge/film/5813/spaceballs-the-new-one": {
+  "https://wtwcinemas.co.uk/wadebridge/film/5814/not-alone": {
     "runtime": "1 min",
-    "cast": "Mel Brooks, Rick Moranis, Keke Palmer",
-    "synopsis": "Forty years after the events of the first Spaceballs, the galaxy is once again under threat. A threat so evil, so unstoppable, so completely lacking in any original ideas, that it has vowed to bring back the past... every last bit of it. With Lone Starr in hiding, Queen Vespa on the throne, and the Schwartz stretched thinner than a franchise releasing TV episodes theatrically, the only hope for the galaxy is Vespa's undisciplined son, Prince Starburst, and a mysterious Palace advisor named Destiny. Together, they must find Lone Starr, Yogurt, and any other iconic legacy characters fans are demanding before they discover the hard way that, while some threats you can fight, the reboot is not one of them.",
-    "director": "Josh Greenbaum",
-    "title": "Spaceballs: The New One",
-    "cached_at": "2026-12-15T07:10:58.495758"
+    "cast": "Timothée Chalamet, Selena Gomez, Rob Brydon",
+    "synopsis": "While preparing for a revolutionary space launch, an introverted rocket mechanic and a brilliant astro-botanist spark an unexpected romance—only for three runaway aliens to crash-land in his home, looking for a ride back to the stars.",
+    "director": "Eric Guillon, Claire Dodgson, Jonathan del Val",
+    "title": "Not Alone",
+    "cached_at": "2026-12-16T04:36:08.831213"
   },
-  "https://wtwcinemas.co.uk/newquay/film/5813/spaceballs-the-new-one": {
+  "https://wtwcinemas.co.uk/newquay/film/5814/not-alone": {
     "runtime": "1 min",
-    "cast": "Mel Brooks, Rick Moranis, Keke Palmer",
-    "synopsis": "Forty years after the events of the first Spaceballs, the galaxy is once again under threat. A threat so evil, so unstoppable, so completely lacking in any original ideas, that it has vowed to bring back the past... every last bit of it. With Lone Starr in hiding, Queen Vespa on the throne, and the Schwartz stretched thinner than a franchise releasing TV episodes theatrically, the only hope for the galaxy is Vespa's undisciplined son, Prince Starburst, and a mysterious Palace advisor named Destiny. Together, they must find Lone Starr, Yogurt, and any other iconic legacy characters fans are demanding before they discover the hard way that, while some threats you can fight, the reboot is not one of them.",
-    "director": "Josh Greenbaum",
-    "title": "Spaceballs: The New One",
-    "cached_at": "2026-12-15T07:10:58.747711"
-  },
-  "https://wtwcinemas.co.uk/st-austell/film/5563/swan-lake-royal-ballet-opera-2627-season": {
-    "runtime": "205 min",
-    "cast": "",
-    "synopsis": "Princess Odette is bound by a curse, turned into a swan by the evil sorcerer Von Rothbart. The spell can only be broken by a pledge of eternal love. When she meets Prince Siegfried, he is immediately enamoured by her fragile beauty and pledges to free her. But freedom is not promised for Odette as Von Rothbart conspires to thwart the lovers' plans.\r\nLiam Scarlett's production for The Royal Ballet brings together Tchaikovsky's towering score and John Macfarlane's picturesque designs to create an enduring ballet spectacle of love, treachery and forgiveness.",
-    "director": "",
-    "title": "Swan Lake - Royal Ballet & Opera 26-27 Season",
-    "cached_at": "2026-12-15T07:10:59.662266"
+    "cast": "Timothée Chalamet, Selena Gomez, Rob Brydon",
+    "synopsis": "While preparing for a revolutionary space launch, an introverted rocket mechanic and a brilliant astro-botanist spark an unexpected romance—only for three runaway aliens to crash-land in his home, looking for a ride back to the stars.",
+    "director": "Eric Guillon, Claire Dodgson, Jonathan del Val",
+    "title": "Not Alone",
+    "cached_at": "2026-12-16T04:36:09.026178"
   },
   "https://wtwcinemas.co.uk/truro/film/5801/godzilla-x-kong-supernova": {
     "runtime": "1 min",
@@ -917,7 +845,15 @@
     "synopsis": "Godzilla and Kong are back, bigger than ever. When a mysterious cosmic threat crashes on Earth, nature is turned on itself and catastrophic Titan activity breaks out all over the world. Kong is infected and turned into a foe, while Godzilla is faced with his deadliest opponent to date. Now people and the Titans must join forces to prevent a global disaster.",
     "director": "Grant Sputore",
     "title": "Godzilla x Kong: Supernova",
-    "cached_at": "2026-12-15T07:10:59.701465"
+    "cached_at": "2026-12-16T04:36:10.114645"
+  },
+  "https://wtwcinemas.co.uk/st-austell/film/5563/swan-lake-royal-ballet-opera-2627-season": {
+    "runtime": "205 min",
+    "cast": "",
+    "synopsis": "Princess Odette is bound by a curse, turned into a swan by the evil sorcerer Von Rothbart. The spell can only be broken by a pledge of eternal love. When she meets Prince Siegfried, he is immediately enamoured by her fragile beauty and pledges to free her. But freedom is not promised for Odette as Von Rothbart conspires to thwart the lovers' plans.\r\nLiam Scarlett's production for The Royal Ballet brings together Tchaikovsky's towering score and John Macfarlane's picturesque designs to create an enduring ballet spectacle of love, treachery and forgiveness.",
+    "director": "",
+    "title": "Swan Lake - Royal Ballet & Opera 26-27 Season",
+    "cached_at": "2026-12-16T04:36:10.465007"
   },
   "https://wtwcinemas.co.uk/wadebridge/film/5563/swan-lake-royal-ballet-opera-2627-season": {
     "runtime": "205 min",
@@ -925,7 +861,7 @@
     "synopsis": "Princess Odette is bound by a curse, turned into a swan by the evil sorcerer Von Rothbart. The spell can only be broken by a pledge of eternal love. When she meets Prince Siegfried, he is immediately enamoured by her fragile beauty and pledges to free her. But freedom is not promised for Odette as Von Rothbart conspires to thwart the lovers' plans.\r\nLiam Scarlett's production for The Royal Ballet brings together Tchaikovsky's towering score and John Macfarlane's picturesque designs to create an enduring ballet spectacle of love, treachery and forgiveness.",
     "director": "",
     "title": "Swan Lake - Royal Ballet & Opera 26-27 Season",
-    "cached_at": "2026-12-15T07:11:00.728071"
+    "cached_at": "2026-12-16T04:36:11.143567"
   },
   "https://wtwcinemas.co.uk/newquay/film/5563/swan-lake-royal-ballet-opera-2627-season": {
     "runtime": "205 min",
@@ -933,47 +869,39 @@
     "synopsis": "Princess Odette is bound by a curse, turned into a swan by the evil sorcerer Von Rothbart. The spell can only be broken by a pledge of eternal love. When she meets Prince Siegfried, he is immediately enamoured by her fragile beauty and pledges to free her. But freedom is not promised for Odette as Von Rothbart conspires to thwart the lovers' plans.\r\nLiam Scarlett's production for The Royal Ballet brings together Tchaikovsky's towering score and John Macfarlane's picturesque designs to create an enduring ballet spectacle of love, treachery and forgiveness.",
     "director": "",
     "title": "Swan Lake - Royal Ballet & Opera 26-27 Season",
-    "cached_at": "2026-12-15T07:11:01.015075"
+    "cached_at": "2026-12-16T04:36:11.291855"
   },
-  "https://wtwcinemas.co.uk/st-austell/film/5761/the-legend-of-zelda": {
+  "https://wtwcinemas.co.uk/truro/film/5814/not-alone": {
     "runtime": "1 min",
-    "cast": "Bo Bragason, Benjamin Evan Ainsworth, Uli Latukefu",
-    "synopsis": "A live-action adaptation of Nintendo's Legend of Zelda video game series.",
-    "director": "Wes Ball",
-    "title": "The Legend of Zelda",
-    "cached_at": "2026-12-15T07:11:02.102401"
+    "cast": "Timothée Chalamet, Selena Gomez, Rob Brydon",
+    "synopsis": "While preparing for a revolutionary space launch, an introverted rocket mechanic and a brilliant astro-botanist spark an unexpected romance—only for three runaway aliens to crash-land in his home, looking for a ride back to the stars.",
+    "director": "Eric Guillon, Claire Dodgson, Jonathan del Val",
+    "title": "Not Alone",
+    "cached_at": "2026-12-16T04:36:12.505993"
   },
-  "https://wtwcinemas.co.uk/truro/film/5813/spaceballs-the-new-one": {
+  "https://wtwcinemas.co.uk/st-austell/film/5813/spaceballs-the-new-one": {
     "runtime": "1 min",
     "cast": "Mel Brooks, Rick Moranis, Keke Palmer",
     "synopsis": "Forty years after the events of the first Spaceballs, the galaxy is once again under threat. A threat so evil, so unstoppable, so completely lacking in any original ideas, that it has vowed to bring back the past... every last bit of it. With Lone Starr in hiding, Queen Vespa on the throne, and the Schwartz stretched thinner than a franchise releasing TV episodes theatrically, the only hope for the galaxy is Vespa's undisciplined son, Prince Starburst, and a mysterious Palace advisor named Destiny. Together, they must find Lone Starr, Yogurt, and any other iconic legacy characters fans are demanding before they discover the hard way that, while some threats you can fight, the reboot is not one of them.",
     "director": "Josh Greenbaum",
     "title": "Spaceballs: The New One",
-    "cached_at": "2026-12-15T07:11:02.343495"
+    "cached_at": "2026-12-16T04:36:12.746265"
   },
-  "https://wtwcinemas.co.uk/wadebridge/film/5761/the-legend-of-zelda": {
+  "https://wtwcinemas.co.uk/wadebridge/film/5813/spaceballs-the-new-one": {
     "runtime": "1 min",
-    "cast": "Bo Bragason, Benjamin Evan Ainsworth, Uli Latukefu",
-    "synopsis": "A live-action adaptation of Nintendo's Legend of Zelda video game series.",
-    "director": "Wes Ball",
-    "title": "The Legend of Zelda",
-    "cached_at": "2026-12-15T07:11:03.267432"
+    "cast": "Mel Brooks, Rick Moranis, Keke Palmer",
+    "synopsis": "Forty years after the events of the first Spaceballs, the galaxy is once again under threat. A threat so evil, so unstoppable, so completely lacking in any original ideas, that it has vowed to bring back the past... every last bit of it. With Lone Starr in hiding, Queen Vespa on the throne, and the Schwartz stretched thinner than a franchise releasing TV episodes theatrically, the only hope for the galaxy is Vespa's undisciplined son, Prince Starburst, and a mysterious Palace advisor named Destiny. Together, they must find Lone Starr, Yogurt, and any other iconic legacy characters fans are demanding before they discover the hard way that, while some threats you can fight, the reboot is not one of them.",
+    "director": "Josh Greenbaum",
+    "title": "Spaceballs: The New One",
+    "cached_at": "2026-12-16T04:36:13.368675"
   },
-  "https://wtwcinemas.co.uk/newquay/film/5761/the-legend-of-zelda": {
+  "https://wtwcinemas.co.uk/newquay/film/5813/spaceballs-the-new-one": {
     "runtime": "1 min",
-    "cast": "Bo Bragason, Benjamin Evan Ainsworth, Uli Latukefu",
-    "synopsis": "A live-action adaptation of Nintendo's Legend of Zelda video game series.",
-    "director": "Wes Ball",
-    "title": "The Legend of Zelda",
-    "cached_at": "2026-12-15T07:11:03.600138"
-  },
-  "https://wtwcinemas.co.uk/st-austell/film/5811/beach-read": {
-    "runtime": "1 min",
-    "cast": "Phoebe Dynevor, Patrick Schwarzenegger, Kevin Bacon",
-    "synopsis": "When an idealistic romance novelist and a cynical literary fiction writer—rival authors with dramatically opposing worldviews and a serious case of writer's block—unexpectedly find themselves living next door to each other in a small Lake Michigan beach town for the summer, they strike an unlikely bet to swap genres and the lines between fiction and romance begin to blur.",
-    "director": "Yulin Kuang",
-    "title": "Beach Read",
-    "cached_at": "2026-12-15T07:11:04.503784"
+    "cast": "Mel Brooks, Rick Moranis, Keke Palmer",
+    "synopsis": "Forty years after the events of the first Spaceballs, the galaxy is once again under threat. A threat so evil, so unstoppable, so completely lacking in any original ideas, that it has vowed to bring back the past... every last bit of it. With Lone Starr in hiding, Queen Vespa on the throne, and the Schwartz stretched thinner than a franchise releasing TV episodes theatrically, the only hope for the galaxy is Vespa's undisciplined son, Prince Starburst, and a mysterious Palace advisor named Destiny. Together, they must find Lone Starr, Yogurt, and any other iconic legacy characters fans are demanding before they discover the hard way that, while some threats you can fight, the reboot is not one of them.",
+    "director": "Josh Greenbaum",
+    "title": "Spaceballs: The New One",
+    "cached_at": "2026-12-16T04:36:13.484879"
   },
   "https://wtwcinemas.co.uk/truro/film/5563/swan-lake-royal-ballet-opera-2627-season": {
     "runtime": "205 min",
@@ -981,23 +909,39 @@
     "synopsis": "Princess Odette is bound by a curse, turned into a swan by the evil sorcerer Von Rothbart. The spell can only be broken by a pledge of eternal love. When she meets Prince Siegfried, he is immediately enamoured by her fragile beauty and pledges to free her. But freedom is not promised for Odette as Von Rothbart conspires to thwart the lovers' plans.\r\nLiam Scarlett's production for The Royal Ballet brings together Tchaikovsky's towering score and John Macfarlane's picturesque designs to create an enduring ballet spectacle of love, treachery and forgiveness.",
     "director": "",
     "title": "Swan Lake - Royal Ballet & Opera 26-27 Season",
-    "cached_at": "2026-12-15T07:11:04.767145"
+    "cached_at": "2026-12-16T04:36:14.888489"
   },
-  "https://wtwcinemas.co.uk/wadebridge/film/5811/beach-read": {
+  "https://wtwcinemas.co.uk/st-austell/film/5761/the-legend-of-zelda": {
     "runtime": "1 min",
-    "cast": "Phoebe Dynevor, Patrick Schwarzenegger, Kevin Bacon",
-    "synopsis": "When an idealistic romance novelist and a cynical literary fiction writer—rival authors with dramatically opposing worldviews and a serious case of writer's block—unexpectedly find themselves living next door to each other in a small Lake Michigan beach town for the summer, they strike an unlikely bet to swap genres and the lines between fiction and romance begin to blur.",
-    "director": "Yulin Kuang",
-    "title": "Beach Read",
-    "cached_at": "2026-12-15T07:11:05.620368"
+    "cast": "Bo Bragason, Benjamin Evan Ainsworth, Uli Latukefu",
+    "synopsis": "A live-action adaptation of Nintendo's Legend of Zelda video game series.",
+    "director": "Wes Ball",
+    "title": "The Legend of Zelda",
+    "cached_at": "2026-12-16T04:36:14.967282"
   },
-  "https://wtwcinemas.co.uk/newquay/film/5811/beach-read": {
+  "https://wtwcinemas.co.uk/wadebridge/film/5761/the-legend-of-zelda": {
     "runtime": "1 min",
-    "cast": "Phoebe Dynevor, Patrick Schwarzenegger, Kevin Bacon",
-    "synopsis": "When an idealistic romance novelist and a cynical literary fiction writer—rival authors with dramatically opposing worldviews and a serious case of writer's block—unexpectedly find themselves living next door to each other in a small Lake Michigan beach town for the summer, they strike an unlikely bet to swap genres and the lines between fiction and romance begin to blur.",
-    "director": "Yulin Kuang",
-    "title": "Beach Read",
-    "cached_at": "2026-12-15T07:11:06.002838"
+    "cast": "Bo Bragason, Benjamin Evan Ainsworth, Uli Latukefu",
+    "synopsis": "A live-action adaptation of Nintendo's Legend of Zelda video game series.",
+    "director": "Wes Ball",
+    "title": "The Legend of Zelda",
+    "cached_at": "2026-12-16T04:36:15.645438"
+  },
+  "https://wtwcinemas.co.uk/newquay/film/5761/the-legend-of-zelda": {
+    "runtime": "1 min",
+    "cast": "Bo Bragason, Benjamin Evan Ainsworth, Uli Latukefu",
+    "synopsis": "A live-action adaptation of Nintendo's Legend of Zelda video game series.",
+    "director": "Wes Ball",
+    "title": "The Legend of Zelda",
+    "cached_at": "2026-12-16T04:36:15.707195"
+  },
+  "https://wtwcinemas.co.uk/truro/film/5813/spaceballs-the-new-one": {
+    "runtime": "1 min",
+    "cast": "Mel Brooks, Rick Moranis, Keke Palmer",
+    "synopsis": "Forty years after the events of the first Spaceballs, the galaxy is once again under threat. A threat so evil, so unstoppable, so completely lacking in any original ideas, that it has vowed to bring back the past... every last bit of it. With Lone Starr in hiding, Queen Vespa on the throne, and the Schwartz stretched thinner than a franchise releasing TV episodes theatrically, the only hope for the galaxy is Vespa's undisciplined son, Prince Starburst, and a mysterious Palace advisor named Destiny. Together, they must find Lone Starr, Yogurt, and any other iconic legacy characters fans are demanding before they discover the hard way that, while some threats you can fight, the reboot is not one of them.",
+    "director": "Josh Greenbaum",
+    "title": "Spaceballs: The New One",
+    "cached_at": "2026-12-16T04:36:17.280117"
   },
   "https://wtwcinemas.co.uk/st-austell/film/5564/tosca-royal-ballet-opera-2627-season": {
     "runtime": "195 min",
@@ -1005,15 +949,7 @@
     "synopsis": "Floria Tosca and Mario Cavaradossi live for each other and for their art. But when Cavaradossi helps an escaped prisoner, the lovers make a deadly enemy in the form of Baron Scarpia, Chief of Police. At the mercy of Scarpia's twisted desires, Tosca is forced to make a horrific bargain: sleeping with the man she hates, in order to save the man she loves. Can she find a way out?\r\nOliver Mears's acclaimed production returns, setting Puccini's operatic thriller in a contemporary, war-torn Rome. Daniel Oren conducts Aleksandra Kurzak, who returns to the title role, joined by Saimir Pirgu as Cavaradossi and Christopher Maltman as Baron Scarpia.",
     "director": "",
     "title": "Tosca - Royal Ballet & Opera 26-27 Season",
-    "cached_at": "2026-12-15T07:11:06.862135"
-  },
-  "https://wtwcinemas.co.uk/truro/film/5761/the-legend-of-zelda": {
-    "runtime": "1 min",
-    "cast": "Bo Bragason, Benjamin Evan Ainsworth, Uli Latukefu",
-    "synopsis": "A live-action adaptation of Nintendo's Legend of Zelda video game series.",
-    "director": "Wes Ball",
-    "title": "The Legend of Zelda",
-    "cached_at": "2026-12-15T07:11:07.247701"
+    "cached_at": "2026-12-16T04:36:17.300266"
   },
   "https://wtwcinemas.co.uk/wadebridge/film/5564/tosca-royal-ballet-opera-2627-season": {
     "runtime": "195 min",
@@ -1021,7 +957,7 @@
     "synopsis": "Floria Tosca and Mario Cavaradossi live for each other and for their art. But when Cavaradossi helps an escaped prisoner, the lovers make a deadly enemy in the form of Baron Scarpia, Chief of Police. At the mercy of Scarpia's twisted desires, Tosca is forced to make a horrific bargain: sleeping with the man she hates, in order to save the man she loves. Can she find a way out?\r\nOliver Mears's acclaimed production returns, setting Puccini's operatic thriller in a contemporary, war-torn Rome. Daniel Oren conducts Aleksandra Kurzak, who returns to the title role, joined by Saimir Pirgu as Cavaradossi and Christopher Maltman as Baron Scarpia.",
     "director": "",
     "title": "Tosca - Royal Ballet & Opera 26-27 Season",
-    "cached_at": "2026-12-15T07:11:07.916674"
+    "cached_at": "2026-12-16T04:36:17.893297"
   },
   "https://wtwcinemas.co.uk/newquay/film/5564/tosca-royal-ballet-opera-2627-season": {
     "runtime": "195 min",
@@ -1029,7 +965,39 @@
     "synopsis": "Floria Tosca and Mario Cavaradossi live for each other and for their art. But when Cavaradossi helps an escaped prisoner, the lovers make a deadly enemy in the form of Baron Scarpia, Chief of Police. At the mercy of Scarpia's twisted desires, Tosca is forced to make a horrific bargain: sleeping with the man she hates, in order to save the man she loves. Can she find a way out?\r\nOliver Mears's acclaimed production returns, setting Puccini's operatic thriller in a contemporary, war-torn Rome. Daniel Oren conducts Aleksandra Kurzak, who returns to the title role, joined by Saimir Pirgu as Cavaradossi and Christopher Maltman as Baron Scarpia.",
     "director": "",
     "title": "Tosca - Royal Ballet & Opera 26-27 Season",
-    "cached_at": "2026-12-15T07:11:08.330720"
+    "cached_at": "2026-12-16T04:36:17.954520"
+  },
+  "https://wtwcinemas.co.uk/st-austell/film/5811/beach-read": {
+    "runtime": "1 min",
+    "cast": "Phoebe Dynevor, Patrick Schwarzenegger, Kevin Bacon",
+    "synopsis": "When an idealistic romance novelist and a cynical literary fiction writer—rival authors with dramatically opposing worldviews and a serious case of writer's block—unexpectedly find themselves living next door to each other in a small Lake Michigan beach town for the summer, they strike an unlikely bet to swap genres and the lines between fiction and romance begin to blur.",
+    "director": "Yulin Kuang",
+    "title": "Beach Read",
+    "cached_at": "2026-12-16T04:36:19.556835"
+  },
+  "https://wtwcinemas.co.uk/truro/film/5761/the-legend-of-zelda": {
+    "runtime": "1 min",
+    "cast": "Bo Bragason, Benjamin Evan Ainsworth, Uli Latukefu",
+    "synopsis": "A live-action adaptation of Nintendo's Legend of Zelda video game series.",
+    "director": "Wes Ball",
+    "title": "The Legend of Zelda",
+    "cached_at": "2026-12-16T04:36:19.614613"
+  },
+  "https://wtwcinemas.co.uk/wadebridge/film/5811/beach-read": {
+    "runtime": "1 min",
+    "cast": "Phoebe Dynevor, Patrick Schwarzenegger, Kevin Bacon",
+    "synopsis": "When an idealistic romance novelist and a cynical literary fiction writer—rival authors with dramatically opposing worldviews and a serious case of writer's block—unexpectedly find themselves living next door to each other in a small Lake Michigan beach town for the summer, they strike an unlikely bet to swap genres and the lines between fiction and romance begin to blur.",
+    "director": "Yulin Kuang",
+    "title": "Beach Read",
+    "cached_at": "2026-12-16T04:36:20.105020"
+  },
+  "https://wtwcinemas.co.uk/newquay/film/5811/beach-read": {
+    "runtime": "1 min",
+    "cast": "Phoebe Dynevor, Patrick Schwarzenegger, Kevin Bacon",
+    "synopsis": "When an idealistic romance novelist and a cynical literary fiction writer—rival authors with dramatically opposing worldviews and a serious case of writer's block—unexpectedly find themselves living next door to each other in a small Lake Michigan beach town for the summer, they strike an unlikely bet to swap genres and the lines between fiction and romance begin to blur.",
+    "director": "Yulin Kuang",
+    "title": "Beach Read",
+    "cached_at": "2026-12-16T04:36:20.131638"
   },
   "https://wtwcinemas.co.uk/st-austell/film/5565/romeo-and-juliet-royal-ballet-opera-2627-season": {
     "runtime": "170 min",
@@ -1037,39 +1005,7 @@
     "synopsis": "The Capulets and Montagues are sworn enemies. Yet it is love at first sight for Romeo Montague and Juliet Capulet when they meet each other at the Capulet ball, into which Romeo has snuck. The two fall in love and they profess their devotion to each other at Juliet's balcony. They secretly get married.   \r\nThe stakes are raised for the young couple when Romeo avenges the death of his friend Mercutio who has been killed by Tybalt, Juliet's cousin. For this, Romeo is exiled from Verona. Meanwhile, Juliet's parents are forcing her to marry another suitor. In order to be together, Romeo and Juliet must risk it all.",
     "director": "",
     "title": "Romeo And Juliet - Royal Ballet & Opera 26-27 Season",
-    "cached_at": "2026-12-15T07:11:09.225596"
-  },
-  "https://wtwcinemas.co.uk/truro/film/5811/beach-read": {
-    "runtime": "1 min",
-    "cast": "Phoebe Dynevor, Patrick Schwarzenegger, Kevin Bacon",
-    "synopsis": "When an idealistic romance novelist and a cynical literary fiction writer—rival authors with dramatically opposing worldviews and a serious case of writer's block—unexpectedly find themselves living next door to each other in a small Lake Michigan beach town for the summer, they strike an unlikely bet to swap genres and the lines between fiction and romance begin to blur.",
-    "director": "Yulin Kuang",
-    "title": "Beach Read",
-    "cached_at": "2026-12-15T07:11:09.713723"
-  },
-  "https://wtwcinemas.co.uk/wadebridge/film/5550/monet-exhibition-on-screen": {
-    "runtime": "90 min",
-    "cast": "",
-    "synopsis": "To celebrate Tate Britain's blockbuster Monet and Time exhibition, Exhibition on Screen is delighted to bring the iconic story of Claude Monet to cinema screens in May 2027. Details are still to be fully confirmed for this title, but this will be an unmissable opportunity for audiences to be dazzled by Monet's spectacular and revolutionary use of light and colour and marvel at one of the world's favourite artists.",
-    "director": "",
-    "title": "Monet - Exhibition On Screen",
-    "cached_at": "2026-12-15T07:11:10.225935"
-  },
-  "https://wtwcinemas.co.uk/newquay/film/5565/romeo-and-juliet-royal-ballet-opera-2627-season": {
-    "runtime": "170 min",
-    "cast": "",
-    "synopsis": "The Capulets and Montagues are sworn enemies. Yet it is love at first sight for Romeo Montague and Juliet Capulet when they meet each other at the Capulet ball, into which Romeo has snuck. The two fall in love and they profess their devotion to each other at Juliet's balcony. They secretly get married.   \r\nThe stakes are raised for the young couple when Romeo avenges the death of his friend Mercutio who has been killed by Tybalt, Juliet's cousin. For this, Romeo is exiled from Verona. Meanwhile, Juliet's parents are forcing her to marry another suitor. In order to be together, Romeo and Juliet must risk it all.",
-    "director": "",
-    "title": "Romeo And Juliet - Royal Ballet & Opera 26-27 Season",
-    "cached_at": "2026-12-15T07:11:10.688764"
-  },
-  "https://wtwcinemas.co.uk/st-austell/film/5800/star-wars-starfighter": {
-    "runtime": "1 min",
-    "cast": "Ryan Gosling, Flynn Gray, Mia Goth",
-    "synopsis": "When cynical rogue Kade Auberon is confronted by his mysterious past, he is hurled into a dangerous adventure across the galaxy that puts him on a crash course with destiny.",
-    "director": "Shawn Levy",
-    "title": "Star Wars: Starfighter",
-    "cached_at": "2026-12-15T07:11:11.607826"
+    "cached_at": "2026-12-16T04:36:21.848053"
   },
   "https://wtwcinemas.co.uk/truro/film/5564/tosca-royal-ballet-opera-2627-season": {
     "runtime": "195 min",
@@ -1077,15 +1013,39 @@
     "synopsis": "Floria Tosca and Mario Cavaradossi live for each other and for their art. But when Cavaradossi helps an escaped prisoner, the lovers make a deadly enemy in the form of Baron Scarpia, Chief of Police. At the mercy of Scarpia's twisted desires, Tosca is forced to make a horrific bargain: sleeping with the man she hates, in order to save the man she loves. Can she find a way out?\r\nOliver Mears's acclaimed production returns, setting Puccini's operatic thriller in a contemporary, war-torn Rome. Daniel Oren conducts Aleksandra Kurzak, who returns to the title role, joined by Saimir Pirgu as Cavaradossi and Christopher Maltman as Baron Scarpia.",
     "director": "",
     "title": "Tosca - Royal Ballet & Opera 26-27 Season",
-    "cached_at": "2026-12-15T07:11:12.198954"
+    "cached_at": "2026-12-16T04:36:21.983339"
   },
-  "https://wtwcinemas.co.uk/wadebridge/film/5565/romeo-and-juliet-royal-ballet-opera-2627-season": {
+  "https://wtwcinemas.co.uk/wadebridge/film/5550/monet-exhibition-on-screen": {
+    "runtime": "90 min",
+    "cast": "",
+    "synopsis": "To celebrate Tate Britain's blockbuster Monet and Time exhibition, Exhibition on Screen is delighted to bring the iconic story of Claude Monet to cinema screens in May 2027. Details are still to be fully confirmed for this title, but this will be an unmissable opportunity for audiences to be dazzled by Monet's spectacular and revolutionary use of light and colour and marvel at one of the world's favourite artists.",
+    "director": "",
+    "title": "Monet - Exhibition On Screen",
+    "cached_at": "2026-12-16T04:36:22.459407"
+  },
+  "https://wtwcinemas.co.uk/newquay/film/5565/romeo-and-juliet-royal-ballet-opera-2627-season": {
     "runtime": "170 min",
     "cast": "",
     "synopsis": "The Capulets and Montagues are sworn enemies. Yet it is love at first sight for Romeo Montague and Juliet Capulet when they meet each other at the Capulet ball, into which Romeo has snuck. The two fall in love and they profess their devotion to each other at Juliet's balcony. They secretly get married.   \r\nThe stakes are raised for the young couple when Romeo avenges the death of his friend Mercutio who has been killed by Tybalt, Juliet's cousin. For this, Romeo is exiled from Verona. Meanwhile, Juliet's parents are forcing her to marry another suitor. In order to be together, Romeo and Juliet must risk it all.",
     "director": "",
     "title": "Romeo And Juliet - Royal Ballet & Opera 26-27 Season",
-    "cached_at": "2026-12-15T07:11:12.512933"
+    "cached_at": "2026-12-16T04:36:22.510812"
+  },
+  "https://wtwcinemas.co.uk/st-austell/film/5800/star-wars-starfighter": {
+    "runtime": "1 min",
+    "cast": "Ryan Gosling, Flynn Gray, Mia Goth",
+    "synopsis": "When cynical rogue Kade Auberon is confronted by his mysterious past, he is hurled into a dangerous adventure across the galaxy that puts him on a crash course with destiny.",
+    "director": "Shawn Levy",
+    "title": "Star Wars: Starfighter",
+    "cached_at": "2026-12-16T04:36:24.168599"
+  },
+  "https://wtwcinemas.co.uk/truro/film/5811/beach-read": {
+    "runtime": "1 min",
+    "cast": "Phoebe Dynevor, Patrick Schwarzenegger, Kevin Bacon",
+    "synopsis": "When an idealistic romance novelist and a cynical literary fiction writer—rival authors with dramatically opposing worldviews and a serious case of writer's block—unexpectedly find themselves living next door to each other in a small Lake Michigan beach town for the summer, they strike an unlikely bet to swap genres and the lines between fiction and romance begin to blur.",
+    "director": "Yulin Kuang",
+    "title": "Beach Read",
+    "cached_at": "2026-12-16T04:36:24.354150"
   },
   "https://wtwcinemas.co.uk/newquay/film/5800/star-wars-starfighter": {
     "runtime": "1 min",
@@ -1093,7 +1053,15 @@
     "synopsis": "When cynical rogue Kade Auberon is confronted by his mysterious past, he is hurled into a dangerous adventure across the galaxy that puts him on a crash course with destiny.",
     "director": "Shawn Levy",
     "title": "Star Wars: Starfighter",
-    "cached_at": "2026-12-15T07:11:12.957989"
+    "cached_at": "2026-12-16T04:36:24.748715"
+  },
+  "https://wtwcinemas.co.uk/wadebridge/film/5565/romeo-and-juliet-royal-ballet-opera-2627-season": {
+    "runtime": "170 min",
+    "cast": "",
+    "synopsis": "The Capulets and Montagues are sworn enemies. Yet it is love at first sight for Romeo Montague and Juliet Capulet when they meet each other at the Capulet ball, into which Romeo has snuck. The two fall in love and they profess their devotion to each other at Juliet's balcony. They secretly get married.   \r\nThe stakes are raised for the young couple when Romeo avenges the death of his friend Mercutio who has been killed by Tybalt, Juliet's cousin. For this, Romeo is exiled from Verona. Meanwhile, Juliet's parents are forcing her to marry another suitor. In order to be together, Romeo and Juliet must risk it all.",
+    "director": "",
+    "title": "Romeo And Juliet - Royal Ballet & Opera 26-27 Season",
+    "cached_at": "2026-12-16T04:36:24.782590"
   },
   "https://wtwcinemas.co.uk/st-austell/film/5802/spiderman-beyond-the-spiderverse": {
     "runtime": "1 min",
@@ -1101,7 +1069,7 @@
     "synopsis": "Hunted by Miguel O'Hara's Spider Society and uncertain whether he can trust the friends who once stood beside him, Miles finds himself trapped in a universe where he comes face-to-face with the Prowler - an alternate version of himself who never became Spider-Man. With his father's life at stake, Miles has to find his way home and fight to change a future he refuses to believe is already written.",
     "director": "Bob Persichetti, Justin K. Thompson",
     "title": "Spider-Man: Beyond the Spider-Verse",
-    "cached_at": "2026-12-15T07:11:13.773213"
+    "cached_at": "2026-12-16T04:36:26.368268"
   },
   "https://wtwcinemas.co.uk/truro/film/5550/monet-exhibition-on-screen": {
     "runtime": "90 min",
@@ -1109,15 +1077,7 @@
     "synopsis": "To celebrate Tate Britain's blockbuster Monet and Time exhibition, Exhibition on Screen is delighted to bring the iconic story of Claude Monet to cinema screens in May 2027. Details are still to be fully confirmed for this title, but this will be an unmissable opportunity for audiences to be dazzled by Monet's spectacular and revolutionary use of light and colour and marvel at one of the world's favourite artists.",
     "director": "",
     "title": "Monet - Exhibition On Screen",
-    "cached_at": "2026-12-15T07:11:14.550082"
-  },
-  "https://wtwcinemas.co.uk/wadebridge/film/5800/star-wars-starfighter": {
-    "runtime": "1 min",
-    "cast": "Ryan Gosling, Flynn Gray, Mia Goth",
-    "synopsis": "When cynical rogue Kade Auberon is confronted by his mysterious past, he is hurled into a dangerous adventure across the galaxy that puts him on a crash course with destiny.",
-    "director": "Shawn Levy",
-    "title": "Star Wars: Starfighter",
-    "cached_at": "2026-12-15T07:11:14.678664"
+    "cached_at": "2026-12-16T04:36:26.745340"
   },
   "https://wtwcinemas.co.uk/newquay/film/5802/spiderman-beyond-the-spiderverse": {
     "runtime": "1 min",
@@ -1125,7 +1085,15 @@
     "synopsis": "Hunted by Miguel O'Hara's Spider Society and uncertain whether he can trust the friends who once stood beside him, Miles finds himself trapped in a universe where he comes face-to-face with the Prowler - an alternate version of himself who never became Spider-Man. With his father's life at stake, Miles has to find his way home and fight to change a future he refuses to believe is already written.",
     "director": "Bob Persichetti, Justin K. Thompson",
     "title": "Spider-Man: Beyond the Spider-Verse",
-    "cached_at": "2026-12-15T07:11:15.153081"
+    "cached_at": "2026-12-16T04:36:26.968913"
+  },
+  "https://wtwcinemas.co.uk/wadebridge/film/5800/star-wars-starfighter": {
+    "runtime": "1 min",
+    "cast": "Ryan Gosling, Flynn Gray, Mia Goth",
+    "synopsis": "When cynical rogue Kade Auberon is confronted by his mysterious past, he is hurled into a dangerous adventure across the galaxy that puts him on a crash course with destiny.",
+    "director": "Shawn Levy",
+    "title": "Star Wars: Starfighter",
+    "cached_at": "2026-12-16T04:36:27.029833"
   },
   "https://wtwcinemas.co.uk/st-austell/film/5762/shrek-5": {
     "runtime": "1 min",
@@ -1133,15 +1101,7 @@
     "synopsis": "Shrek and Donkey team up for another whirlwind, big-city adventure, this time in the magical city of Further Further Away.",
     "director": "Walt Dohrn, Conrad Vernon",
     "title": "Shrek 5",
-    "cached_at": "2026-12-15T07:11:16.083942"
-  },
-  "https://wtwcinemas.co.uk/wadebridge/film/5802/spiderman-beyond-the-spiderverse": {
-    "runtime": "1 min",
-    "cast": "Shameik Moore, Jharrel Jerome, Brian Tyree Henry",
-    "synopsis": "Hunted by Miguel O'Hara's Spider Society and uncertain whether he can trust the friends who once stood beside him, Miles finds himself trapped in a universe where he comes face-to-face with the Prowler - an alternate version of himself who never became Spider-Man. With his father's life at stake, Miles has to find his way home and fight to change a future he refuses to believe is already written.",
-    "director": "Bob Persichetti, Justin K. Thompson",
-    "title": "Spider-Man: Beyond the Spider-Verse",
-    "cached_at": "2026-12-15T07:11:16.966995"
+    "cached_at": "2026-12-16T04:36:28.580016"
   },
   "https://wtwcinemas.co.uk/truro/film/5565/romeo-and-juliet-royal-ballet-opera-2627-season": {
     "runtime": "170 min",
@@ -1149,7 +1109,15 @@
     "synopsis": "The Capulets and Montagues are sworn enemies. Yet it is love at first sight for Romeo Montague and Juliet Capulet when they meet each other at the Capulet ball, into which Romeo has snuck. The two fall in love and they profess their devotion to each other at Juliet's balcony. They secretly get married.   \r\nThe stakes are raised for the young couple when Romeo avenges the death of his friend Mercutio who has been killed by Tybalt, Juliet's cousin. For this, Romeo is exiled from Verona. Meanwhile, Juliet's parents are forcing her to marry another suitor. In order to be together, Romeo and Juliet must risk it all.",
     "director": "",
     "title": "Romeo And Juliet - Royal Ballet & Opera 26-27 Season",
-    "cached_at": "2026-12-15T07:11:17.032171"
+    "cached_at": "2026-12-16T04:36:29.176545"
+  },
+  "https://wtwcinemas.co.uk/wadebridge/film/5802/spiderman-beyond-the-spiderverse": {
+    "runtime": "1 min",
+    "cast": "Shameik Moore, Jharrel Jerome, Brian Tyree Henry",
+    "synopsis": "Hunted by Miguel O'Hara's Spider Society and uncertain whether he can trust the friends who once stood beside him, Miles finds himself trapped in a universe where he comes face-to-face with the Prowler - an alternate version of himself who never became Spider-Man. With his father's life at stake, Miles has to find his way home and fight to change a future he refuses to believe is already written.",
+    "director": "Bob Persichetti, Justin K. Thompson",
+    "title": "Spider-Man: Beyond the Spider-Verse",
+    "cached_at": "2026-12-16T04:36:29.213917"
   },
   "https://wtwcinemas.co.uk/newquay/film/5762/shrek-5": {
     "runtime": "1 min",
@@ -1157,7 +1125,7 @@
     "synopsis": "Shrek and Donkey team up for another whirlwind, big-city adventure, this time in the magical city of Further Further Away.",
     "director": "Walt Dohrn, Conrad Vernon",
     "title": "Shrek 5",
-    "cached_at": "2026-12-15T07:11:17.515560"
+    "cached_at": "2026-12-16T04:36:29.231501"
   },
   "https://wtwcinemas.co.uk/st-austell/film/5812/man-of-tomorrow": {
     "runtime": "1 min",
@@ -1165,7 +1133,7 @@
     "synopsis": "Superman and Lex Luthor find themselves forced to work together—to a certain degree—against a much, much bigger threat when Brainiac sets his sights on Earth.",
     "director": "James Gunn",
     "title": "Man of Tomorrow",
-    "cached_at": "2026-12-15T07:11:18.464755"
+    "cached_at": "2026-12-16T04:36:30.935549"
   },
   "https://wtwcinemas.co.uk/wadebridge/film/5762/shrek-5": {
     "runtime": "1 min",
@@ -1173,15 +1141,7 @@
     "synopsis": "Shrek and Donkey team up for another whirlwind, big-city adventure, this time in the magical city of Further Further Away.",
     "director": "Walt Dohrn, Conrad Vernon",
     "title": "Shrek 5",
-    "cached_at": "2026-12-15T07:11:19.288933"
-  },
-  "https://wtwcinemas.co.uk/truro/film/5800/star-wars-starfighter": {
-    "runtime": "1 min",
-    "cast": "Ryan Gosling, Flynn Gray, Mia Goth",
-    "synopsis": "When cynical rogue Kade Auberon is confronted by his mysterious past, he is hurled into a dangerous adventure across the galaxy that puts him on a crash course with destiny.",
-    "director": "Shawn Levy",
-    "title": "Star Wars: Starfighter",
-    "cached_at": "2026-12-15T07:11:19.494194"
+    "cached_at": "2026-12-16T04:36:31.488299"
   },
   "https://wtwcinemas.co.uk/newquay/film/5812/man-of-tomorrow": {
     "runtime": "1 min",
@@ -1189,7 +1149,15 @@
     "synopsis": "Superman and Lex Luthor find themselves forced to work together—to a certain degree—against a much, much bigger threat when Brainiac sets his sights on Earth.",
     "director": "James Gunn",
     "title": "Man of Tomorrow",
-    "cached_at": "2026-12-15T07:11:19.762807"
+    "cached_at": "2026-12-16T04:36:31.567043"
+  },
+  "https://wtwcinemas.co.uk/truro/film/5800/star-wars-starfighter": {
+    "runtime": "1 min",
+    "cast": "Ryan Gosling, Flynn Gray, Mia Goth",
+    "synopsis": "When cynical rogue Kade Auberon is confronted by his mysterious past, he is hurled into a dangerous adventure across the galaxy that puts him on a crash course with destiny.",
+    "director": "Shawn Levy",
+    "title": "Star Wars: Starfighter",
+    "cached_at": "2026-12-16T04:36:31.586177"
   },
   "https://wtwcinemas.co.uk/st-austell/film/5803/a-minecraft-movie-squared": {
     "runtime": "1 min",
@@ -1197,7 +1165,7 @@
     "synopsis": "St AustellWhite River Place,St. Austell,CornwallPL25 5AZ",
     "director": "Jared Hess",
     "title": "A Minecraft Movie Squared",
-    "cached_at": "2026-12-15T07:11:20.723127"
+    "cached_at": "2026-12-16T04:36:33.196391"
   },
   "https://wtwcinemas.co.uk/wadebridge/film/5812/man-of-tomorrow": {
     "runtime": "1 min",
@@ -1205,15 +1173,7 @@
     "synopsis": "Superman and Lex Luthor find themselves forced to work together—to a certain degree—against a much, much bigger threat when Brainiac sets his sights on Earth.",
     "director": "James Gunn",
     "title": "Man of Tomorrow",
-    "cached_at": "2026-12-15T07:11:21.564097"
-  },
-  "https://wtwcinemas.co.uk/truro/film/5802/spiderman-beyond-the-spiderverse": {
-    "runtime": "1 min",
-    "cast": "Shameik Moore, Jharrel Jerome, Brian Tyree Henry",
-    "synopsis": "Hunted by Miguel O'Hara's Spider Society and uncertain whether he can trust the friends who once stood beside him, Miles finds himself trapped in a universe where he comes face-to-face with the Prowler - an alternate version of himself who never became Spider-Man. With his father's life at stake, Miles has to find his way home and fight to change a future he refuses to believe is already written.",
-    "director": "Bob Persichetti, Justin K. Thompson",
-    "title": "Spider-Man: Beyond the Spider-Verse",
-    "cached_at": "2026-12-15T07:11:21.816883"
+    "cached_at": "2026-12-16T04:36:33.683467"
   },
   "https://wtwcinemas.co.uk/newquay/film/5803/a-minecraft-movie-squared": {
     "runtime": "1 min",
@@ -1221,7 +1181,15 @@
     "synopsis": "Login0NewquayWTW CinemasWTW NewquayWTW St AustellWTW TruroWTW WadebridgeWTW-Scott CinemasBarnstapleBridgwaterBristol, Westbury ParkExmouthNewton AbbotSidmouthWhat’s OnShowing TodayAll PerformancesEvent CinemaSilver ScreenChristmas at WTW Cinemas 🎄Event CinemaComing SoonCinema DetailsTicket PricesHow to find usMeerkat MoviesAccessible ScreeningsBig Screen Gaming HireBirthday PartiesOnscreen MagazineJobs & CareersPrivate HireConference facilitiesAbout UsGift CardsMembership",
     "director": "Jared Hess",
     "title": "A Minecraft Movie Squared",
-    "cached_at": "2026-12-15T07:11:22.001101"
+    "cached_at": "2026-12-16T04:36:33.770911"
+  },
+  "https://wtwcinemas.co.uk/truro/film/5802/spiderman-beyond-the-spiderverse": {
+    "runtime": "1 min",
+    "cast": "Shameik Moore, Jharrel Jerome, Brian Tyree Henry",
+    "synopsis": "Hunted by Miguel O'Hara's Spider Society and uncertain whether he can trust the friends who once stood beside him, Miles finds himself trapped in a universe where he comes face-to-face with the Prowler - an alternate version of himself who never became Spider-Man. With his father's life at stake, Miles has to find his way home and fight to change a future he refuses to believe is already written.",
+    "director": "Bob Persichetti, Justin K. Thompson",
+    "title": "Spider-Man: Beyond the Spider-Verse",
+    "cached_at": "2026-12-16T04:36:33.882625"
   },
   "https://wtwcinemas.co.uk/st-austell/film/5804/the-bluey-movie": {
     "runtime": "1 min",
@@ -1229,7 +1197,7 @@
     "synopsis": "On an action-packed day, a big surprise changes everything for Bluey and her family.",
     "director": "Joe Brumm",
     "title": "The Bluey Movie",
-    "cached_at": "2026-12-15T07:11:22.933774"
+    "cached_at": "2026-12-16T04:36:35.460949"
   },
   "https://wtwcinemas.co.uk/wadebridge/film/5803/a-minecraft-movie-squared": {
     "runtime": "1 min",
@@ -1237,7 +1205,7 @@
     "synopsis": "WadebridgeThe PlattWadebridgeCornwallPL27 7ADTel: 01208 812791",
     "director": "Jared Hess",
     "title": "A Minecraft Movie Squared",
-    "cached_at": "2026-12-15T07:11:23.854334"
+    "cached_at": "2026-12-16T04:36:35.943813"
   },
   "https://wtwcinemas.co.uk/newquay/film/5804/the-bluey-movie": {
     "runtime": "1 min",
@@ -1245,7 +1213,7 @@
     "synopsis": "On an action-packed day, a big surprise changes everything for Bluey and her family.",
     "director": "Joe Brumm",
     "title": "The Bluey Movie",
-    "cached_at": "2026-12-15T07:11:24.223430"
+    "cached_at": "2026-12-16T04:36:35.982199"
   },
   "https://wtwcinemas.co.uk/truro/film/5762/shrek-5": {
     "runtime": "1 min",
@@ -1253,7 +1221,7 @@
     "synopsis": "Shrek and Donkey team up for another whirlwind, big-city adventure, this time in the magical city of Further Further Away.",
     "director": "Walt Dohrn, Conrad Vernon",
     "title": "Shrek 5",
-    "cached_at": "2026-12-15T07:11:24.244057"
+    "cached_at": "2026-12-16T04:36:36.207334"
   },
   "https://wtwcinemas.co.uk/st-austell/film/5794/andr-rieus-2027-maastricht-concert": {
     "runtime": "165 min",
@@ -1261,7 +1229,7 @@
     "synopsis": "André Rieu returns to cinemas in summer 2027 with a brand-new concert from his beloved hometown of Maastricht. Set against the stunning backdrop of the historic Vrijthof square, his iconic summer concerts have become a much-loved tradition, attracting audiences from around the world.",
     "director": "",
     "title": "André Rieu's 2027 Maastricht Concert",
-    "cached_at": "2026-12-15T07:11:25.241086"
+    "cached_at": "2026-12-16T04:36:37.663258"
   },
   "https://wtwcinemas.co.uk/wadebridge/film/5804/the-bluey-movie": {
     "runtime": "1 min",
@@ -1269,7 +1237,7 @@
     "synopsis": "On an action-packed day, a big surprise changes everything for Bluey and her family.",
     "director": "Joe Brumm",
     "title": "The Bluey Movie",
-    "cached_at": "2026-12-15T07:11:26.151201"
+    "cached_at": "2026-12-16T04:36:38.124488"
   },
   "https://wtwcinemas.co.uk/newquay/film/5794/andr-rieus-2027-maastricht-concert": {
     "runtime": "165 min",
@@ -1277,7 +1245,7 @@
     "synopsis": "André Rieu returns to cinemas in summer 2027 with a brand-new concert from his beloved hometown of Maastricht. Set against the stunning backdrop of the historic Vrijthof square, his iconic summer concerts have become a much-loved tradition, attracting audiences from around the world.",
     "director": "",
     "title": "André Rieu's 2027 Maastricht Concert",
-    "cached_at": "2026-12-15T07:11:26.542443"
+    "cached_at": "2026-12-16T04:36:38.145365"
   },
   "https://wtwcinemas.co.uk/truro/film/5812/man-of-tomorrow": {
     "runtime": "1 min",
@@ -1285,7 +1253,7 @@
     "synopsis": "Superman and Lex Luthor find themselves forced to work together—to a certain degree—against a much, much bigger threat when Brainiac sets his sights on Earth.",
     "director": "James Gunn",
     "title": "Man of Tomorrow",
-    "cached_at": "2026-12-15T07:11:26.605742"
+    "cached_at": "2026-12-16T04:36:38.482204"
   },
   "https://wtwcinemas.co.uk/st-austell/film/5805/the-simpsons-vs-the-future-the-movie": {
     "runtime": "1 min",
@@ -1293,15 +1261,7 @@
     "synopsis": "Twenty years after their big-screen debut, the Simpsons are back in theaters, and this time they're taking on their future selves.",
     "director": "Rob Oliver, Mike B. Anderson",
     "title": "The Simpsons vs. the Future: The Movie",
-    "cached_at": "2026-12-15T07:11:27.566292"
-  },
-  "https://wtwcinemas.co.uk/wadebridge/film/5794/andr-rieus-2027-maastricht-concert": {
-    "runtime": "165 min",
-    "cast": "André Rieu",
-    "synopsis": "André Rieu returns to cinemas in summer 2027 with a brand-new concert from his beloved hometown of Maastricht. Set against the stunning backdrop of the historic Vrijthof square, his iconic summer concerts have become a much-loved tradition, attracting audiences from around the world.",
-    "director": "",
-    "title": "André Rieu's 2027 Maastricht Concert",
-    "cached_at": "2026-12-15T07:11:28.435561"
+    "cached_at": "2026-12-16T04:36:39.894565"
   },
   "https://wtwcinemas.co.uk/newquay/film/5805/the-simpsons-vs-the-future-the-movie": {
     "runtime": "1 min",
@@ -1309,7 +1269,15 @@
     "synopsis": "Twenty years after their big-screen debut, the Simpsons are back in theaters, and this time they're taking on their future selves.",
     "director": "Rob Oliver, Mike B. Anderson",
     "title": "The Simpsons vs. the Future: The Movie",
-    "cached_at": "2026-12-15T07:11:28.745169"
+    "cached_at": "2026-12-16T04:36:40.330677"
+  },
+  "https://wtwcinemas.co.uk/wadebridge/film/5794/andr-rieus-2027-maastricht-concert": {
+    "runtime": "165 min",
+    "cast": "André Rieu",
+    "synopsis": "André Rieu returns to cinemas in summer 2027 with a brand-new concert from his beloved hometown of Maastricht. Set against the stunning backdrop of the historic Vrijthof square, his iconic summer concerts have become a much-loved tradition, attracting audiences from around the world.",
+    "director": "",
+    "title": "André Rieu's 2027 Maastricht Concert",
+    "cached_at": "2026-12-16T04:36:40.393116"
   },
   "https://wtwcinemas.co.uk/truro/film/5803/a-minecraft-movie-squared": {
     "runtime": "1 min",
@@ -1317,7 +1285,7 @@
     "synopsis": "Truro69 Lemon Street,TruroCornwallTR1 2PNTel: 01872272894",
     "director": "Jared Hess",
     "title": "A Minecraft Movie Squared",
-    "cached_at": "2026-12-15T07:11:28.920686"
+    "cached_at": "2026-12-16T04:36:40.773036"
   },
   "https://wtwcinemas.co.uk/wadebridge/film/5805/the-simpsons-vs-the-future-the-movie": {
     "runtime": "1 min",
@@ -1325,7 +1293,7 @@
     "synopsis": "Twenty years after their big-screen debut, the Simpsons are back in theaters, and this time they're taking on their future selves.",
     "director": "Rob Oliver, Mike B. Anderson",
     "title": "The Simpsons vs. the Future: The Movie",
-    "cached_at": "2026-12-15T07:11:30.655954"
+    "cached_at": "2026-12-16T04:36:42.538887"
   },
   "https://wtwcinemas.co.uk/truro/film/5804/the-bluey-movie": {
     "runtime": "1 min",
@@ -1333,7 +1301,7 @@
     "synopsis": "On an action-packed day, a big surprise changes everything for Bluey and her family.",
     "director": "Joe Brumm",
     "title": "The Bluey Movie",
-    "cached_at": "2026-12-15T07:11:31.404623"
+    "cached_at": "2026-12-16T04:36:43.091680"
   },
   "https://wtwcinemas.co.uk/truro/film/5794/andr-rieus-2027-maastricht-concert": {
     "runtime": "165 min",
@@ -1341,7 +1309,7 @@
     "synopsis": "André Rieu returns to cinemas in summer 2027 with a brand-new concert from his beloved hometown of Maastricht. Set against the stunning backdrop of the historic Vrijthof square, his iconic summer concerts have become a much-loved tradition, attracting audiences from around the world.",
     "director": "",
     "title": "André Rieu's 2027 Maastricht Concert",
-    "cached_at": "2026-12-15T07:11:33.773060"
+    "cached_at": "2026-12-16T04:36:45.521735"
   },
   "https://wtwcinemas.co.uk/truro/film/5805/the-simpsons-vs-the-future-the-movie": {
     "runtime": "1 min",
@@ -1349,6 +1317,6 @@
     "synopsis": "Twenty years after their big-screen debut, the Simpsons are back in theaters, and this time they're taking on their future selves.",
     "director": "Rob Oliver, Mike B. Anderson",
     "title": "The Simpsons vs. the Future: The Movie",
-    "cached_at": "2026-12-15T07:11:36.082386"
+    "cached_at": "2026-12-16T04:36:47.762274"
   }
 }
