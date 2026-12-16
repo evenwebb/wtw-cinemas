@@ -3,6 +3,7 @@ Shared constants and helpers used by both cinema_scraper.py and html_templates.p
 
 This module breaks the circular import between those two files.
 """
+
 from __future__ import annotations
 
 import logging
@@ -31,14 +32,22 @@ WTW_CERT_BASE = "https://websales-django-static-uk.taposapp.com/static/sales/ima
 # ── BBFC cert patterns and images ───────────────────────────────────────────────
 BBFC_PATTERN = re.compile(r"\((\d{1,2}A?|U|PG|R18)\)", re.IGNORECASE)
 CERT_IMAGES = {
-    "U": "cert-u.png", "PG": "cert-pg.png", "12": "cert-12.png",
-    "12A": "cert-12a.png", "15": "cert-15.png", "18": "cert-18.png",
+    "U": "cert-u.png",
+    "PG": "cert-pg.png",
+    "12": "cert-12.png",
+    "12A": "cert-12a.png",
+    "15": "cert-15.png",
+    "18": "cert-18.png",
 }
 
 # Mapping from CDN cert filenames to local filenames
 CERT_CDN_MAP = {
-    "cert-u.png": "u.png", "cert-pg.png": "pg.png", "cert-12.png": "12.png",
-    "cert-12a.png": "12a.png", "cert-15.png": "15.png", "cert-18.png": "18.png",
+    "cert-u.png": "u.png",
+    "cert-pg.png": "pg.png",
+    "cert-12.png": "12.png",
+    "cert-12a.png": "12a.png",
+    "cert-15.png": "15.png",
+    "cert-18.png": "18.png",
 }
 
 # ── Cinema addresses for map links ──────────────────────────────────────────────
@@ -59,9 +68,20 @@ NOTIFICATIONS: Dict[str, Any] = {"enabled": False, "alarms": []}
 
 # ── Terms to skip TMDb enrichment for ───────────────────────────────────────────
 SKIP_TMDB_TERMS: List[str] = [
-    "live nation", "tribute", "comedy club", "pantomime", "panto",
-    "psychic", "candlelit", "on tour", "presented by", "choir", "orchestra",
-    "theatre company", "pride", "adults only",
+    "live nation",
+    "tribute",
+    "comedy club",
+    "pantomime",
+    "panto",
+    "psychic",
+    "candlelit",
+    "on tour",
+    "presented by",
+    "choir",
+    "orchestra",
+    "theatre company",
+    "pride",
+    "adults only",
 ]
 
 # ── Logger ──────────────────────────────────────────────────────────────────────

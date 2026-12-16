@@ -39,12 +39,17 @@ jobs:
       - uses: astral-sh/setup-uv@v4
         with:
           enable-cache: true
-          cache-dependency-glob: requirements.txt
+          cache-dependency-glob: "requirements*.txt"
 
       - name: Install dependencies
         env:
           UV_SYSTEM_PYTHON: 1
-        run: uv pip install -r requirements.txt
+        run: uv pip install -r requirements.txt -r requirements-dev.txt
+
+      - name: Check Python format and imports
+        run: |
+          ruff format --check .
+          ruff check .
 
       - name: Run scraper tests
         run: python -m unittest discover -s tests

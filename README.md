@@ -209,9 +209,12 @@ Repository secrets/variables:
 | `notes/` | Historical project documentation |
 | `logs/` | Local diagnostic output, ignored by Git |
 
-Run the regression tests from the repository root:
+Run format, lint and regression checks from the repository root:
 
 ```sh
+python -m pip install -r requirements.txt -r requirements-dev.txt
+ruff format --check .
+ruff check .
 python -m unittest discover -s tests
 ```
 
