@@ -11,7 +11,6 @@ import json
 import logging
 import os
 import re
-from zoneinfo import ZoneInfo
 import sys
 import threading
 import time
@@ -22,6 +21,7 @@ from datetime import date, datetime, timedelta, timezone
 from itertools import groupby
 from pathlib import Path
 from typing import Any, Dict, List, Optional, Tuple
+from zoneinfo import ZoneInfo
 import atexit as _atexit
 
 warnings.filterwarnings("ignore", message=".*OpenSSL.*", category=UserWarning)
@@ -42,11 +42,8 @@ USER_AGENT = (
 CALENDAR_TIMEZONE = os.getenv("CALENDAR_TIMEZONE", "Europe/London")
 OUTPUT_DIR = "docs"
 WTW_BASE_URL = "https://wtwcinemas.co.uk"
-RELEASE_HISTORY_PATH = ".release_history.json"
 RELEASE_HISTORY_MAX_DAYS = 730
-CACHE_FILE = ".film_cache.json"
 CACHE_EXPIRY_DAYS = 7
-TMDB_CACHE_FILE = ".tmdb_cache.json"
 TMDB_CACHE_DAYS = 30
 TMDB_DELAY_SEC = 0.2
 # TMDb ratings from fewer votes swing wildly (a 3-vote film can show 10/10)
@@ -59,7 +56,9 @@ MAX_WORKERS = min(4, os.cpu_count() or 4)
 # Import shared constants from the split-out module
 from shared_constants import (  # noqa: E402
     _tmdb_cache_key, BBFC_PATTERN, CERT_CDN_MAP, CERT_IMAGES, CERTS_DIR,
-    CINEMA_ADDRESSES, FINGERPRINT_FILE, HEALTH_MIN_CINEMAS, HEALTH_MIN_FILMS,
+    CINEMA_ADDRESSES, DATA_DIR, FILM_CACHE_FILE as CACHE_FILE, FINGERPRINT_FILE,
+    HEALTH_MIN_CINEMAS, HEALTH_MIN_FILMS, RELEASE_HISTORY_FILE as RELEASE_HISTORY_PATH,
+    TMDB_CACHE_FILE,
     ICAL_LINE_LENGTH, NOTIFICATIONS, NOTIFICATION_TIME,
     POSTERS_DIR, SKIP_TMDB_TERMS, WTW_CERT_BASE,
 )
@@ -215,7 +214,8 @@ TMDB_GENRE_MAP = {
 # ── Logging ────────────────────────────────────────────────────────────────────
 logging.basicConfig(level=logging.INFO)
 logger = logging.getLogger(__name__)
-err_handler = logging.FileHandler("cinema_log.txt")
+Path("logs").mkdir(exist_ok=True)
+err_handler = logging.FileHandler("logs/cinema.log")
 err_handler.setLevel(logging.WARNING)
 logger.addHandler(err_handler)
 @_atexit.register
@@ -1264,6 +1264,7 @@ def main() -> None:
         print("Error: No cinemas enabled.")
         sys.exit(1)
 
+    Path(DATA_DIR).mkdir(exist_ok=True)
     start_time = datetime.now(timezone.utc)
     print(f"Scraping {len(enabled_cinemas)} cinema(s): "
           f"{', '.join(c['name'] for c in enabled_cinemas.values())}\n")

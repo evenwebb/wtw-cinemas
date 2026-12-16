@@ -172,7 +172,7 @@ Workflow at `.github/workflows/scrape.yml`:
 - **Concurrency**: Prevents overlapping runs
 - **Timeout**: 15 minutes
 - **Retries**: Up to 2 attempts with escalating delays (30s/60s)
-- **Caching**: Restores film cache, TMDb cache, release history, and fingerprint between runs
+- **State**: Reuses the last committed cache, release history, fingerprint and iCalendar sequence counters in `data/`.
 - **Commit**: Auto-commits changes with premiere count, film page count, and cinema page count
 - **Failure alert**: Optional issue creation on repeated failures via `CREATE_FAILURE_ISSUE` variable
 
@@ -195,28 +195,24 @@ Repository secrets/variables:
 
 ---
 
-## Architecture
+## Repository layout
 
-```
-cinema_scraper.py            # Single-file application (~2650 lines, 43 functions)
-├── Constants / Config       # Cinemas, patterns, TMDb genre map, health minimums
-├── HTTP layer               # requests.Session + exponential-backoff retries
-├── Cache layer              # Thread-safe JSON file caches with TTL expiry
-├── Date parsing             # UK date formats, relative dates (Today/Tomorrow)
-├── Coming-soon scraping     # Release dates from /coming-soon/ listing pages
-├── What's-on scraping       # Full multi-date showtime schedules from /whats-on/
-├── Film detail extraction   # Runtime, cast, synopsis from individual film pages
-├── TMDb enrichment          # Search + movie details with videos, credits, poster sizes
-├── iCalendar output         # RFC 5545 VEVENT + VALARM generation with line folding
-├── HTML builders            # Index page, film detail pages, cinema pages
-├── CSS (inline)             # Shared CSS + index CSS + film page CSS + cinema page CSS
-├── JavaScript (inline)      # Cinema filters, view toggles, geolocation, popups, clipboard
-├── Poster/cert downloads    # TMDb posters + BBFC cert images saved locally
-├── Sitemap generator        # Auto-generated sitemap.xml with all film + cinema URLs
-├── Health checks            # Minimum film/cinema thresholds before output generation
-├── Fingerprint              # SHA-256 change detection to skip unchanged rebuilds
-├── Validation               # Config sanity checks, env var validation
-└── Main orchestrator        # Thread pools → dual-source scrape → enrich → generate
+| Path | Purpose |
+| --- | --- |
+| `cinema_scraper.py` | Command-line scraper and feed builder |
+| `html_templates.py` | Website templates and iCalendar rendering |
+| `shared_constants.py` | Shared configuration and paths |
+| `data/` | Checked-in scraper state: caches, release history, fingerprint and calendar sequence counters |
+| `docs/` | Published site and calendar feeds; subscription URLs stay unchanged |
+| `tests/` | Standard-library regression tests, run by GitHub Actions |
+| `.github/workflows/` | Scheduled scraper automation |
+| `notes/` | Historical project documentation |
+| `logs/` | Local diagnostic output, ignored by Git |
+
+Run the regression tests from the repository root:
+
+```sh
+python -m unittest discover -s tests
 ```
 
 ## Dependencies

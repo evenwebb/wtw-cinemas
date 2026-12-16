@@ -14,7 +14,12 @@ from typing import Any, Dict, List
 ICAL_LINE_LENGTH = 75
 POSTERS_DIR = "docs/posters"
 CERTS_DIR = "docs/certs"
-FINGERPRINT_FILE = ".scrape_fingerprint"
+DATA_DIR = "data"
+FILM_CACHE_FILE = f"{DATA_DIR}/film-cache.json"
+TMDB_CACHE_FILE = f"{DATA_DIR}/tmdb-cache.json"
+RELEASE_HISTORY_FILE = f"{DATA_DIR}/release-history.json"
+FINGERPRINT_FILE = f"{DATA_DIR}/scrape-fingerprint.txt"
+SEQUENCE_STATE_FILE = f"{DATA_DIR}/ics-sequence.json"
 
 # ── Site URL (used for canonical links, sitemap, iCal, calendar feeds) ──────────
 SITE_BASE_URL = _os.environ.get("SITE_URL", "https://evenwebb.github.io/wtw-cinemas")

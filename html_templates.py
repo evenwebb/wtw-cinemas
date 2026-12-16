@@ -21,7 +21,7 @@ from shared_constants import (  # noqa: E402
     CINEMA_ADDRESSES, FINGERPRINT_FILE, HEALTH_MIN_CINEMAS, HEALTH_MIN_FILMS,
     ICAL_LINE_LENGTH, NOTIFICATIONS, NOTIFICATION_TIME,
     POSTERS_DIR, SITE_BASE_URL, SKIP_TMDB_TERMS, WTW_BASE_URL, WTW_CERT_BASE,
-    logger,
+    SEQUENCE_STATE_FILE as _SEQ_STATE_FILE, logger,
 )
 
 # Re-export the CSS constants and build functions for cinema_scraper.py to use
@@ -242,7 +242,6 @@ def make_ics_event(
 
 
 # ── Dynamic SEQUENCE management (#3) ──────────────────────────────────────────
-_SEQ_STATE_FILE = ".ics_sequence.json"
 _seq_state_cache: Optional[Dict[str, dict]] = None
 
 

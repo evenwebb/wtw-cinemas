@@ -49,18 +49,6 @@ jobs:
       - name: Run scraper tests
         run: python -m unittest discover -s tests
 
-      - name: Restore scraper caches
-        uses: actions/cache@v4
-        with:
-          path: |
-            .film_cache.json
-            .tmdb_cache.json
-            .release_history.json
-            .scrape_fingerprint
-          key: scraper-cache-main
-          restore-keys: |
-            scraper-cache-
-
       - name: Run scraper (with retries)
         id: scraped
         env:
@@ -95,9 +83,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           if [ -d docs ]; then git add docs/; fi
-          for f in .film_cache.json .tmdb_cache.json .release_history.json .scrape_fingerprint; do
-            if [ -f "$f" ]; then git add "$f"; fi
-          done
+          git add -- data/
           if git diff --staged --quiet; then
             echo "No changes to commit."
             exit 0

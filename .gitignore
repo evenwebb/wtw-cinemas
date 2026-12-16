@@ -11,8 +11,19 @@ env/
 # Secrets
 .env
 .env.*
-# Runtime logs
-cinema_log.txt
+# Runtime files
+/logs/
+/cinema_log.txt
 *.log
-*.log
+*.tmp
+.pytest_cache/
+.coverage
+htmlcov/
 research/
+
+# Obsolete pre-layout state files
+/.film_cache.json
+/.tmdb_cache.json
+/.release_history.json
+/.scrape_fingerprint
+/.ics_sequence.json
