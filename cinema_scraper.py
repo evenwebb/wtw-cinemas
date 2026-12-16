@@ -11,6 +11,7 @@ import json
 import logging
 import os
 import re
+from zoneinfo import ZoneInfo
 import sys
 import threading
 import time
@@ -62,8 +63,10 @@ from shared_constants import (  # noqa: E402
     POSTERS_DIR, SKIP_TMDB_TERMS, WTW_CERT_BASE,
 )
 
-DATE_PATTERN = re.compile(r"(?:Released|Showing)\s+(?:on\s+)?(\d{1,2})(?:st|nd|rd|th)?\s+([A-Za-z]+)", re.IGNORECASE)
-ALT_DATE_PATTERN = re.compile(r"(\d{1,2})(?:st|nd|rd|th)?\s+([A-Za-z]+)", re.IGNORECASE)
+UK_DATE_PATTERN = re.compile(
+    r"\b(\d{1,2})(?:st|nd|rd|th)?\s+([A-Za-z]+)\b(?:\s+(\d{4})\b)?",
+    re.IGNORECASE,
+)
 RUNTIME_RE = re.compile(r"(\d+)\s*(?:minutes?|mins?)", re.IGNORECASE)
 FILM_LINK_RE = re.compile(r"/film/")
 TITLE_CLEAN_RE = re.compile(r"\s*\([^)]*\)$")
@@ -338,67 +341,42 @@ def save_release_history(releases: set) -> None:
 # _tmdb_cache_key is now in shared_constants.py
 
 # ── Date parsing ───────────────────────────────────────────────────────────────
-def parse_date(text: str) -> Optional[date]:
-    """Parse release date: "Expected: DD Month YYYY" or "Expected at WTW ... DDth Month"."""
-    m = DATE_PATTERN.search(text)
-    if m:
-        day, month_str = int(m.group(1)), m.group(2)
-        year = date.today().year
-    else:
-        m = ALT_DATE_PATTERN.search(text)
-        if not m:
-            return None
-        day, month_str = int(m.group(1)), m.group(2)
-        year = date.today().year
-
-    try:
-        month = datetime.strptime(month_str, "%B").month
-    except ValueError:
-        logger.warning("Unrecognised month '%s' in: %s", month_str, text)
+def _parse_calendar_date(text: str, today: date) -> Optional[date]:
+    match = UK_DATE_PATTERN.search(text)
+    if not match:
         return None
-
-    try:
-        parsed = date(year, month, day)
-    except ValueError:
-        logger.warning("Invalid date: day=%d month=%d year=%d in: %s", day, month, year, text)
-        return None
-
-    # Auto-advance into next year if parsed date is in the past (cap at 1 year)
-    if parsed < date.today():
+    day, month_text, explicit_year = match.groups()
+    for fmt in ("%B", "%b"):
         try:
-            parsed = date(year + 1, month, day)
+            month = datetime.strptime(month_text, fmt).month
+            break
         except ValueError:
-            pass
-    return parsed
+            continue
+    else:
+        return None
+
+    try:
+        if explicit_year:
+            return date(int(explicit_year), month, int(day))
+        parsed = date(today.year, month, int(day))
+        if parsed < today:
+            parsed = date(today.year + 1, month, int(day))
+        return parsed
+    except ValueError:
+        return None
+
+
+def parse_date(text: str) -> Optional[date]:
+    """Parse a cinema release date, retaining a published year if present."""
+    return _parse_calendar_date(text, datetime.now(ZoneInfo("Europe/London")).date())
 
 
 def parse_uk_date(text: str, scrape_date: date) -> Optional[date]:
-    """Parse UK showtime dates: 'Today 8 February', 'Tomorrow 9 February', 'Tuesday 10 February 2026'."""
-    text = text.strip()
-    today = scrape_date
-    if "today" in text.lower():
-        return today
-    if "tomorrow" in text.lower():
-        return today + timedelta(days=1)
-    m = re.search(r"(\d{1,2})\s+([A-Za-z]+)\s+(\d{4})", text)
-    if m:
-        day, month_str, year = int(m.group(1)), m.group(2), int(m.group(3))
-        try:
-            return datetime.strptime(f"{day} {month_str} {year}", "%d %B %Y").date()
-        except ValueError:
-            pass
-    m = re.search(r"(\d{1,2})\s+([A-Za-z]+)(?:\s|$)", text)
-    if m:
-        day, month_str = int(m.group(1)), m.group(2)
-        year = scrape_date.year
-        try:
-            dt = datetime.strptime(f"{day} {month_str} {year}", "%d %B %Y").date()
-            if dt < today:
-                dt = datetime.strptime(f"{day} {month_str} {year + 1}", "%d %B %Y").date()
-            return dt
-        except ValueError:
-            pass
-    return None
+    """Parse a UK showtime date relative to the date of the scrape."""
+    relative = re.match(r"^\s*(today|tomorrow)\b", text, re.IGNORECASE)
+    if relative:
+        return scrape_date + timedelta(days=(relative[1].lower() == "tomorrow"))
+    return _parse_calendar_date(text, scrape_date)
 
 
 def _atomic_write_text(path: Path, content: str, encoding: str = "utf-8") -> None:
