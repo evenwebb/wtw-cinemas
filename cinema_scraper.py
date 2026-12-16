@@ -16,6 +16,7 @@ import sys
 import threading
 import time
 import warnings
+from collections import Counter
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import date, datetime, timedelta, timezone
 from itertools import groupby
@@ -380,13 +381,10 @@ def parse_uk_date(text: str, scrape_date: date) -> Optional[date]:
 
 
 def _atomic_write_text(path: Path, content: str, encoding: str = "utf-8") -> None:
-    """Write content atomically: temp file then rename. Logs and continues on error."""
-    try:
-        tmp = path.with_suffix(path.suffix + ".tmp")
-        tmp.write_text(content, encoding=encoding)
-        tmp.replace(path)
-    except OSError as e:
-        logger.error("Failed to write %s: %s", path, e)
+    """Write generated text atomically; propagate a failed write."""
+    tmp = path.with_suffix(path.suffix + ".tmp")
+    tmp.write_text(content, encoding=encoding)
+    tmp.replace(path)
 
 
 def _atomic_write_bytes(path: Path, content: bytes) -> None:
@@ -571,8 +569,10 @@ def extract_films(
 
     film_cards = soup.select("div[class^='filmecatte']")
     if not film_cards:
-        logger.warning("No film cards found on coming-soon page for %s", cinema_name)
-        return films
+        page_text = soup.get_text(" ", strip=True)
+        if re.search(r"\bno (?:upcoming films|films (?:coming soon|are listed))\b", page_text, re.I):
+            return films
+        raise ValueError(f"No recognizable coming-soon film cards for {cinema_name}")
 
     for card in film_cards:
         # Find film link — could be in card or a parent
@@ -594,6 +594,7 @@ def extract_films(
 
         # Release date from .running-time in parent chain
         release_date = None
+        rt_text = ""
         for el in [card] + list(card.parents)[:6]:
             rt = el.select_one(".running-time")
             if rt:
@@ -603,6 +604,9 @@ def extract_films(
                     break
 
         if not release_date:
+            if UK_DATE_PATTERN.search(rt_text) or re.search(r"\b\d{1,2}[/-]\d{1,2}[/-]\d{4}\b", rt_text):
+                raise ValueError(f"Unparseable release date for {title} at {cinema_name}: {rt_text!r}")
+            # Listings without a date aren't suitable for a calendar entry.
             continue
 
         # BBFC cert
@@ -1193,6 +1197,7 @@ def _scrape_one_cinema(cid: str, info: dict, cache: Dict[str, dict]) -> List[Tup
     except Exception as e:
         logger.error("Error scraping %s: %s", info["name"], e)
         print(f"✗ {info['name']}: Error - {e}")
+        raise
     finally:
         sess.close()
     return results
@@ -1206,9 +1211,43 @@ def _scrape_whats_on_one(cid: str, info: dict) -> List[Dict]:
     except Exception as e:
         logger.error("Error scraping whats-on %s: %s", info["name"], e)
         print(f"✗ {info['name']} whats-on: Error - {e}")
-        return []
+        raise
     finally:
         sess.close()
+
+
+def _validate_published_feeds(out_dir: Path, cinemas: Dict[str, dict], films: List[Tuple]) -> None:
+    expected = {cid: Counter() for cid in cinemas}
+    for rd, title, cinema, url, _details, cid in films:
+        seed = f"{rd.isoformat()}|{title}|{cinema}|{url or ''}"
+        uid = hashlib.sha1(seed.encode()).hexdigest() + "@wtw-cinemas"
+        expected[cid][(uid, rd.strftime("%Y%m%d"), (rd + timedelta(days=1)).strftime("%Y%m%d"))] += 1
+
+    for cid, entries in expected.items():
+        path = out_dir / f"wtw-{cid}.ics"
+        lines = path.read_text(encoding="utf-8").strip().splitlines()
+        if not lines or lines[0] != "BEGIN:VCALENDAR" or lines[-1] != "END:VCALENDAR":
+            raise ValueError(f"Invalid calendar envelope: {path}")
+        actual = Counter()
+        event = None
+        for line in lines:
+            if line == "BEGIN:VEVENT" and event is None:
+                event = {}
+            elif line == "END:VEVENT":
+                if event is None or len(event) != 3:
+                    raise ValueError(f"Incomplete calendar event: {path}")
+                actual[(event["UID"], event["DTSTART;VALUE=DATE"], event["DTEND;VALUE=DATE"])] += 1
+                event = None
+            elif event is not None:
+                key, _, value = line.partition(":")
+                if key in ("UID", "DTSTART;VALUE=DATE", "DTEND;VALUE=DATE"):
+                    if key in event:
+                        raise ValueError(f"Duplicate event field: {path}")
+                    event[key] = value
+                elif line == "BEGIN:VEVENT":
+                    raise ValueError(f"Nested calendar event: {path}")
+        if event is not None or actual != entries:
+            raise ValueError(f"Calendar events do not match scraped listings: {path}")
 
 
 # ── Main ───────────────────────────────────────────────────────────────────────
@@ -1245,6 +1284,7 @@ def main() -> None:
             except Exception as e:
                 logger.error("Thread failed for %s: %s", enabled_cinemas[cid]["name"], e)
                 print(f"✗ {enabled_cinemas[cid]['name']}: Error - {e}")
+                raise
 
     save_cache(cache)
 
@@ -1265,6 +1305,7 @@ def main() -> None:
             except Exception as e:
                 logger.error("Whats-on thread failed for %s: %s", enabled_cinemas[cid]["name"], e)
                 print(f"✗ {enabled_cinemas[cid]['name']} whats-on: Error - {e}")
+                raise
 
     # ── TMDb enrichment ───────────────────────────────────────────────────
     api_key = (os.environ.get("TMDB_API_KEY") or "").strip()
@@ -1367,19 +1408,20 @@ def main() -> None:
         print("\nWarning: No films found across any cinema")
         sys.exit(1)
 
-    # ── Fingerprint check ────────────────────────────────────────────────────
+    if not _health_check(all_films, enabled_cinemas):
+        raise ValueError("Cinema feed health check failed")
+
     fp = _compute_fingerprint(all_films)
     prev_fp = _load_fingerprint()
     if fp == prev_fp and not os.environ.get("FORCE_REBUILD"):
-        elapsed = (datetime.now(timezone.utc) - start_time).total_seconds()
-        print(f"\nFingerprint unchanged - nothing new. ({elapsed:.1f}s)")
-        return
-
-    # ── Health check ─────────────────────────────────────────────────────────
-    if not _health_check(all_films, enabled_cinemas):
-        logger.error("Health check failed - exiting before generating output")
-        print("Error: Health check failed. Check cinema_log.txt for details.")
-        sys.exit(1)
+        try:
+            _validate_published_feeds(Path(OUTPUT_DIR), enabled_cinemas, all_films)
+        except (OSError, ValueError) as exc:
+            logger.warning("Unchanged input but feed needs rebuilding: %s", exc)
+        else:
+            elapsed = (datetime.now(timezone.utc) - start_time).total_seconds()
+            print(f"\nFingerprint unchanged - nothing new. ({elapsed:.1f}s)")
+            return
 
     # Sort by date then cinema
     all_films.sort(key=lambda x: (x[0], x[2]))
@@ -1425,6 +1467,7 @@ def main() -> None:
         _atomic_write_text(out_dir / f"wtw-{cid}.ics", ics)
         logger.info("Wrote %s (%d events)", f"wtw-{cid}.ics", len(events))
 
+    _validate_published_feeds(out_dir, enabled_cinemas, all_films)
     _save_sequence_state()
 
     # ── Release stats ─────────────────────────────────────────────────────
