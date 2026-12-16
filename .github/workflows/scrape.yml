@@ -1,6 +1,14 @@
 name: Scrape Cinema Calendar
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - '**.py'
+      - 'requirements*.txt'
+      - 'pyproject.toml'
+      - '.github/scripts/**'
+      - '.github/workflows/scrape.yml'
   schedule:
     - cron: "0 10 * * *"
   workflow_dispatch:
