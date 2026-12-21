@@ -804,8 +804,8 @@
     "seq": 0
   },
   "Werwulf|St Austell": {
-    "fp": "5574e0a04cd270b8",
-    "seq": 0
+    "fp": "30dac5136fb3f710",
+    "seq": 1
   },
   "Paper Tiger|St Austell": {
     "fp": "d2732f05907eef99",
@@ -925,7 +925,7 @@
   },
   "Werwulf|Newquay": {
     "fp": "aa9b39e073ae1955",
-    "seq": 0
+    "seq": 2
   },
   "Paper Tiger|Newquay": {
     "fp": "51204fdb2d1f929f",
@@ -1045,7 +1045,7 @@
   },
   "Werwulf|Wadebridge": {
     "fp": "9ae9557fb3c9ff5e",
-    "seq": 0
+    "seq": 2
   },
   "Paper Tiger|Wadebridge": {
     "fp": "ac2fac3bc11995c8",
@@ -1273,6 +1273,26 @@
   },
   "The Simpsons vs. the Future: The Movie|Truro": {
     "fp": "943abc5f436ea89f",
+    "seq": 0
+  },
+  "How to Train Your Dragon 2|St Austell": {
+    "fp": "29245165e4e115f3",
+    "seq": 0
+  },
+  "THE GEORGE GREENOUGH EXPERIENCE SHOW|Newquay": {
+    "fp": "eef6673a7372cdbc",
+    "seq": 0
+  },
+  "How to Train Your Dragon 2|Newquay": {
+    "fp": "1857d3a827edb6f9",
+    "seq": 0
+  },
+  "How to Train Your Dragon 2|Wadebridge": {
+    "fp": "0acf35ae659594f3",
+    "seq": 0
+  },
+  "How to Train Your Dragon 2|Truro": {
+    "fp": "e822aeef55e74814",
     "seq": 0
   }
 }
