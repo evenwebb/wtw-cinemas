@@ -363,6 +363,26 @@ def save_cache(cache: Dict[str, dict]) -> None:
     _save_json_cache(CACHE_FILE, cache, "film cache")
 
 
+def update_tmdb_cache_entry(cache: Dict[str, dict], key: str, extra: Dict[str, Any]) -> bool:
+    """Store an enriched TMDb entry only when it is new or actually changed.
+
+    Refreshing cached_at on every run kept old entries from ever expiring and
+    made the cache file change daily even when nothing had changed.
+    """
+    if not extra:
+        return False
+    comparable = {field: value for field, value in extra.items() if field != "cached_at"}
+    existing = cache.get(key)
+    if existing is not None:
+        if all(existing.get(field) == value for field, value in comparable.items()):
+            return False
+        existing.update(comparable)
+        existing["cached_at"] = datetime.now(timezone.utc).isoformat()
+        return True
+    cache[key] = {**comparable, "cached_at": datetime.now(timezone.utc).isoformat()}
+    return True
+
+
 def load_tmdb_cache() -> Dict[str, dict]:
     return _load_json_cache(TMDB_CACHE_FILE, TMDB_CACHE_DAYS, "TMDb cache")
 
@@ -1544,9 +1564,8 @@ def main() -> None:
                         logger.warning("TMDb poster fetch failed: %s", exc)
                         extra = {}
                     if extra:
-                        tmdb_cache.setdefault(k, {}).update(
-                            {**extra, "cached_at": datetime.now().isoformat()}
-                        )
+                        with _tmdb_cache_lock:
+                            update_tmdb_cache_entry(tmdb_cache, k, extra)
         sess.close()
         logger.info(
             "TMDb enrichment done: %d coming-soon + %d whats-on unique films",
